@@ -36,3 +36,21 @@
 | Leon Li | [lixiaoqity](https://github.com/lixiaoqity) | https://gonewiththewind1982.blogspot.com |
 | Isabella Liu | [isabellaliu77](https://github.com/isabellaliu77) | https://dev.to/isabellaliu77 |
 | Kam Man Chan | [kamman626](https://github.com/kamman626) | https://kmchan12.wordpress.com |
+| Andre Bhaseen | [abhaseen](https://github.com/abhaseen) | https://abhaseen.github.io |
+| Roger Yu | [rogercyyu](https://github.com/rogercyyu) | https://ryudeveloper.wordpress.com | 
+| Bing Pan | [bpan2](https://github.com/bpan2) | https://dev.to/bpan2 | 
+| Badal Sarkar | [badalsarkar](https://github.com/badalsarkar) | https://badalsarkar.ca |
+| Mohammed Ahmed | [Metropass](https://github.com/Metropass) | https://medium.com/@moho472 |
+| Yuan-Hsi Lee | [yuanLeeMidori](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori |
+| Royce Ayroso-Ong | [rjayroso](https://github.com/rjayroso) | https://medium.com/@roycedev |
+| Anthony Slater | [slaterslater](https://github.com/slaterslater) | https://dev.to/slaterslater |
+| Xing Pan | [xingpancanada](https://github.com/xingpancanada) | https://xingpancanada.blogspot.com |
+| TJ LeBlanc | [IcemanEtika](https://github.com/IcemanEtika) | https://tjstavern24697521.wordpress.com/blog |
+| Nesa Bertanico | [NesaByte](https://github.com/NesaByte) | https://nesabyte.wordpress.com |
+| Stella Jung | [StellaJung-Student](https://github.com/StellaJung-Student) | https://sostellajung.blogspot.com | 
+| Wei Jie Huang | [Wei-J-Huang](https://github.com/Wei-J-Huang) | http://weihuangosd.blogspot.com | 
+
+
+
+
+
