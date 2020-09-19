@@ -23,3 +23,9 @@
 | Devansh Shah | [zg3d](https://github.com/zg3d) | https://dev.to/zg3d |
 | Sanjida Afrin | [sanji11](https://github.com/sanji11) | https://medium.com/@safrin2 |
 | Jennifer Croft | [strawberries73](https://github.com/strawberries73) | https://dev.to/strawberries73 |
+| Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
+| Tonghuyn Yi | [dlehdgus1104](https://github.com/dlehdgus1104) | https://fgaervgedwg.blogspot.com |
+| Michael Brackett | [MLJBrackett](https://github.com/MLJBrackett) | https://dev.to/mljbrackett |
+| Jie Yang | [jossiey](https://github.com/jossiey) | https://jyangblogs.wordpress.com |
+| Jongwon Jang | [jongwon-jang](https://github.com/jongwon-jang) | https://jongwon-jang.blogspot.com |
+| Mohammed Niaz ul Haque | [Niaz-Ul-Haque](https://github.com/Niaz-Ul-Haque) | https://dev.to/niazulhaque |
