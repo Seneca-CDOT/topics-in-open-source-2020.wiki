@@ -9,3 +9,6 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 1. [[Week 1|week-01]]
 1. [[Week 2|week-02]]
 
+## Releases
+
+1. [[Release 0.1|release-0.1]]
