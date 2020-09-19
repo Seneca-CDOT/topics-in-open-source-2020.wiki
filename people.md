@@ -49,8 +49,14 @@
 | Nesa Bertanico | [NesaByte](https://github.com/NesaByte) | https://nesabyte.wordpress.com |
 | Stella Jung | [StellaJung-Student](https://github.com/StellaJung-Student) | https://sostellajung.blogspot.com | 
 | Wei Jie Huang | [Wei-J-Huang](https://github.com/Wei-J-Huang) | http://weihuangosd.blogspot.com | 
-
-
-
-
-
+| Raymond Rambo | [fluentinstroll](https://github.com/fluentinstroll) | https://dev.to/fluentinstroll |
+| Mintae Kim | [sonechca](https://github.com/sonechca) | https://mintaedotblog.wordpress.com |
+| Joel Azwar | [joelazwar](https://github.com/joelazwar) | https://joelazwaros.blogspot.com |
+| Abu Zayed Kazi | [abuZayed15](https://github.com/abuZayed15) | https://www.abuzayed.ca/my-blog/osd600/category/open-source |
+| Danish Mussa | [danishalim](https://github.com/danishalim) | https://medium.com/@danishali_mussa |
+| Alexi Joseph | [Random490](https://github.com/Random490) | https://medium.com/@random4900 |
+| Nathan Pang | [NathanPang001](https://github.com/NathanPang001) | https://osdnathanp.wordpress.com/blog |
+| Hyunji Lee | [hyunjiLeeTech](https://github.com/hyunjiLeeTech) | https://hyunjijanelee.blogspot.com |
+| Thanh Tien Phat Nguyen | [phast184](https://github.com/phast184) | https://dev.to/phast184 |
+| ZongJin (Jason) Jiang | [zjjiang2](https://github.com/zjjiang2) | https://zjjiang2.blogspot.com |
+| Palak Chawla | [chawlapalak](https://github.com/chawlapalak) | https://palak-chawla.blogspot.com | 
