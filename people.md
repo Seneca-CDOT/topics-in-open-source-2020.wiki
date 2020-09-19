@@ -16,3 +16,4 @@
 | Jasper Mui | [jasper-mui](https://github.com/jasper-mui) | https://muioverflow.wordpress.com/blog |
 | Kimin Lee | [klee214](https://github.com/klee214) | https://dev.to/klee214 |
 | Alexander Hugh | [Supercraft888](https://github.com/Supercraft888) | https://medium.com/@ahugh2000 |
+| Muskan Shinh | [Shinh_18](https://github.com/Shinh_18) | https://muskanshinh.wordpress.com |
