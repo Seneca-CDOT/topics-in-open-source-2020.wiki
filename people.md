@@ -29,3 +29,10 @@
 | Jie Yang | [jossiey](https://github.com/jossiey) | https://jyangblogs.wordpress.com |
 | Jongwon Jang | [jongwon-jang](https://github.com/jongwon-jang) | https://jongwon-jang.blogspot.com |
 | Mohammed Niaz ul Haque | [Niaz-Ul-Haque](https://github.com/Niaz-Ul-Haque) | https://dev.to/niazulhaque |
+| Ruby Anne Bautista | [rubyAnneB](https://github.com/rubyAnneB) | https://medium.com/@rabautista |
+| Tim Roberts | [TDDR](https://github.com/TDDR) | https://dps909tddr.tech.blog/ |
+| Isabella Liu | [isabellaliu77](https://github.com/isabellaliu77) | https://dev.to/isabellaliu77 |
+| Hongbin Li | [hli261](https://github.com/hli261) | https://markham2020.blogspot.com |
+| Leon Li | [lixiaoqity](https://github.com/lixiaoqity) | https://gonewiththewind1982.blogspot.com |
+| Isabella Liu | [isabellaliu77](https://github.com/isabellaliu77) | https://dev.to/isabellaliu77 |
+| Kam Man Chan | [kamman626](https://github.com/kamman626) | https://kmchan12.wordpress.com |
