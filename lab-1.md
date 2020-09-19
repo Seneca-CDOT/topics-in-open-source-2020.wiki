@@ -1,0 +1,83 @@
+# Lab 1
+
+## Due Date
+
+Friday September 25th.
+
+## Overview
+
+So far your [[Release 0.1|release-0.1]] has been an individual project.  Lab 1 will change that so you begin working on the code in a community.  This lab will help you practice the following:
+
+- using Slack to network with people you don't know
+- test and review code you didn't write
+- file GitHub Issues
+- collaborate with the wider open source community on GitHub  
+
+## Step 1. Networking on Slack
+
+Use Slack to find a partner to review and test your code.
+
+Each student needs to 1) review and test someone else's project; 2) have another student review and test theirs.  You can review/test the code of the student who reviews/tests yours, or you can work with another student.  If someone has already reviewed/tested a particular repo, move on to one that hasn't been reviewed/tested yet.
+
+## Step 2. Review and Test
+
+Each project needs to be reviewed and tested by another student.  This means doing each of the following steps, and keeping track of what does and doesn't work, what is and isn't clear:
+
+1. find and fork the repo on GitHub
+1. clone the fork locally (i.e., to your own machine)
+1. follow the README.md file to set up the project on your machine
+1. follow the README.md instructions to run the project
+1. read the code from start to finish
+
+## Step 3. File Issues
+
+What did you notice while doing your review and testing in Step 2?  For example:
+
+- Was the README clear? Could any info be added to help improve the documentation?
+- Were there any mistakes in the README (typos, errors, formatting)?
+- Did you have any problems installing the necessary dependencies?
+- Did you have any programs running the program?
+- Does the program work the way you expect?  Was anything surprising?
+- Does the program work correctly?  Could anything be improved?
+- Was anything missing?
+- Did you notice any problems in the code?
+- Was the code easy to understand?
+- Are there any features that are missing that you think other users would need?
+
+For each problem or improvement, file an Issue in the original GitHub repo.  Make sure your issues are clear and include enough information to be useful.
+
+If you get to the end of Step 3 and can't find any Issues to file, try harder :)  Software is never finished, and can always be improved.  I would expect you to file at least 3 separate issues during this process.  Remember: an issue can be very small.
+
+## Step 4. Have Your Project Reviewed and Tested
+
+The same way that you reviewed and tested another student's repo for Steps 2 and 3, have another student review and test yours.  Support them as they do it, answering any questions they have as they work.
+
+Remember: testing and code review is about helping us write the best software possible.  Don't take criticism personally.  Everyone gets their code reviewed in open source, and it's normal for you to make mistakes. 
+
+## Step 5. Fix Your Issues
+
+After your code has been tested and reviewed, take some time to fix your issues before submitting Release 0.1.  You are free to fix your code yourself, or submit fixes to the project you review.  We'll focus on Pull Requests next week, so it's not necessary this week if you're not ready.
+
+## Step 6. Blog About the Process and Outcomes
+
+When you're finished Steps 1-5, write a blog post.  In your post, talk about things like:
+
+- How did you go about finding someone to work with?
+- What was it like testing and reviewing someone else's code?  Did you run into any problems?  Did anything surprise you?
+- What was it like having someone test and review your code?  Were you surprised by anything?
+- What kind of issues came up in your the testing and review?
+- Provide links to issues you filed, and discuss what you found
+- Provide links to issues that were filed on your repo, and what they were about
+- Were you able to fix all your issues?  What was that like?
+
+## Getting Help
+
+For this to work, you're going to have to leverage your community.  Slack will be a critical tool for us all this week, as we try to find others to work with, run into problems, and need help.  Be vocal on Slack and don't wait for people to find you.
+
+## Submission
+
+When you have completed all the requirements above, please add your details to the table below.
+
+| Name          | Blog Post (URL)         | Repo you Reviewed (URL) | Youre Repo (URL) | Name of Student Who Reviewed Your Repo |
+|---------------|-------------------------|-------------------|-------------------|-----------------------|      
+|Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
