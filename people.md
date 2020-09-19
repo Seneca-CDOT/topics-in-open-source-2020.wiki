@@ -1,6 +1,6 @@
 |Name | GitHub | Blog |
 |-----|--------|------|
-| Matthew Ross | [matt-ross16](https://github.com/matt-ross16) | https://os-discovery.blogspot.com/ |
+| Matthew Ross | [matt-ross16](https://github.com/matt-ross16) | https://os-discovery.blogspot.com |
 | Tony Vu | [tonyvugithub](https://github.com/tonyvugithub) | https://medium.com/@tonyknvu |
 | Chris Pinkney | [chrispinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney |
 | Philip Golovin | [1jz](https://github.com/1jz) | https://1jz.tech.blog |
@@ -17,3 +17,9 @@
 | Kimin Lee | [klee214](https://github.com/klee214) | https://dev.to/klee214 |
 | Alexander Hugh | [Supercraft888](https://github.com/Supercraft888) | https://medium.com/@ahugh2000 |
 | Muskan Shinh | [Shinh_18](https://github.com/Shinh_18) | https://muskanshinh.wordpress.com |
+| David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
+| Mamadou Diallo | [Mamadou-diallo](https://github.com/Mamadou-diallo) | https://mamadou--diallo.blogspot.com |
+| Junyong Liu | [tianlangwu](https://github.com/tianlangwu) | https://jliu396.blogspot.com |
+| Devansh Shah | [zg3d](https://github.com/zg3d) | https://dev.to/zg3d |
+| Sanjida Afrin | [sanji11](https://github.com/sanji11) | https://medium.com/@safrin2 |
+| Jennifer Croft | [strawberries73](https://github.com/strawberries73) | https://dev.to/strawberries73 |
