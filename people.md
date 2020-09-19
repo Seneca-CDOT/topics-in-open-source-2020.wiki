@@ -11,3 +11,8 @@
 | Minh Huy Nguyen | [VietnameZe](https://github.com/VietnameZe) | https://x7z.net |
 | Pedro Fonseca | [PedroFonsecaDEV](https://github.com/PedroFonsecaDEV) | https://medium.com/@pedrofonsecadev |
 | Plamen Velkov | [pyvelkov](https://github.com/pyvelkov) | https://plamenvelkovtech.blogspot.com |
+| Eunbee Kim | [eunbeek](https://github.com/eunbeek) | https://ekim105.wordpress.com |
+| Joey Assal | [joey2031](https://github.com/joey2031) | https://osd600-joey-assal.blogspot.com |
+| Jasper Mui | [jasper-mui](https://github.com/jasper-mui) | https://muioverflow.wordpress.com/blog |
+| Kimin Lee | [klee214](https://github.com/klee214) | https://dev.to/klee214 |
+| Alexander Hugh | [Supercraft888](https://github.com/Supercraft888) | https://medium.com/@ahugh2000 |
