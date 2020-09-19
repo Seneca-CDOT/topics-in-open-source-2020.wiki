@@ -19,6 +19,8 @@ Use Slack to find a partner to review and test your code.
 
 Each student needs to 1) review and test someone else's project; 2) have another student review and test theirs.  You can review/test the code of the student who reviews/tests yours, or you can work with another student.  If someone has already reviewed/tested a particular repo, move on to one that hasn't been reviewed/tested yet.
 
+NOTE: even if your Release 0.1 code isn't perfect, or isn't finished, you can still have someone review and test it.  Software is never done.
+
 ## Step 2. Review and Test
 
 Each project needs to be reviewed and tested by another student.  This means doing each of the following steps, and keeping track of what does and doesn't work, what is and isn't clear:
