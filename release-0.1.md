@@ -88,3 +88,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | GitHub Repo (URL) | Language (e.g., Java) |
 |---------------|-------------------------|-------------------|-----------------------|      
 |Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | JavaScript |
+|Chris Pinkney | https://dev.to/chrispinkney/release-0-1-or-i-d-pull-my-hair-out-if-i-had-any-4f7m | https://github.com/chrispinkney/OSD600#hes-dead-jim-release-01 | Python |
