@@ -36,4 +36,4 @@ The following links are discussed in the videos:
 * Make sure git and GitHub are properly setup
 * Complete [[Release 0.1|release-0.1]] before Friday at midnight
 * Complete [[Lab 1|lab-1]] before Friday at midnight
-Joey Assal: Testing to make sure I can edit, will remove this line after.
+
