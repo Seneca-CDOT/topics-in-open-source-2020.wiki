@@ -60,4 +60,5 @@
 | Thanh Tien Phat Nguyen | [phast184](https://github.com/phast184) | https://dev.to/phast184 |
 | ZongJin (Jason) Jiang | [zjjiang2](https://github.com/zjjiang2) | https://zjjiang2.blogspot.com |
 | Palak Chawla | [chawlapalak](https://github.com/chawlapalak) | https://palak-chawla.blogspot.com | 
-|Abdul Abdi | [AbdulMAbdi](https://github.com/AbdulMAbdi) |  https://abdulosd.blogspot.com |
+| Abdul Abdi | [AbdulMAbdi](https://github.com/AbdulMAbdi) |  https://abdulosd.blogspot.com |
+| Ryeoeul Ko | [rko7](https://github.com/rko7 |  https://medium.com/@akakakak668 |
