@@ -34,7 +34,6 @@
 | Isabella Liu | [isabellaliu77](https://github.com/isabellaliu77) | https://dev.to/isabellaliu77 |
 | Hongbin Li | [hli261](https://github.com/hli261) | https://markham2020.blogspot.com |
 | Leon Li | [lixiaoqity](https://github.com/lixiaoqity) | https://gonewiththewind1982.blogspot.com |
-| Isabella Liu | [isabellaliu77](https://github.com/isabellaliu77) | https://dev.to/isabellaliu77 |
 | Kam Man Chan | [kamman626](https://github.com/kamman626) | https://kmchan12.wordpress.com |
 | Andre Bhaseen | [abhaseen](https://github.com/abhaseen) | https://abhaseen.github.io |
 | Roger Yu | [rogercyyu](https://github.com/rogercyyu) | https://ryudeveloper.wordpress.com | 
