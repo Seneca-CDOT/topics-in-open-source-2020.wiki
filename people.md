@@ -61,4 +61,4 @@
 | ZongJin (Jason) Jiang | [zjjiang2](https://github.com/zjjiang2) | https://zjjiang2.blogspot.com |
 | Palak Chawla | [chawlapalak](https://github.com/chawlapalak) | https://palak-chawla.blogspot.com | 
 | Abdul Abdi | [AbdulMAbdi](https://github.com/AbdulMAbdi) |  https://abdulosd.blogspot.com |
-| Ryeoeul Ko | [rko7](https://github.com/rko7 |  https://medium.com/@akakakak668 |
+| Ryeoeul Ko | [rko7](https://github.com/rko7) |  https://medium.com/@akakakak668 |
