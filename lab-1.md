@@ -80,6 +80,7 @@ For this to work, you're going to have to leverage your community.  Slack will b
 
 When you have completed all the requirements above, please add your details to the table below.
 
-| Name          | Blog Post (URL)         | Repo you Reviewed (URL) | Youre Repo (URL) | Name of Student Who Reviewed Your Repo |
+| Name          | Blog Post (URL)         | Repo you Reviewed (URL) | Your Repo (URL) | Name of Student Who Reviewed Your Repo |
 |---------------|-------------------------|-------------------|-------------------|-----------------------|      
 |Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
+|Chris Pinkney | https://dev.to/chrispinkney/issues-are-hard-or-how-i-learned-to-stop-worrying-and-love-the-pr-bomb-3gfh | https://github.com/pyvelkov/DeadLinkage | https://github.com/chrispinkney/OSD600#hes-dead-jim-release-01 | Plamen Velkov |
