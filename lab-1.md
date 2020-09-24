@@ -86,3 +86,4 @@ When you have completed all the requirements above, please add your details to t
 |Chris Pinkney | https://dev.to/chrispinkney/issues-are-hard-or-how-i-learned-to-stop-worrying-and-love-the-pr-bomb-3gfh | https://github.com/pyvelkov/DeadLinkage | https://github.com/chrispinkney/OSD600#hes-dead-jim-release-01 | Plamen Velkov |
 |Ekaterina Grinberg | https://medium.com/@egrinberg/lab-1-dps909-ca49a2a1d54a | https://github.com/klee214/findBreakURL/ | https://github.com/egrinberg/Utest | Kimin Lee |
 |Matthew Stewardson|https://matthew-k-stewardson.blogspot.com/2020/09/week-2-lab-1.html|https://github.com/tonyvugithub/GoURLsCheckerCLI|https://github.com/MSTEWARDSON/LinkStatus|Tony Vu|
+Raymond Rambo|https://dev.to/fluentinstroll/closed-open-source-1k8o|https://github.com/joey2031/OSD600-Release0.1|https://github.com/fluentinstroll/Link-Checker|Joseph Assal|
