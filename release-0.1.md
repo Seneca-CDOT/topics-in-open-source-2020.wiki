@@ -98,3 +98,4 @@ When you have completed all the requirements above, please add your details to t
 |Khoi Nguyen Vu (Tony)| https://medium.com/@tonyknvu/release-0-1-i-feel-i-just-released-a-final-1-0-0-and-i-am-not-being-over-confident-580ecc4a68fb | https://github.com/tonyvugithub/GoURLsCheckerCLI | Go |
 |Roger Yu | https://ryudeveloper.wordpress.com/2020/09/24/checking-links-in-python3/ | https://github.com/rogercyyu/cligon-url-checker | Python |
 |Isabella(Xiaolu) Liu | tbn | https://github.com/isabellaliu77/urlChecker | GO |
+|Matthew Stewardson|https://matthew-k-stewardson.blogspot.com/2020/09/week-2-working-on-linkstatusgo.html|https://github.com/MSTEWARDSON/LinkStatus|GO|
