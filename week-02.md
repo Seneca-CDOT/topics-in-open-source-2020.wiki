@@ -27,7 +27,7 @@ The following links are discussed in the videos:
 
 ## Readings
 
-* [Pro Git](https://git-scm.com/book/en/v2) - Chapter 1 (1.1 - 1.8), [2.1](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository), and [2.2](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository)
+* [Pro Git](https://git-scm.com/book/en/v2) - [Chapter 1 (1.1 - 1.8)](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control), [2.1](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository), and [2.2](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
 
 ## TODO
 
