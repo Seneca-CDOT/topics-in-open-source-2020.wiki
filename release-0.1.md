@@ -101,4 +101,4 @@ When you have completed all the requirements above, please add your details to t
 |Matthew Stewardson|https://matthew-k-stewardson.blogspot.com/2020/09/week-2-working-on-linkstatusgo.html|https://github.com/MSTEWARDSON/LinkStatus|GO|
 |Leon Li | https://gonewiththewind1982.blogspot.com/2020/09/testlinks-small-command-line-tool.html | https://github.com/lixiaoqity/testLink | JavaScript|
 |Jasper Mui | https://muioverflow.wordpress.com/2020/09/17/my-me-check-link-cli-tool-mcl/ | https://github.com/Jasper-Mui/me-check-links | JavaScript |
-|Joey Assal | https://osd600-joey-assal.blogspot.com/2020/09/test-post.html | https://github.com/joey2031/Algorithms | Javascript
+|Joey Assal | https://osd600-joey-assal.blogspot.com/2020/09/test-post.html | hhttps://github.com/joey2031/OSD600-Release0.1 | Javascript
