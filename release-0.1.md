@@ -105,3 +105,4 @@ When you have completed all the requirements above, please add your details to t
 |Eunbee Kim | https://ekim105.wordpress.com/2020/09/23/findbrokenglass/ | https://github.com/eunbeek/findBrokenGlass | Java |
 |Nesa Bertanico| https://nesabyte.wordpress.com/2020/09/23/title-bapples-v_0-1/| https://github.com/NesaByte/Bapples| Java|
 |Wei Huang| https://weihuangosd.blogspot.com/2020/09/dlcheck-command-line-tool.html | https://github.com/Wei-J-Huang/dlcheck | JavaScript |
+|Mamadou Diallo| https://mamadou--diallo.blogspot.com/2020/09/release-01-command-line-html.html | https://github.com/mamadou-diallo/HTML-Link-Reviewer- | Java|
