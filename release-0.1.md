@@ -112,4 +112,4 @@ When you have completed all the requirements above, please add your details to t
 |Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/09/release-01-aka-anxiety-attacks-every-05.html | https://github.com/pyvelkov/DeadLinkage | Java |
 |Jie Yang | https://jyangblogs.wordpress.com/2020/09/24/a-command-line-tool-checking-broken-urls/ | https://github.com/jossiey/LinkChecker-CmdLC | Java |
 |Yuan-Hsi Lee | https://dev.to/yuanleemidori/are-you-a-bad-link-or-a-good-link-fgb | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink | C# |
-|Abdulbasid Guled | https://dev.to/hyperthd/urlautomationmachine-why-check-status-codes-when-you-can-get-a-machine-to-do-it-for-you-3d9j | Python |
+|Abdulbasid Guled | https://dev.to/hyperthd/urlautomationmachine-why-check-status-codes-when-you-can-get-a-machine-to-do-it-for-you-3d9j | https://github.com/HyperTHD/URLAutomationMachine | Python
