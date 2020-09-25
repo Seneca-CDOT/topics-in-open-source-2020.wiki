@@ -114,3 +114,4 @@ When you have completed all the requirements above, please add your details to t
 |Yuan-Hsi Lee | https://dev.to/yuanleemidori/are-you-a-bad-link-or-a-good-link-fgb | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink | C# |
 |Abdulbasid Guled | https://dev.to/hyperthd/urlautomationmachine-why-check-status-codes-when-you-can-get-a-machine-to-do-it-for-you-3d9j | https://github.com/HyperTHD/URLAutomationMachine | Python |
 |Junyong Liu | https://jliu396.blogspot.com/2020/09/my-osd600-release-01.html | https://github.com/tianlangwu/urlStatusChecker | Node.js |
+|Henry Nguyen | https://dev.to/henryzerocool/my-first-cli-2o0j | https://github.com/HenryZerocool/henz-cli | Python |
