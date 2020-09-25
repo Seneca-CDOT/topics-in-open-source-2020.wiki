@@ -95,3 +95,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Khoi Nguyen Vu (Tony) | https://medium.com/@tonyknvu/is-there-anyone-doing-release-0-1-in-go-c2e3a26cc0ae | https://github.com/1jz/WISA | https://github.com/tonyvugithub/GoURLsCheckerCLI | Philip Golovin |
 |Yuan-Hsi Lee | https://dev.to/yuanleemidori/are-you-a-bad-link-or-a-good-link-fgb | https://github.com/abuZayed15/check-link | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink | Abu Zayed Kazi Masudan Nabi |
 |Tim Roberts | https://dps909tddr.tech.blog/lab-1-working-on-another-persons-code/ | https://github.com/rogercyyu/cligon-url-checker | https://github.com/TDDR/checkThatLink | Roger Yu |
+|Roger Yu | https://ryudeveloper.wordpress.com/2020/09/25/lab-1-completion/ | https://github.com/TDDR/checkThatLink | https://github.com/rogercyyu/cligon-url-checker | Tim Roberts |
