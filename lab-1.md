@@ -103,3 +103,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 | Mohammed Ahmed (Mo)| https://medium.com/@moho472/lab-1-help-and-helping-galore-a19323f5499f | https://github.com/1jz/WISA | https://github.com/Metropass/url_tester | Abdulbasid Guled
 |Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/09/new-issue-pr-new-issue-pr-new-issue-pr.html | https://github.com/chrispinkney/He-s-Dead-Jim | https://github.com/pyvelkov/DeadLinkage | Chris Pinkney |
 |Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/09/25/my-first-experience-with-python-and-github-collaboration/ | https://github.com/AbdulMAbdi/deadOrNot | https://github.com/IcemanEtika/deadlinkz | Abdulbasid Guled |
+|Michael Brackett | https://dev.to/mljbrackett/osd600-2-3bd7 | https://github.com/jiyoungsin/OSD_A1_Tool | https://github.com/MLJBrackett/link-check | Paul Sin
