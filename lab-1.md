@@ -102,3 +102,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 | Abdulbasid Guled | https://dev.to/hyperthd/exposing-myself-to-the-world-beyond-just-need-confidence-that-i-ll-be-just-fine-1g63 | https://github.com/IcemanEtika/deadlinkz | https://github.com/HyperTHD/URLAutomationMachine | TJ LeBlanc
 | Mohammed Ahmed (Mo)| https://medium.com/@moho472/lab-1-help-and-helping-galore-a19323f5499f | https://github.com/1jz/WISA | https://github.com/Metropass/url_tester | Abdulbasid Guled
 |Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/09/new-issue-pr-new-issue-pr-new-issue-pr.html | https://github.com/chrispinkney/He-s-Dead-Jim | https://github.com/pyvelkov/DeadLinkage | Chris Pinkney |
+|Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/09/25/my-first-experience-with-python-and-github-collaboration/ | https://github.com/AbdulMAbdi/deadOrNot | https://github.com/IcemanEtika/deadlinkz | Abdulbasid Guled |
