@@ -109,3 +109,4 @@ When you have completed all the requirements above, please add your details to t
 |Palak Chawla | https://palak-chawla.blogspot.com/2020/09/release-01-or-first-ever-release-blog.html | https://github.com/chawlapalak/Url-Inspector | Node.js |
 |Joel Azwar | https://joelazwaros.blogspot.com/2020/09/linkchek-for-your-url-verifying-needs.html | https://github.com/joelazwar/linkChek | Node.js |
 |ZongJin Jiang| https://zjjiang2.blogspot.com/2020/09/release-01-project-checkurl.html | https://github.com/zjjiang2/project-checkurl | Node.js |
+|Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/09/release-01-aka-anxiety-attacks-every-05.html | https://github.com/pyvelkov/DeadLinkage | Java |
