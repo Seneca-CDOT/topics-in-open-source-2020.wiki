@@ -108,3 +108,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 | Philip Golovin | https://1jz.tech.blog/2020/09/25/working-with-others/ | https://github.com/tonyvugithub/GoURLsCheckerCLI | https://github.com/1jz/WISA | Tony Vu, Mohammed Ahmed, Zongwei Yang |
 | Sanjida Afrin | https://medium.com/@safrin2/learn-through-helping-each-other-6c2e7951abdc | https://github.com/Niaz-Ul-Haque/nlinks | https://github.com/sanji11/find-broken-link | Mohammed Niaz-Ul-Haque |
 | Zongwei Yang | https://dev.to/yzwdroid/release-0-1-review-p9j | https://github.com/isabellaliu77/urlChecker | https://github.com/yzwdroid/goURL | Xiaolu Liu|
+| Abdul Abdi | https://abdulosd.blogspot.com/2020/09/testing-and-reviewing.html| https://github.com/matt-ross16/CheckMyLinks |https://github.com/AbdulMAbdi/deadOrNot | Thomas-Jayrell LeBlanc  Mohammed Ahmed  Michael Brackett |
