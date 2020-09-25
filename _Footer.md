@@ -1,0 +1,1 @@
+https://dev.to/strawberries73/what-was-i-thinking-cn4
