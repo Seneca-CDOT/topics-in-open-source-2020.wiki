@@ -111,3 +111,4 @@ When you have completed all the requirements above, please add your details to t
 |ZongJin Jiang| https://zjjiang2.blogspot.com/2020/09/release-01-project-checkurl.html | https://github.com/zjjiang2/project-checkurl | Node.js |
 |Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/09/release-01-aka-anxiety-attacks-every-05.html | https://github.com/pyvelkov/DeadLinkage | Java |
 |Jie Yang | https://jyangblogs.wordpress.com/2020/09/24/a-command-line-tool-checking-broken-urls/ | https://github.com/jossiey/LinkChecker-CmdLC | Java |
+|Yuan-Hsi Lee | https://dev.to/yuanleemidori/are-you-a-bad-link-or-a-good-link-fgb | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink | C# |
