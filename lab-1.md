@@ -99,5 +99,5 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Roger Yu | https://ryudeveloper.wordpress.com/2020/09/25/lab-1-completion/ | https://github.com/TDDR/checkThatLink | https://github.com/rogercyyu/cligon-url-checker | Tim Roberts |
 |Jie Yang | https://jyangblogs.wordpress.com/2020/09/25/testing-on-release-0-1/ | https://github.com/eunbeek/findBrokenGlass | https://github.com/jossiey/LinkChecker-CmdLC | Eunbee Kim |
 |Junyong Liu | https://jliu396.blogspot.com/2020/09/osb600-lab1.html | https://github.com/lixiaoqity/testLink | https://github.com/tianlangwu/urlStatusChecker | Leon Li |
-| Abdulbasid Guled | https://dev.to/hyperthd/exposing-myself-to-the-world-beyond-just-need-confidence-that-i-ll-be-just-fine-1g63 | https://github.com/IcemanEtika/deadlinkz | https://github.com/HyperTHD/URLAutomationMachine 
+| Abdulbasid Guled | https://dev.to/hyperthd/exposing-myself-to-the-world-beyond-just-need-confidence-that-i-ll-be-just-fine-1g63 | https://github.com/IcemanEtika/deadlinkz | https://github.com/HyperTHD/URLAutomationMachine | TJ LeBlanc
 | Mohammed Ahmed (Mo)| https://medium.com/@moho472/lab-1-help-and-helping-galore-a19323f5499f | https://github.com/1jz/WISA | https://github.com/Metropass/url_tester | Abdulbasid Guled
