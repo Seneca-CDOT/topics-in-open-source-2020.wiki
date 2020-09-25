@@ -116,3 +116,4 @@ When you have completed all the requirements above, please add your details to t
 |Junyong Liu | https://jliu396.blogspot.com/2020/09/my-osd600-release-01.html | https://github.com/tianlangwu/urlStatusChecker | Node.js |
 |Henry Nguyen | https://dev.to/henryzerocool/my-first-cli-2o0j | https://github.com/HenryZerocool/henz-cli | Python |
 |Jennifer Croft | https://dev.to/strawberries73/what-was-i-thinking-cn4 | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails | (v2)Node.js|
+|Jongwon Jang | https://jongwon-jang.blogspot.com/2020/09/w2-release-01-getting-out-of-tutorial.html | https://github.com/jongwon-jang/detectURL | Python|
