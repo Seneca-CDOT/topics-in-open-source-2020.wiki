@@ -114,3 +114,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 | Kimin Lee | https://dev.to/klee214/let-s-find-wrong-url-in-your-file-1c67 | https://github.com/hyunjiLeeTech/URL-FI | https://github.com/klee214/findBreakURL | Hyunji Lee |
 |Andre Bhaseen | https://abhaseen.github.io/open%20source/2020/09/25/week-2.html | https://github.com/rubyAnneB/linkReaper-cli , https://github.com/NesaByte/Bapples , https://github.com/rjayroso/haystack-link-checker | https://github.com/abhaseen/Verify-URL | Royce Ayroso-Ong |
 |Abu Zayed Kazi Masudan Nabi| https://www.abuzayed.ca/my-blog/osd600/2020/09/25/checklinkcli2-app-and-my-first-github-issue/ | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink | https://github.com/abuZayed15/check-link | Yuan-Hsi Lee|
+| Wei Huang | https://weihuangosd.blogspot.com/2020/09/lab-1.html | https://github.com/zjjiang2/project-checkurl | https://github.com/Wei-J-Huang/dlcheck | Jasper Mui |
