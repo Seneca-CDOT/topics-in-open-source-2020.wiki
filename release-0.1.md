@@ -94,7 +94,7 @@ When you have completed all the requirements above, please add your details to t
 |Pedro Fonseca| https://medium.com/@pedrofonsecadev/url-pilgrim-doc-a7090b4c6c53 | https://github.com/PedroFonsecaDEV/URLpilgrim | Node.js |
 | Philip Golovin | https://1jz.tech.blog/2020/09/18/wisa-a-link-checking-tool/ | https://github.com/1jz/WISA | Go |
 |Tim Roberts | https://dps909tddr.tech.blog/check-that-link-0-1/ | https://github.com/TDDR/checkThatLink | Python |
-|Stella Jung | Coming soon | https://github.com/StellaJung-Student/http-parser | Javascript |
+|Stella Jung | https://sostellajung.blogspot.com/2020/09/http-parser-my-first-open-source-project.html | https://github.com/StellaJung-Student/http-parser | Javascript |
 |Khoi Nguyen Vu (Tony)| https://medium.com/@tonyknvu/release-0-1-i-feel-i-just-released-a-final-1-0-0-and-i-am-not-being-over-confident-580ecc4a68fb | https://github.com/tonyvugithub/GoURLsCheckerCLI | Go |
 |Roger Yu | https://ryudeveloper.wordpress.com/2020/09/24/checking-links-in-python3/ | https://github.com/rogercyyu/cligon-url-checker | Python |
 |Isabella(Xiaolu) Liu | https://dev.to/isabellaliu77/release-0-1-of-urlchecker-5fc4 | https://github.com/isabellaliu77/urlChecker | GO |
