@@ -110,3 +110,4 @@ When you have completed all the requirements above, please add your details to t
 |Joel Azwar | https://joelazwaros.blogspot.com/2020/09/linkchek-for-your-url-verifying-needs.html | https://github.com/joelazwar/linkChek | Node.js |
 |ZongJin Jiang| https://zjjiang2.blogspot.com/2020/09/release-01-project-checkurl.html | https://github.com/zjjiang2/project-checkurl | Node.js |
 |Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/09/release-01-aka-anxiety-attacks-every-05.html | https://github.com/pyvelkov/DeadLinkage | Java |
+|Jie Yang | https://jyangblogs.wordpress.com/2020/09/24/a-command-line-tool-checking-broken-urls/ | https://github.com/jossiey/LinkChecker-CmdLC | Java |
