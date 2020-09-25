@@ -102,7 +102,7 @@ When you have completed all the requirements above, please add your details to t
 |Leon Li | https://gonewiththewind1982.blogspot.com/2020/09/testlinks-small-command-line-tool.html | https://github.com/lixiaoqity/testLink | JavaScript|
 |Jasper Mui | https://muioverflow.wordpress.com/2020/09/17/my-me-check-link-cli-tool-mcl/ | https://github.com/Jasper-Mui/me-check-links | JavaScript |
 |Joey Assal | https://osd600-joey-assal.blogspot.com/2020/09/osd600-release-01.html | https://github.com/joey2031/OSD600-Release0.1 | JavaScript |
-|Eunbee Kim | https://ekim105.wordpress.com/2020/09/23/findbrokenglass/ | https://github.com/eunbeek/findBrokenGlass | Java |
+|Eunbee Kim | https://ekim105.wordpress.com/2020/09/25/findbrokenglass-2/ | https://github.com/eunbeek/findBrokenGlass | Java |
 |Nesa Bertanico| https://nesabyte.wordpress.com/2020/09/23/title-bapples-v_0-1/| https://github.com/NesaByte/Bapples| Java|
 |Wei Huang| https://weihuangosd.blogspot.com/2020/09/dlcheck-command-line-tool.html | https://github.com/Wei-J-Huang/dlcheck | JavaScript |
 |Mamadou Diallo| https://mamadou--diallo.blogspot.com/2020/09/release-01-command-line-html.html | https://github.com/mamadou-diallo/HTML-Link-Reviewer- | Java|
