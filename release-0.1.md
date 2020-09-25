@@ -106,3 +106,4 @@ When you have completed all the requirements above, please add your details to t
 |Nesa Bertanico| https://nesabyte.wordpress.com/2020/09/23/title-bapples-v_0-1/| https://github.com/NesaByte/Bapples| Java|
 |Wei Huang| https://weihuangosd.blogspot.com/2020/09/dlcheck-command-line-tool.html | https://github.com/Wei-J-Huang/dlcheck | JavaScript |
 |Mamadou Diallo| https://mamadou--diallo.blogspot.com/2020/09/release-01-command-line-html.html | https://github.com/mamadou-diallo/HTML-Link-Reviewer- | Java|
+|Palak Chawla | https://palak-chawla.blogspot.com/2020/09/release-01-or-first-ever-release-blog.html | https://github.com/chawlapalak/Url-Inspector | Node.js |
