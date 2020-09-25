@@ -88,7 +88,7 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | GitHub Repo (URL) | Language (e.g., Java) |
 |---------------|-------------------------|-------------------|-----------------------|      
 |Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | JavaScript |
-|Chris Pinkney | https://dev.to/chrispinkney/release-0-1-or-i-d-pull-my-hair-out-if-i-had-any-4f7m | https://github.com/chrispinkney/OSD600#hes-dead-jim-release-01 | Python |
+|Chris Pinkney | https://dev.to/chrispinkney/release-0-1-or-i-d-pull-my-hair-out-if-i-had-any-4f7m | https://github.com/chrispinkney/He-s-Dead-Jim | Python |
 |Zongwei Yang | https://dev.to/yzwdroid/gourl-release-0-1-2ndb |  https://github.com/yzwdroid/goURL | Go |
 |Ekaterina Grinberg | https://medium.com/@egrinberg/cli-utest-19f1429a8de4 | https://github.com/egrinberg/Utest | Node.js |
 |Pedro Fonseca| https://medium.com/@pedrofonsecadev/url-pilgrim-doc-a7090b4c6c53 | https://github.com/PedroFonsecaDEV/URLpilgrim | Node.js |
