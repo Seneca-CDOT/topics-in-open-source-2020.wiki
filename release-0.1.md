@@ -118,3 +118,4 @@ When you have completed all the requirements above, please add your details to t
 |Jennifer Croft | https://dev.to/strawberries73/what-was-i-thinking-cn4 | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails | (v2)Node.js|
 |Jongwon Jang | https://jongwon-jang.blogspot.com/2020/09/w2-release-01-getting-out-of-tutorial.html | https://github.com/jongwon-jang/detectURL | Python|
 |Mohammed Ahmed (Mo) | https://medium.com/@moho472/release-0-1-playing-around-with-new-libraries-22a95ef2f120 | https://github.com/Metropass/url_tester | Python 3.8
+|Michael Brackett | https://dev.to/mljbrackett/link-check-3dg9 | https://github.com/MLJBrackett/link-check | Python 3.8
