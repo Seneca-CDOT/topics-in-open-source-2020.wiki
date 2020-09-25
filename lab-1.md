@@ -106,4 +106,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Michael Brackett | https://dev.to/mljbrackett/osd600-2-3bd7 | https://github.com/jiyoungsin/OSD_A1_Tool | https://github.com/MLJBrackett/link-check | Paul Sin|
 | Palak Chawla | https://palak-chawla.blogspot.com/2020/09/week-of-lab-1-of-open-source-world.html | https://github.com/Shinh18/urltester | https://github.com/chawlapalak/Url-Inspector | Muskan Shinh |
 | Philip Golovin | https://1jz.tech.blog/2020/09/25/working-with-others/ | https://github.com/tonyvugithub/GoURLsCheckerCLI | https://github.com/1jz/WISA | Tony Vu, Mohammed Ahmed, Zongwei Yang |
-| Sanjida Afrin | https://medium.com/@safrin2/learn-through-helping-each-other-6c2e7951abdc | https://github.com/Niaz-Ul-Haque/nlinks | https://github.com/sanji11/find-broken-link | Mohammed Niaz-Ul-Haque
+| Sanjida Afrin | https://medium.com/@safrin2/learn-through-helping-each-other-6c2e7951abdc | https://github.com/Niaz-Ul-Haque/nlinks | https://github.com/sanji11/find-broken-link | Mohammed Niaz-Ul-Haque |
