@@ -115,3 +115,4 @@ When you have completed all the requirements above, please add your details to t
 |Abdulbasid Guled | https://dev.to/hyperthd/urlautomationmachine-why-check-status-codes-when-you-can-get-a-machine-to-do-it-for-you-3d9j | https://github.com/HyperTHD/URLAutomationMachine | Python |
 |Junyong Liu | https://jliu396.blogspot.com/2020/09/my-osd600-release-01.html | https://github.com/tianlangwu/urlStatusChecker | Node.js |
 |Henry Nguyen | https://dev.to/henryzerocool/my-first-cli-2o0j | https://github.com/HenryZerocool/henz-cli | Python |
+|Jennifer Croft | https://dev.to/strawberries73/what-was-i-thinking-cn4 | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails | (v2)Node.js|
