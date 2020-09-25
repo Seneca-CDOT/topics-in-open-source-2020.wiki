@@ -89,4 +89,4 @@ When you have completed all the requirements above, please add your details to t
 Raymond Rambo|https://dev.to/fluentinstroll/closed-open-source-1k8o|https://github.com/joey2031/OSD600-Release0.1|https://github.com/fluentinstroll/Link-Checker|Joseph Assal|
 Joey Assal | https://osd600-joey-assal.blogspot.com/2020/09/osd600-lab-post.html | https://github.com/fluentinstroll/Link-Checker | https://github.com/joey2031/OSD600-Release0.1 | Raymond Rambo |
 Eunbee Kim | https://ekim105.wordpress.com/2020/09/23/findbrokenglass/ |  https://github.com/badalsarkar/URLChecker | https://github.com/eunbeek/findBrokenGlass | Badal Sarkar |
- 
+Minh Huy Nguyen | https://x7z.net/getting-started | https://github.com/StellaJung-Student/http-parser | https://github.com/VietnameZe/insane-cli | Stella Jung |  
