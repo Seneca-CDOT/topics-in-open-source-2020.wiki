@@ -130,7 +130,7 @@ When you have completed all the requirements above, please add your details to t
 |Ruby Anne Bautista|https://medium.com/@rabautista/jumping-off-the-deep-end-b0a4e79972f|https://github.com/rubyAnneB/linkReaper-cli|Python|
 |Mintae Kim|https://mintaedotblog.wordpress.com/2020/09/25/dead-link-checker-release-0-1/|https://github.com/sonechca/Dead_Link_Checker|Python|
 |Devansh Shah|https://dev.to/zg3d/fire-linker-a-cli-tool-for-broken-links-1ahc|https://github.com/zg3d/fireLinker| Node.js |
-|Badal Sarkar|https://badalsarkar.ca/blog-opensource/open-source/Blink/|https://github.com/badalsarkar/Blink|Java|
+|Badal Sarkar|https://badalsarkar.ca/blog-opensource/opensource/Blink/|https://github.com/badalsarkar/Blink|Java|
 |Raymond Rambo|https://dev.to/fluentinstroll/link-checker-release-v0-1-4aol|https://github.com/fluentinstroll/Link-Checker|Node.js|
 |Nathan Pang|https://osdnathanp.wordpress.com/2020/09/25/osd-lab-0-1/|https://github.com/NathanPang001/PYLinkChecker|Python|
 |Abu Zayed Kazi Masudan Nabi|https://www.abuzayed.ca/my-blog/osd600/2020/09/26/checklinkcli2-first-release-0-1/|https://github.com/abuZayed15/check-link|C#|
