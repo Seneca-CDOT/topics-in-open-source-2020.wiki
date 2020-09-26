@@ -128,3 +128,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Bing Pan|https://dev.to/bpan2/httplinkchecker-eoa|https://github.com/pyvelkov/DeadLinkage|https://github.com/bpan2/httplinkchecker| Mystery |
 | Isabella Liu | https://dev.to/isabellaliu77/supports-from-the-community-1nip | https://github.com/yzwdroid/goURL, https://github.com/tonyvugithub/GoURLsCheckerCLI | https://github.com/isabellaliu77/urlChecker | Tony Vu, Zongwei Yang, yarn publish |
 |Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/09/lab-1-blog.html | https://github.com/Jasper-Mui/me-check-links | https://github.com/zjjiang2/project-checkurl | Wei Huang |
+|Mintae Kim | https://mintaedotblog.wordpress.com/2020/09/25/lab1-dead-link-checker-review/ | https://github.com/rjayroso/haystack-link-checker/issues/4 | https://github.com/sonechca/Dead_Link_Checker | Eunbee Kim, Calvin |
