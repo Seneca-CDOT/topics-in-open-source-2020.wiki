@@ -118,4 +118,5 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 | Jongwon Jang | https://jongwon-jang.blogspot.com/2020/09/w2-coping-with-issues-and-concerns-lab-1.html | https://github.com/HenryZerocool/henz-cli | https://github.com/jongwon-jang/detectURL | Calvin Ho |
 | Henry Nguyen | https://dev.to/henryzerocool/my-first-collaboration-in-opensource-3f6c | https://github.com/matt-ross16/CheckMyLinks, https://github.com/jongwon-jang/detectURL | https://github.com/HenryZerocool/henz-cli | Matthew Ross, Jongwon Jang |
 |Pedro Fonseca |https://medium.com/@pedrofonsecadev/the-hurried-fire-and-the-pilgrim-b79f3e3e1ec | https://github.com/zg3d/fireLinker|https://github.com/PedroFonsecaDEV/URLpilgrim |Devansh Shah|
-|Ruby Anne Bautista| https://medium.com/@rabautista/you-scratch-mine-ill-scratch-yours-3dbdca6ac254|https://github.com/NesaByte/Bapples|https://github.com/rubyAnneB/linkReaper-cli|Andre Bhaseen
+|Ruby Anne Bautista| https://medium.com/@rabautista/you-scratch-mine-ill-scratch-yours-3dbdca6ac254|https://github.com/NesaByte/Bapples|https://github.com/rubyAnneB/linkReaper-cli|Andre Bhaseen|
+|Devansh Shah|https://dev.to/zg3d/open-source-working-with-others-214a|https://github.com/PedroFonsecaDEV/URLpilgrim|https://github.com/zg3d/fireLinker|Pedro Fonseca|
