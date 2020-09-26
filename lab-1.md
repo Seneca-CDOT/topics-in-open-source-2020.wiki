@@ -117,3 +117,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 | Wei Huang | https://weihuangosd.blogspot.com/2020/09/lab-1.html | https://github.com/zjjiang2/project-checkurl | https://github.com/Wei-J-Huang/dlcheck | Jasper Mui |
 | Jongwon Jang | https://jongwon-jang.blogspot.com/2020/09/w2-coping-with-issues-and-concerns-lab-1.html | https://github.com/HenryZerocool/henz-cli | https://github.com/jongwon-jang/detectURL | Calvin Ho |
 | Henry Nguyen | https://dev.to/henryzerocool/my-first-collaboration-in-opensource-3f6c | https://github.com/matt-ross16/CheckMyLinks, https://github.com/jongwon-jang/detectURL | https://github.com/HenryZerocool/henz-cli | Matthew Ross, Jongwon Jang |
+|Pedro Fonseca |https://medium.com/@pedrofonsecadev/the-hurried-fire-and-the-pilgrim-b79f3e3e1ec | https://github.com/zg3d/fireLinker|https://github.com/PedroFonsecaDEV/URLpilgrim |Devansh Shah|
