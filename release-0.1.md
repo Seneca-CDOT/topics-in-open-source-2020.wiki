@@ -128,4 +128,5 @@ When you have completed all the requirements above, please add your details to t
 |Royce Ayroso-Ong|https://medium.com/@roycedev/haystack-release-0-1-devblog-606ed1cbb67c|https://github.com/rjayroso/haystack-link-checker|Python|
 |Andre Bhaseen|https://abhaseen.github.io/open%20source/2020/09/25/week-2.html|https://github.com/abhaseen/Verify-URL|Python|
 |Ruby Anne Bautista|https://medium.com/@rabautista/jumping-off-the-deep-end-b0a4e79972f|https://github.com/rubyAnneB/linkReaper-cli|Python|
-|Mintae Kim|https://mintaedotblog.wordpress.com/2020/09/25/dead-link-checker-release-0-1/|https://github.com/sonechca/Dead_Link_Checker|Python
+|Mintae Kim|https://mintaedotblog.wordpress.com/2020/09/25/dead-link-checker-release-0-1/|https://github.com/sonechca/Dead_Link_Checker|Python|
+|Devansh Shah|https://dev.to/zg3d/fire-linker-a-cli-tool-for-broken-links-1ahc|https://github.com/zg3d/fireLinker| Node.js |
