@@ -127,4 +127,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Jasper Mui|https://muioverflow.wordpress.com/2020/09/25/command-line-tool-collaboration/|https://github.com/Wei-J-Huang/dlcheck|https://github.com/Jasper-Mui/me-check-links| Zong Jin Jiang |
 |Bing Pan|https://dev.to/bpan2/httplinkchecker-eoa|https://github.com/pyvelkov/DeadLinkage|https://github.com/bpan2/httplinkchecker| Mystery |
 | Isabella Liu | https://dev.to/isabellaliu77/supports-from-the-community-1nip | https://github.com/yzwdroid/goURL, https://github.com/tonyvugithub/GoURLsCheckerCLI | https://github.com/isabellaliu77/urlChecker | Tony Vu, Zongwei Yang, yarn publish |
-|Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/09/lab-1-blog.html | https://github.com/zjjiang2/project-checkurl | Wei Huang |
+|Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/09/lab-1-blog.html | https://github.com/Jasper-Mui/me-check-links | https://github.com/zjjiang2/project-checkurl | Wei Huang |
