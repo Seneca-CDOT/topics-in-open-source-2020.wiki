@@ -133,3 +133,4 @@ When you have completed all the requirements above, please add your details to t
 |Badal Sarkar|https://badalsarkar.ca/blog-opensource/open-source/Blink/|https://github.com/badalsarkar/Blink|Java|
 |Raymond Rambo|https://dev.to/fluentinstroll/link-checker-release-v0-1-4aol|https://github.com/fluentinstroll/Link-Checker|Node.js|
 |Nathan Pang|https://osdnathanp.wordpress.com/2020/09/25/osd-lab-0-1/|https://github.com/NathanPang001/PYLinkChecker|Python|
+|Abu Zayed Kazi Masudan Nabi|https://www.abuzayed.ca/my-blog/osd600/2020/09/26/checklinkcli2-first-release-0-1/|https://github.com/abuZayed15/check-link|C#|
