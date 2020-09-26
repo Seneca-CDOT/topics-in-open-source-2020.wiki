@@ -94,7 +94,7 @@ Minh Huy Nguyen | https://x7z.net/getting-started | https://github.com/StellaJun
 Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlangwu/urlStatusChecker | https://github.com/lixiaoqity/testLink | Junyong Liu |  
 |Hyunji Lee | https://hyunjijanelee.blogspot.com/2020/09/develop-url-checker-open-source-named.html | https://github.com/klee214/findBreakURL | https://github.com/hyunjiLeeTech/URL-FI | Kimin Lee |
 |Khoi Nguyen Vu (Tony) | https://medium.com/@tonyknvu/is-there-anyone-doing-release-0-1-in-go-c2e3a26cc0ae | https://github.com/1jz/WISA | https://github.com/tonyvugithub/GoURLsCheckerCLI | Philip Golovin |
-|Yuan-Hsi Lee | https://dev.to/yuanleemidori/are-you-a-bad-link-or-a-good-link-fgb | https://github.com/abuZayed15/check-link | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink | Abu Zayed Kazi Masudan Nabi |
+|Yuan-Hsi Lee | https://dev.to/yuanleemidori/team-collaboration-4ejd | https://github.com/abuZayed15/check-link | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink | Abu Zayed Kazi Masudan Nabi |
 |Tim Roberts | https://dps909tddr.tech.blog/lab-1-working-on-another-persons-code/ | https://github.com/rogercyyu/cligon-url-checker | https://github.com/TDDR/checkThatLink | Roger Yu |
 |Roger Yu | https://ryudeveloper.wordpress.com/2020/09/25/lab-1-completion/ | https://github.com/TDDR/checkThatLink | https://github.com/rogercyyu/cligon-url-checker | Tim Roberts |
 |Jie Yang | https://jyangblogs.wordpress.com/2020/09/25/testing-on-release-0-1/ | https://github.com/eunbeek/findBrokenGlass | https://github.com/jossiey/LinkChecker-CmdLC | Eunbee Kim |
