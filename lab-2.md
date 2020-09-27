@@ -1,0 +1,95 @@
+# Lab 2
+
+## Due Date
+
+Friday Oct 2 by Midnight.
+
+**Please complete this BEFORE you start on [[Release 0.2|release-0.2]]**
+
+## Overview
+
+This week we are getting ready to start [[Release 0.2 and Hacktoberfest|release-0.2]].  To get you ready, we'll practice contributing and submitting pull requests to other repos we don't own.  This lab will help you practice the following:
+
+- forking and cloning other projects
+- creating branches to work on new features and fix bugs
+- working on code you didn't write, trying to maintain the original style and not break things 
+- creating pull requests
+- collaborating with other developers on GitHub
+- updating your pull requests to include fixes for review comments
+
+## Step 1. Pick a Project
+
+Pick another student's link checker project from the [Release 0.1 Submissions list](https://github.com/Seneca-CDOT/topics-in-open-source-2020/wiki/release-0.1#submission).  You can work on any project other than your own. 
+
+## Step 2. Pick a Feature and File an Issue
+
+File an issue to add one of the [optional Release 0.1 features](https://github.com/Seneca-CDOT/topics-in-open-source-2020/wiki/release-0.1#optional-features-pick-2) or suggest one of your own.  Describe what you want to do, and mention that you'd like to work on this.
+
+## Step 3. Fork, Clone, Branch
+
+Fork the other student's project on GitHub, then clone your fork.  Next, create a branch for your work.  If you filed Issue #5, name your branch `issue-5`:
+
+```sh
+git checkout -b issue-5
+```
+
+## Step 4. Write the Code
+
+Edit the existing code to implement your feature.  Make sure you write your code as closely to the style of the original author as possible.  Make it look like the same person wrote all the code.  Pay attention to how they name things, how they do formatting, where they put things, etc. 
+
+Make sure your changes don't break the original code.  Test, test, test, and test again.  When you're satisfied that things are working, proceed to step 5.
+
+## Step 5. Update the Docs or Other files
+
+If your code added a feature, it's likely that you need to update other files too.  Perhaps the docs need to be updated?  Check to see if your changes require updates to any other files.
+
+## Step 6. Create a Pull Request
+
+When you're finished Steps 1-5, create a pull request.  Start by pushing your branch to your fork on GitHub (i.e. your `origin`).  Assuming you were working on a branch called `issue-5`:
+
+```sh
+git push origin issue-5
+```
+
+Obviously you should rename `issue-5` to the correct branch name.
+
+Follow [these steps](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) to create a Pull Request from your branch.  Pay attention to the following:
+
+1. Pick the correct branch in your repo (e.g., `issue-5` for you and `master` for the original repo).  You want your work to get merged into the original project's `master` branch eventually
+1. Write a complete title for your pull request.  For example, "Add feature x"
+1. Write a complete description of what you did, including info that this `Fixes #5` (or whatever Issue number you are fixing). [GitHub will automatically link an Issue and Pull Request for you if you use the correct syntax](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword).
+
+## Step 7. Get Feedback and Update your Pull Request
+
+Find the original repo's author on Slack, and get them to review your Pull Request.  It is likely that they will ask you to make changes (NOTE: if you are reviewing someone else's changes to your repo, please ask them to change something so they can practice this part, even if it's small).
+
+When you are asked to make changes, go back to your code and make sure you are on the same branch that you submitted.  For example, `git checkout issue-5` to get on the `issue-5` branch.
+
+Edit the code to address the reviewer's comments.  Make sure you deal with all of them!  When you're done, add another commit to this branch:
+
+```sh
+git checkout issue-5
+git add file1
+git commit -m "Updating x, y, and z based on review feedback"
+git push origin issue-5
+```
+
+Again, change `issue-5` to whatever branch you are working on.  Once you've done this, go back to the Pull Request on GitHub and leave a comment telling the reviewer you have completed all their changes.
+
+Repeat this cycle as many times as necessary for the [project owner to Approve your changes](https://docs.github.com/en/enterprise/2.13/user/articles/approving-a-pull-request-with-required-reviews) and [merge your work](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request). 
+
+## Step 8. Write a Blog Post
+
+Write a blog post about the process of contributing a change to another project.  In your post, include links to everything you discuss (e.g., the project repo, your pull request). Discuss what you did, the changes you made for your feature, and the process of getting your work accepted.  What problems did you have?  What did you learn?  What would you do differently next time?
+
+If your repo received a pull request, please also talk about what it was like to get a submission.  How much did you need the author to change?  How did that process go?
+
+## Submission
+
+**NOTE: these pull requests do not count toward your Release 0.2 requirements.**
+
+When you have completed all the requirements above, please add your details to the table below.
+
+| Name          | Blog Post (URL)         | Your PR (URL) | PR(s) to Your Repo, if any (URL) |
+|---------------|-------------------------|---------------|-------------------------------|
+|Example Name   | https://example.com/blog/1 | https://github.com/example/tool-name/pulls/6 | https://github.com/example2/another-tool-name/pulls/8 |
