@@ -26,7 +26,7 @@ This release will also help you to continue to develop your blogging skills, and
 
 Start by registering with your GitHub info on the [Hacktoberfest web page](https://hacktoberfest.digitalocean.com/).
 
-You are then asked to **complete 4 pull requests** during October, doing roughly **1 pull request per week**.  All 4 PRs mus be completed by Saturday Oct 31.  You will also be required to **blog each week about your progress** (see below).
+You are then asked to **complete 4 pull requests** during October, doing roughly **1 pull request per week**.  All 4 PRs must be completed by Saturday Oct 31.  You will also be required to **blog each week about your progress** (see below).
 
 You are expected to make **steady progress** through your 4 pull requests.  That is, each one should build on the previous one in some way.  You can't, for example, fix 4 spelling mistakes in a single project.  Rather, use each pull request as an opportunity to try something new, and to push yourself a little bit further.  Your 4th PR should be more complex and larger than your first.
 
