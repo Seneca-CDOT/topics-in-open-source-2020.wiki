@@ -17,5 +17,5 @@
 
 * Watch the Video lectures
 * Do the Readings
-* Complete [[Lab 1|lab-1]] before Friday at midnight
-* Begin [[Release 0.2|release-0.2]] after your [[Lab 1|lab-1]] is finished
+* Complete [[Lab 2|lab-2]] before Friday at midnight
+* Begin [[Release 0.2|release-0.2]] after your [[Lab 2|lab-2]] is finished
