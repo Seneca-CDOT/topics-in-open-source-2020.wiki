@@ -1,0 +1,147 @@
+# Release 0.2
+
+## Due Date
+
+Saturday October 31
+
+## Overview
+
+This second release is meant to get you contributing to real open source projects, furthering your git, GitHub, and open source experience.
+
+For the month of October, we will be participating in [Hacktoberfest](https://hacktoberfest.digitalocean.com/), a yearly event to encourage new people to get involved in the open source community.
+
+I have created a [video to discuss Hacktoberfest and this release in more detail](https://www.youtube.com/watch?v=HvRUFzIT2jY), which you are encouraged to watch.
+
+You can also read my blog posts about Seneca open source students doing Hacktoberfest:
+- [2018 Summary](https://blog.humphd.org/observations-on-hacktoberfest-2018/)
+- [2019 Summary](https://blog.humphd.org/hacktoberfest-2019/)
+
+## Learning Goals
+
+The goal of this second release is to help you gain experience and confidence in contributing to open source projects through direct involvement in a number of real projects.  As a result, you will learn more about what it's like to work within the open source development community.  Finally, you will participate in a global event, and get a chance to network in the industry.
+
+This release will also help you to continue to develop your blogging skills, and practice software planning, estimating, and scheduling, as you work to complete your pull requests each week.
+
+## Hacktoberfest
+
+Start by registering with your GitHub info on the [Hacktoberfest web page](https://hacktoberfest.digitalocean.com/).
+
+You are then asked to **complete 4 pull requests** during October, doing roughly **1 pull request per week**.  All 4 PRs mus be completed by Saturday Oct 31.  You will also be required to **blog each week about your progress** (see below).
+
+You are expected to make **steady progress** through your 4 pull requests.  That is, each one should build on the previous one in some way.  You can't, for example, fix 4 spelling mistakes in a single project.  Rather, use each pull request as an opportunity to try something new, and to push yourself a little bit further.  Your 4th PR should be more complex and larger than your first.
+
+You shouldn't take on huge issues in projects you don't understand and overwhelm yourself.  But you should challenge yourself to work just a bit outside your current skill and comfort zones.  The goal is to progress in your experience, competence, and confidence.
+
+NOTE: many people "cheat" at Hacktoberfest by creating repositories that are simply lists of words, movie titles, algorithms, etc and aren't really open source projects.  Please refrain from contributing to these.  Make sure you are picking issues from real open source projects.  If you're not sure, ask your professor.
+
+### Picking Open Source Projects
+
+You can work on any GitHub hosted open source project with the following exceptions:
+
+1. You may not work on a student project, or a project for another class (e.g., I will not count PRs to the link checking repos from 0.1)
+1. You should avoid "Hacktoberfest" specific repos, which are created simply to allow people to create PRs.  Pick real open source projects.
+1. You should avoid projects that are abandoned or no longer actively maintained.  Pick active projects.
+ 
+If you are unsure whether a repo or project is acceptable, ask your professor on Slack.
+
+### Weekly Labs and Blogging
+
+Each week during October you will be asked to blog about your progress.  The labs will help you stay on track, and spread your work out during the month.  **You cannot possibly do this assignment the week or night before it is due, so manage your time well.**
+
+Your blog posts can include things like:
+
+* Which issue did your work on? Always include links to URLs so readers can find them.
+* What was the issue about?
+* What did you need to do to prepare the fix?  Was their much setup?
+* What did you need to learn in order to make the fix?
+* Explain the code for your fix.  How does it work?
+* If possible, include some kind of demo of the code before/after the fix (not all issues will lend themselves to this, but if you can, consider using screenshots, etc).
+* What research did you do?  Were there aspects of the issue that you found difficult?
+* Did you have any interesting interactions with the project maintainers?
+* What did you find difficult?  How did you overcome this?
+
+### Finding Issues to Work on
+
+Finding good issues takes time, so be patient and leave yourself plenty of time.  Also be aware that there will be thousands of other people contributing to Hacktoberfest, and competing with you for issues.
+
+Here are some links to queries and tools for finding potential issues to work on:
+
+* [Awesome For Beginners](https://github.com/MunGell/awesome-for-beginners) - a list of open source projects in various languages that are known to be welcoming to new developers
+* [Issues labelled 'Hacktoberfest'](https://github.com/search?l=&o=desc&q=label%3Ahacktoberfest+state%3Aopen&s=updated&type=Issues) - be aware that there will likely be a lot of competition for these
+* [Issues labelled 'good first issue'](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Acomments-asc+is%3Apublic+label%3A%22good+first+issue%22) - sorted by least commented.  Try different ways of sorting them, for example [by newest](https://github.com/issues?page=2&q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+sort%3Acreated-desc)
+* [Up For Grabs](https://up-for-grabs.net/#/) - curated list of projects with beginner-friendly issues
+* [Finding Open Source Projects on GitHub](https://help.github.com/en/articles/finding-open-source-projects-on-github) - an article on different ways to search for projects on GitHub
+
+Some other tips when searching for issues on GitHub:
+
+* You can specify the `user` field, if you want to limit your search to an organization or company, for example [user:microsoft](https://github.com/search?q=is%3Aopen+is%3Aissue+user%3AMicrosoft+label%3A"good+first+issue"&type=Issues) would show only issues belonging to Microsoft repos.
+* You can limit to a particular programming language using the `language` field, `language:python`.
+
+### Fixing Your Issues
+
+I have created two videos to walk you through the process of contributing to open source projects on GitHub:
+- [Adding a feature to a project](https://www.youtube.com/watch?v=s28g7yfU-vo)
+- [Fixing a bug in a project](https://www.youtube.com/watch?v=PZ1WGk4aBBU)
+
+When you find an issue that you want to work on, you are encouraged to **leave a comment** telling the project maintainers.  This will help signal to other developers that you are working on it, and (hopefully) not submit a fix.  Some people don't follow this rule, and submit fixes anyway.
+
+Submit a pull request for your fix, following all guidelines for the project (see their README and CONTRIBUTING docs).  Make sure your pull request is high quality, doesn't touch lines/files that aren't related to your fix, and has proper indenting and code formatting.  Pay attention to small things.
+
+**You are expected to make any fixes that your reviewers request** in subsequent commits.  Be professional in your communication and the code you submit.
+
+### Getting Help
+
+At every stage of your work, make sure you ask for help, and get feedback from others in the community by asking questions.  Don't struggle on your own and get stuck, or miss the due date.
+
+Please use Slack to help with communication.  If you can't get a maintainer for a repository to respond to your Issues, or give feedback on reviews, you should try and reach out on Slack.  If that doesn't work, consider switching to contribute to another repository.
+
+## Requirements
+
+You will be graded on the following.  Please make sure you have addressed everything that makes sense below:
+
+* Four (4) proper Pull Requests completed on time (i.e., not all in the final week)
+* Clear progression in your work (i.e., you did more than fix 4 spelling mistakes)
+* Professional and respectful interactions in your issue with maintainers, good communication in issues and pull requests.
+* Pull Requests should reference the Issue Number in its description (e.g., "Fixes #7: Add feature to do ..."), and include sufficient information about changes you made
+* All work is done on a new branch (e.g., if you are fixing Issue 123, use issue-123 as your branch name)
+* Proper code to fix your Issues
+* Code follows style of the original repository author(s)
+* All review comments have been addressed, and subsequent commits have been added to correct any problems.  Ideally your Pull Request is merged.
+* Blog Posts for all Pull Requests
+    * Discussion of the changes you made.  What was your process?  What did you learn?  What would you do differently next time, or what worked and you would do again?
+    * Link to the Issues you filed, and discuss the bug/problem/addition you wanted to address.
+    * Link to the Pull Requests you created, and discuss the fix.
+    * Link to the Pull Requests you reviewed, and discuss what you did and found.
+    * Discussion of what you did to address your review comments.
+
+## Submission
+
+When you have completed all the requirements above, please add a section below following the given template, including all necessary links to issues, pull requests, and blog posts:
+
+***
+
+#### [GitHubUserName](https://github.com/GitHubUserName) - Student Name
+
+##### Issues
+
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
+* https://github.com/example3/issues/3
+* https://github.com/example4/issues/4
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+1. https://github.com/example3/pull/3
+1. https://github.com/example4/pull/4
+
+##### Blog Posts
+
+1. https://student.blog.com/hacktoberfest-week-one
+1. https://student.blog.com/hacktoberfest-week-two
+1. https://student.blog.com/hacktoberfest-week-three
+1. https://student.blog.com/hacktoberfest-week-four
+1. https://student.blog.com/hacktoberfest-recap
+
+***
