@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 |Alexander Hugh|https://medium.com/@ahugh2000/release-0-1-complete-549e24ce621d|https://github.com/Supercraft888/lFinder|Node.js|
 Minh Huy Nguyen | https://x7z.net/getting-started-release01 | https://github.com/VietnameZe/insane-cli | Node.js |
 |Thomas-Jayrell LeBlanc|https://tjstavern24697521.wordpress.com/2020/09/26/release-0-1-my-first-time-with-python/|https://github.com/IcemanEtika/deadlinkz|Python|
+|Danish Ali Mussa |https://medium.com/@danishali_mussa/release-01-580dd3d1c929|https://github.com/danishalim/URLChecker|Node.js|
