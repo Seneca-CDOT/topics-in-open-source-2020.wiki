@@ -136,3 +136,4 @@ When you have completed all the requirements above, please add your details to t
 |Abu Zayed Kazi Masudan Nabi|https://www.abuzayed.ca/my-blog/osd600/2020/09/26/checklinkcli2-first-release-0-1/|https://github.com/abuZayed15/check-link|C#|
 |Alexander Hugh|https://medium.com/@ahugh2000/release-0-1-complete-549e24ce621d|https://github.com/Supercraft888/lFinder|Node.js|
 Minh Huy Nguyen | https://x7z.net/getting-started-release01 | https://github.com/VietnameZe/insane-cli | Node.js |
+|Thomas-Jayrell LeBlanc|https://tjstavern24697521.wordpress.com/2020/09/26/release-0-1-my-first-time-with-python/|https://github.com/IcemanEtika/deadlinkz|Python|
