@@ -132,3 +132,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Badal Sarkar|https://badalsarkar.ca/blog-opensource/opensource/Reviewing-code/|https://github.com/eunbeek/findBrokenGlass|https://github.com/badalsarkar/Blink|Eunbee Kim|
 |Nesa Bertanico|https://nesabyte.wordpress.com/2020/09/25/judging-me-softly-bapples/|https://github.com/rjayroso/haystack-link-checker|https://github.com/NesaByte/Bapples|Ruby Bautista|
 |Alexander Hugh|https://medium.com/@ahugh2000/lab-1-for-release-0-1-9479235acf8d|https://github.com/phast184/link-checker-tool|https://github.com/Supercraft888/lFinder|Thanh Tien Phat Nguyen|
+|Jennifer Croft | https://dev.to/strawberries73/osd600-lab-1-link-checker-2fce| https://github.com/phast184/link-checker-tool|
