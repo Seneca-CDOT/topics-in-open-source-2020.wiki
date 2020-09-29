@@ -131,8 +131,8 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Mintae Kim | https://mintaedotblog.wordpress.com/2020/09/25/lab1-dead-link-checker-review/ | https://github.com/rjayroso/haystack-link-checker/issues/4 | https://github.com/sonechca/Dead_Link_Checker | Eunbee Kim, Calvin |
 |Badal Sarkar|https://badalsarkar.ca/blog-opensource/opensource/Reviewing-code/|https://github.com/eunbeek/findBrokenGlass|https://github.com/badalsarkar/Blink|Eunbee Kim|
 |Nesa Bertanico|https://nesabyte.wordpress.com/2020/09/25/judging-me-softly-bapples/|https://github.com/rjayroso/haystack-link-checker|https://github.com/NesaByte/Bapples|Ruby Bautista|
-|Alexander Hugh|https://medium.com/@ahugh2000/lab-1-for-release-0-1-9479235acf8d|https://github.com/phast184/link-checker-tool|https://github.com/Supercraft888/lFinder|Thanh Tien Phat Nguyen|
+|Alexander Hugh|https://medium.com/@ahugh2000/lab-1-for-release-0-1-9479235acf8d|https://github.com/phast184/link-checker-tool|https://github.com/Supercraft888/lFinder|Thanh Tien Phat Nguyen, Jianpeng Zhang|
 |Jennifer Croft | https://dev.to/strawberries73/osd600-lab-1-link-checker-2fce| https://github.com/phast184/link-checker-tool|
 |Mohammed Niaz Ul Haque | https://dev.to/niazulhaque  (2 links here)| https://github.com/sanji11/find-broken-link | https://github.com/Niaz-Ul-Haque/nlinks | Sanjida Afrin
-|Danish Ali Mussa|https://medium.com/@danishali_mussa/reviewing-and-going-through-foreign-code-6dd7e223d5f7|https://github.com/lixiaoqity/testLink/ https://github.com/hyunjiLeeTech/URL-FI/|https://github.com/danishalim/URLChecker|
+|Danish Ali Mussa|https://medium.com/@danishali_mussa/reviewing-and-going-through-foreign-code-6dd7e223d5f7|https://github.com/lixiaoqity/testLink/ https://github.com/hyunjiLeeTech/URL-FI/|https://github.com/danishalim/URLChecker|N/A
 | Jianpeng Zhang |https://damontui.blogspot.com/2020/09/week2-lab1.html|https://github.com/Supercraft888/lFinder|https://github.com/tuidamon/Webpage-status-checking-tool|N/A
