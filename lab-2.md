@@ -93,3 +93,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Your PR (URL) | PR(s) to Your Repo, if any (URL) |
 |---------------|-------------------------|---------------|-------------------------------|
 |Example Name   | https://example.com/blog/1 | https://github.com/example/tool-name/pulls/6 | https://github.com/example2/another-tool-name/pulls/8 |
+|Joseph (Joey) Assal | TODO | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/pull/4 | N/A | 
