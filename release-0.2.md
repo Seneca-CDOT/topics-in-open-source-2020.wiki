@@ -26,7 +26,7 @@ This release will also help you to continue to develop your blogging skills, and
 
 Start by registering with your GitHub info on the [Hacktoberfest web page](https://hacktoberfest.digitalocean.com/).
 
-You are then asked to **complete 4 pull requests** during October, doing roughly **1 pull request per week**.  All 4 PRs must be completed by Saturday Oct 31.  You will also be required to **blog each week about your progress** (see below).
+You are then asked to **complete 4 pull requests** during October, doing roughly **1 pull request per week**.  All 4 PRs must be completed by Saturday Oct 31, and you are asked to work on **3 separate repos/projects** (i.e., you can't do all 4 PRs in one project).  You will also be required to **blog each week about your progress** (see below).
 
 You are expected to make **steady progress** through your 4 pull requests.  That is, each one should build on the previous one in some way.  You can't, for example, fix 4 spelling mistakes in a single project.  Rather, use each pull request as an opportunity to try something new, and to push yourself a little bit further.  Your 4th PR should be more complex and larger than your first.
 
@@ -41,6 +41,7 @@ You can work on any GitHub hosted open source project with the following excepti
 1. You may not work on a student project, or a project for another class (e.g., I will not count PRs to the link checking repos from 0.1)
 1. You should avoid "Hacktoberfest" specific repos, which are created simply to allow people to create PRs.  Pick real open source projects.
 1. You should avoid projects that are abandoned or no longer actively maintained.  Pick active projects.
+1. You need to work on 3 different project repos during the month.
  
 If you are unsure whether a repo or project is acceptable, ask your professor on Slack.
 
@@ -99,7 +100,7 @@ Please use Slack to help with communication.  If you can't get a maintainer for 
 
 You will be graded on the following.  Please make sure you have addressed everything that makes sense below:
 
-* Four (4) proper Pull Requests completed on time (i.e., not all in the final week)
+* Four (4) proper Pull Requests completed on time (i.e., not all in the final week) and including at least 3 different project repos.
 * Clear progression in your work (i.e., you did more than fix 4 spelling mistakes)
 * Professional and respectful interactions in your issue with maintainers, good communication in issues and pull requests.
 * Pull Requests should reference the Issue Number in its description (e.g., "Fixes #7: Add feature to do ..."), and include sufficient information about changes you made
