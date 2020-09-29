@@ -94,3 +94,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|---------------|-------------------------------|
 |Example Name   | https://example.com/blog/1 | https://github.com/example/tool-name/pulls/6 | https://github.com/example2/another-tool-name/pulls/8 |
 |Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/09/osd-600-lab-2.html | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/pull/4 | https://github.com/joey2031/OSD600-Release0.1/pull/6 | 
+| Chris Pinkney | https://dev.to/chrispinkney/quick-open-source-lab-3-update-162j | [Here](https://github.com/pyvelkov/DeadLinkage/pull/10) & [Here](https://github.com/pyvelkov/DeadLinkage/pull/11) | https://github.com/chrispinkney/He-s-Dead-Jim/pull/15 |
