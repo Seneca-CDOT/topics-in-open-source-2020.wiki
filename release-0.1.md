@@ -138,3 +138,4 @@ When you have completed all the requirements above, please add your details to t
 Minh Huy Nguyen | https://x7z.net/getting-started-release01 | https://github.com/VietnameZe/insane-cli | Node.js |
 |Thomas-Jayrell LeBlanc|https://tjstavern24697521.wordpress.com/2020/09/26/release-0-1-my-first-time-with-python/|https://github.com/IcemanEtika/deadlinkz|Python|
 |Danish Ali Mussa |https://medium.com/@danishali_mussa/release-01-580dd3d1c929|https://github.com/danishalim/URLChecker|Node.js|
+|Jianpeng Zhang |https://www.blogger.com/blog/post/edit/1188195736783893006/7053187206253006951|https://github.com/tuidamon/Webpage-status-checking-tool|Node.js|
