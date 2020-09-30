@@ -104,3 +104,4 @@ When you have completed all the requirements above, please add your details to t
 | Minh Huy Nguyen | to be updated | https://github.com/tuidamon/Webpage-status-checking-tool/pull/4 | https://github.com/VietnameZe/insane-cli/pull/7 | 
 | Mintae Kim | to be updated | https://github.com/rjayroso/haystack-link-checker/pull/5 | N/A | 
 | Roger Yu | to be updated | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/8 | https://github.com/rogercyyu/cligon-url-checker/pull/6 |
+| Eunbee Kim | to be updated | https://github.com/jossiey/LinkChecker-CmdLC/pull/10 | N/A |
