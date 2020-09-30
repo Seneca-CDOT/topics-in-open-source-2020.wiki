@@ -101,3 +101,4 @@ When you have completed all the requirements above, please add your details to t
 | Jennifer Croft | To be updated | https://github.com/joey2031/OSD600-Release0.1/pull/6 | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/pull/4 |
 | Tim Roberts | https://dps909tddr.tech.blog/lab-2-my-first-pr/ | https://github.com/Metropass/url_tester/pull/2 | N/A |
 |Ekaterina Grinberg | to be updated | https://github.com/Supercraft888/lFinder/pull/10 | - |
+| Minh Huy Nguyen | to be updated | https://github.com/tuidamon/Webpage-status-checking-tool/pull/4 | https://github.com/VietnameZe/insane-cli/pull/7 | 
