@@ -102,3 +102,4 @@ When you have completed all the requirements above, please add your details to t
 | Tim Roberts | https://dps909tddr.tech.blog/lab-2-my-first-pr/ | https://github.com/Metropass/url_tester/pull/2 | N/A |
 |Ekaterina Grinberg | to be updated | https://github.com/Supercraft888/lFinder/pull/10 | - |
 | Minh Huy Nguyen | to be updated | https://github.com/tuidamon/Webpage-status-checking-tool/pull/4 | https://github.com/VietnameZe/insane-cli/pull/7 | 
+| Mintae Kim | to be updated | https://github.com/rjayroso/haystack-link-checker/pull/5 | N/A | 
