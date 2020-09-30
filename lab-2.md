@@ -97,3 +97,4 @@ When you have completed all the requirements above, please add your details to t
 | Chris Pinkney | https://dev.to/chrispinkney/quick-open-source-lab-3-update-162j | [Here](https://github.com/pyvelkov/DeadLinkage/pull/10) & [Here](https://github.com/pyvelkov/DeadLinkage/pull/11) | [Here](https://github.com/chrispinkney/He-s-Dead-Jim/pull/15) & [Here](https://github.com/chrispinkney/He-s-Dead-Jim/pull/16) |
 | Khoi Nguyen Vu (Tony) | To be updated | https://github.com/isabellaliu77/urlChecker/pull/7 | |
 | Hyunji Lee | To be updated | https://github.com/lixiaoqity/testLink/pull/7 | |
+| Paul Sin | N/A | https://github.com/rogercyyu/cligon-url-checker/pull/6 | N/A |
