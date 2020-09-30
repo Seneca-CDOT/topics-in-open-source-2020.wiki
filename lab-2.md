@@ -96,3 +96,4 @@ When you have completed all the requirements above, please add your details to t
 |Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/09/osd-600-lab-2.html | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/pull/4 | https://github.com/joey2031/OSD600-Release0.1/pull/6 | 
 | Chris Pinkney | https://dev.to/chrispinkney/quick-open-source-lab-3-update-162j | [Here](https://github.com/pyvelkov/DeadLinkage/pull/10) & [Here](https://github.com/pyvelkov/DeadLinkage/pull/11) | [Here](https://github.com/chrispinkney/He-s-Dead-Jim/pull/15) & [Here](https://github.com/chrispinkney/He-s-Dead-Jim/pull/16) |
 | Khoi Nguyen Vu (Tony) | To be updated | https://github.com/isabellaliu77/urlChecker/pull/7 | |
+| Hyunji Lee | To be updated | https://github.com/lixiaoqity/testLink/pull/7 | |
