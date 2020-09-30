@@ -137,3 +137,4 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 |Danish Ali Mussa|https://medium.com/@danishali_mussa/reviewing-and-going-through-foreign-code-6dd7e223d5f7|https://github.com/lixiaoqity/testLink/ https://github.com/hyunjiLeeTech/URL-FI/|https://github.com/danishalim/URLChecker|N/A
 | Jianpeng Zhang |https://damontui.blogspot.com/2020/09/week2-lab1.html|https://github.com/Supercraft888/lFinder|https://github.com/tuidamon/Webpage-status-checking-tool|N/A
 | Paul Sin | https://osd600.blogspot.com/2020/09/working-with-others.html | https://github.com/MLJBrackett/link-check|https://github.com/jiyoungsin/OSD_A1_Tool| Michael Brackett
+| Mamadou Diallo | https://mamadou--diallo.blogspot.com/2020/09/reviewing-code.html | https://github.com/NathanPang001/PYLinkChecker |https://github.com/mamadou-diallo/HTML-Link-Reviewer-| Nathan Pang
