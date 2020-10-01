@@ -105,4 +105,4 @@ When you have completed all the requirements above, please add your details to t
 | Mintae Kim | to be updated | https://github.com/rjayroso/haystack-link-checker/pull/5 | N/A | 
 | Roger Yu | to be updated | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/8 | https://github.com/rogercyyu/cligon-url-checker/pull/6 |
 | Eunbee Kim | to be updated | https://github.com/jossiey/LinkChecker-CmdLC/pull/10 | N/A |
-| Pedro Fonseca | https://medium.com/@pedrofonsecadev/newissue-then-pullrequest-1161d67a47e3 | N/A |
+| Pedro Fonseca | https://medium.com/@pedrofonsecadev/newissue-then-pullrequest-1161d67a47e3 | https://github.com/Shinh18/urltester/pull/1| N/A |
