@@ -140,3 +140,4 @@ Minh Huy Nguyen | https://x7z.net/getting-started-release01 | https://github.com
 |Danish Ali Mussa |https://medium.com/@danishali_mussa/release-01-580dd3d1c929|https://github.com/danishalim/URLChecker|Node.js|
 |Jianpeng Zhang |https://www.blogger.com/blog/post/edit/1188195736783893006/7053187206253006951|https://github.com/tuidamon/Webpage-status-checking-tool|Node.js|
 |Paul Sin |https://osd600.blogspot.com/2020/09/we-are-off.html|https://github.com/jiyoungsin/OSD_A1_Tool|bash|
+| Anthony Slater | https://dev.to/slaterslater/introducing-gustavo-1n3b | https://github.com/slaterslater/gustavo | Python |
