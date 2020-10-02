@@ -129,4 +129,4 @@ When you have completed all the requirements above, please add your details to t
 |Michael Brackett|https://dev.to/mljbrackett/osd-lab2-4ecf|https://github.com/sonechca/Dead_Link_Checker/pull/5| N/A
 |Matthew Stewardson|https://matthew-k-stewardson.blogspot.com/2020/10/week-3-lab-2.html|https://github.com/yzwdroid/goURL/pull/4|N/A|
 |Alexander Hugh|https://medium.com/@ahugh2000/making-changes-and-more-cli-stuffs-23f1e88d5634|https://github.com/sanji11/find-broken-link/pull/11|https://github.com/Supercraft888/lFinder/pull/14 and https://github.com/Supercraft888/lFinder/pull/12|
-|Badal Sarkar|To be posted |https://github.com/VietnameZe/insane-cli/pull/7||
+|Badal Sarkar|http://badalsarkar.ca/blog-opensource/opensource/My-First-PR/ |https://github.com/VietnameZe/insane-cli/pull/7||
