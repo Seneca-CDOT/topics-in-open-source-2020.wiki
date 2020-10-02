@@ -127,3 +127,4 @@ When you have completed all the requirements above, please add your details to t
 |Mamadou Diallo| https://mamadou--diallo.blogspot.com/2020/10/improving-others-code.html | https://github.com/NathanPang001/PYLinkChecker/pull/7 | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/pull/6 |
 |Ruby Anne Bautista|https://medium.com/@rabautista/of-becoming-a-contributor-6d37b971ec36|https://github.com/Metropass/url_tester/pull/6| N/A
 |Michael Brackett|https://dev.to/mljbrackett/osd-lab2-4ecf|https://github.com/sonechca/Dead_Link_Checker/pull/5| N/A
+|Matthew Stewardson|https://matthew-k-stewardson.blogspot.com/2020/10/week-3-lab-2.html|https://github.com/yzwdroid/goURL/pull/4|N/A|
