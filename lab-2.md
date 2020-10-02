@@ -123,7 +123,7 @@ When you have completed all the requirements above, please add your details to t
 | Philip Golovin | https://1jz.tech.blog/2020/10/02/leaving-my-mark/ | https://github.com/tonyvugithub/GoURLsCheckerCLI/pull/6 | [1](https://github.com/1jz/WISA/pull/12) and [2](https://github.com/1jz/WISA/pull/10) |
 |Mohammed Niaz Ul Haque |https://dev.to/niazulhaque/first-ever-pr-job-hunting-starts-hacktober-is-here-5dbe |https://github.com/joelazwar/linkChek/pull/8
 |Raymond Rambo |https://dev.to/fluentinstroll/what-is-rejection-even-16ip | https://github.com/danishalim/URLChecker/pull/3 |
-|Jongwon Jang| to be updated | https://github.com/jiyoungsin/OSD_A1_Tool/pull/7 | N/A |
+|Jongwon Jang|https://jongwon-jang.blogspot.com/2020/10/w3-lab2-first-pull-request.html| https://github.com/jiyoungsin/OSD_A1_Tool/pull/7 | N/A |
 |Mamadou Diallo| https://mamadou--diallo.blogspot.com/2020/10/improving-others-code.html | https://github.com/NathanPang001/PYLinkChecker/pull/7 | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/pull/6 |
 |Ruby Anne Bautista|https://medium.com/@rabautista/of-becoming-a-contributor-6d37b971ec36|https://github.com/Metropass/url_tester/pull/6| N/A
 |Michael Brackett|https://dev.to/mljbrackett/osd-lab2-4ecf|https://github.com/sonechca/Dead_Link_Checker/pull/5| N/A
