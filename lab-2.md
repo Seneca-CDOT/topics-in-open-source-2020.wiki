@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 |Raymond Rambo |https://dev.to/fluentinstroll/what-is-rejection-even-16ip | https://github.com/danishalim/URLChecker/pull/3 |
 |Jongwon Jang| to be updated | https://github.com/jiyoungsin/OSD_A1_Tool/pull/7 | N/A |
 |Mamadou Diallo| https://mamadou--diallo.blogspot.com/2020/10/improving-others-code.html | https://github.com/NathanPang001/PYLinkChecker/pull/7 | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/pull/6 |
+|Ruby Anne Bautista|https://medium.com/@rabautista/of-becoming-a-contributor-6d37b971ec36|https://github.com/Metropass/url_tester/pull/6| N/A
