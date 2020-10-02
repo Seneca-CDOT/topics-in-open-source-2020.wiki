@@ -120,3 +120,4 @@ When you have completed all the requirements above, please add your details to t
 | Junyong Liu | https://jliu396.blogspot.com/2020/10/osd-lab2-pull-request.html | https://github.com/StellaJung-Student/http-parser/pull/7 | N/A |
 | Nathan Pang | https://osdnathanp.wordpress.com/2020/10/02/lab-2/ | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/pull/6 | [Here](https://github.com/NathanPang001/PYLinkChecker/pull/7) or [Here](https://github.com/NathanPang001/PYLinkChecker/pull/5) |
 | Sanjida Afrin | https://medium.com/@safrin2/will-you-accept-my-pull-request-9bd7b4005e34 | [PR-1](https://github.com/Supercraft888/lFinder/pull/12) & [PR-2](https://github.com/Supercraft888/lFinder/pull/14) | https://github.com/sanji11/find-broken-link/pull/11 |
+| Philip Golovin | https://1jz.tech.blog/2020/10/02/leaving-my-mark/ | https://github.com/tonyvugithub/GoURLsCheckerCLI/pull/6 | [1](https://github.com/1jz/WISA/pull/12) and [2](https://github.com/1jz/WISA/pull/10) |
