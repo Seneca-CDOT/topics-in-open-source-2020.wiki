@@ -116,3 +116,4 @@ When you have completed all the requirements above, please add your details to t
 | Nesa Bertanico | https://nesabyte.wordpress.com/2020/10/01/bapples-wants-to-be-written-in-python/ | https://github.com/rjayroso/haystack-link-checker/pull/11 | https://github.com/NesaByte/Bapples/pull/10
 | Jie Yang | https://jyangblogs.wordpress.com/2020/10/02/reflection-on-pull-request/ | https://github.com/eunbeek/findBrokenGlass/pull/8 | https://github.com/jossiey/LinkChecker-CmdLC/pull/10 |
 | Leon Li | update soon | https://github.com/zjjiang2/project-checkurl/pull/8 | https://github.com/lixiaoqity/testLink/pull/7 |
+| Zongwei Yang | https://dev.to/yzwdroid/lab-1-first-pr-1ome | https://github.com/1jz/WISA/pull/10#issue-496292834 | https://github.com/yzwdroid/goURL/pull/4 |
