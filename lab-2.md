@@ -118,3 +118,4 @@ When you have completed all the requirements above, please add your details to t
 | Leon Li | update soon | https://github.com/zjjiang2/project-checkurl/pull/8 | https://github.com/lixiaoqity/testLink/pull/7 |
 | Zongwei Yang | https://dev.to/yzwdroid/lab-1-first-pr-1ome | https://github.com/1jz/WISA/pull/10#issue-496292834 | https://github.com/yzwdroid/goURL/pull/4 |
 | Junyong Liu | https://jliu396.blogspot.com/2020/10/osd-lab2-pull-request.html | https://github.com/StellaJung-Student/http-parser/pull/7 | N/A |
+| Nathan Pang | https://osdnathanp.wordpress.com/2020/10/02/lab-2/ | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/pull/6 | [Here](https://github.com/NathanPang001/PYLinkChecker/pull/7) or [Here](https://github.com/NathanPang001/PYLinkChecker/pull/5) |
