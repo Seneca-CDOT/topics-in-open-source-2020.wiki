@@ -103,7 +103,7 @@ When you have completed all the requirements above, please add your details to t
 |Ekaterina Grinberg | https://medium.com/@egrinberg/lab-2-dps909-4a8de0fd9eab | https://github.com/Supercraft888/lFinder/pull/10 | - |
 | Minh Huy Nguyen | https://x7z.net/first-pull-request-lab2-osd | https://github.com/tuidamon/Webpage-status-checking-tool/pull/4 | https://github.com/VietnameZe/insane-cli/pull/7 | 
 | Mintae Kim | https://mintaedotblog.wordpress.com/2020/10/02/lab2-first-pull-request/ | https://github.com/rjayroso/haystack-link-checker/pull/5 | https://github.com/sonechca/Dead_Link_Checker/pull/5 | 
-| Roger Yu | https://ryudeveloper.wordpress.com/2020/10/01/lab-2-one-more-feature/ | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/8 | https://github.com/rogercyyu/cligon-url-checker/pull/6 |
+| Roger Yu | https://ryudeveloper.wordpress.com/2020/10/01/lab-2-one-more-feature/ | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/8 https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/9 | https://github.com/rogercyyu/cligon-url-checker/pull/6 |
 | Eunbee Kim | https://ekim105.wordpress.com/2020/10/01/git-pull-request/ | https://github.com/jossiey/LinkChecker-CmdLC/pull/10 | https://github.com/eunbeek/findBrokenGlass/pull/8 |
 | Pedro Fonseca | https://medium.com/@pedrofonsecadev/newissue-then-pullrequest-1161d67a47e3 | https://github.com/Shinh18/urltester/pull/1| N/A |
 | Muskan Shinh | https://muskanshinh.wordpress.com/2020/10/02/lab-2/ | https://github.com/chawlapalak/Url-Inspector/pull/7 | https://github.com/Shinh18/urltester/pull/1 |
