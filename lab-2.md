@@ -111,4 +111,5 @@ When you have completed all the requirements above, please add your details to t
 | Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/10/open-source-progression-lab-2.html | [PR-1](https://github.com/chrispinkney/He-s-Dead-Jim/pull/15) & [PR-2](https://github.com/chrispinkney/He-s-Dead-Jim/pull/16) | [PR-1](https://github.com/pyvelkov/DeadLinkage/pull/10) & [PR-2](https://github.com/pyvelkov/DeadLinkage/pull/11) |
 | Stella Jung | https://sostellajung.blogspot.com/2020/10/experience-about-contribution-to-fix.html | https://github.com/joelazwar/linkChek/pull/6 | N/A |
 | Royce Ayroso-Ong | To be updated | https://github.com/NesaByte/Bapples/pull/10 | [PR-1](https://github.com/rjayroso/haystack-link-checker/pull/5) & [PR-2](https://github.com/rjayroso/haystack-link-checker/pull/11) |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/pull-request-3l81 | https://github.com/abuZayed15/check-link/pull/14 and https://github.com/Wei-J-Huang/dlcheck/pull/8 | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/8
 
