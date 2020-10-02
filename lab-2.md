@@ -114,3 +114,4 @@ When you have completed all the requirements above, please add your details to t
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/pull-request-3l81 | https://github.com/abuZayed15/check-link/pull/14 and https://github.com/Wei-J-Huang/dlcheck/pull/8 | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/8
 | Abdulbasid Guled | https://dev.to/hyperthd/preparing-for-hacktoberfest-lab-2-5c73 | https://github.com/chrispinkney/He-s-Dead-Jim/pull/17 https://github.com/IcemanEtika/deadlinkz/pull/3 | https://github.com/HyperTHD/URLAutomationMachine/pull/3
 | Nesa Bertanico | https://nesabyte.wordpress.com/2020/10/01/bapples-wants-to-be-written-in-python/ | https://github.com/rjayroso/haystack-link-checker/pull/11 | https://github.com/NesaByte/Bapples/pull/10
+| Jie Yang | https://jyangblogs.wordpress.com/2020/10/02/reflection-on-pull-request/ | https://github.com/eunbeek/findBrokenGlass/pull/8 | https://github.com/jossiey/LinkChecker-CmdLC/pull/10 |
