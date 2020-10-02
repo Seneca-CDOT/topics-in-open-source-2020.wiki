@@ -122,3 +122,4 @@ When you have completed all the requirements above, please add your details to t
 | Sanjida Afrin | https://medium.com/@safrin2/will-you-accept-my-pull-request-9bd7b4005e34 | [PR-1](https://github.com/Supercraft888/lFinder/pull/12) & [PR-2](https://github.com/Supercraft888/lFinder/pull/14) | https://github.com/sanji11/find-broken-link/pull/11 |
 | Philip Golovin | https://1jz.tech.blog/2020/10/02/leaving-my-mark/ | https://github.com/tonyvugithub/GoURLsCheckerCLI/pull/6 | [1](https://github.com/1jz/WISA/pull/12) and [2](https://github.com/1jz/WISA/pull/10) |
 |Mohammed Niaz Ul Haque |https://dev.to/niazulhaque/first-ever-pr-job-hunting-starts-hacktober-is-here-5dbe |https://github.com/joelazwar/linkChek/pull/8
+|Raymond Rambo |https://dev.to/fluentinstroll/what-is-rejection-even-16ip | https://github.com/danishalim/URLChecker/pull/3 |
