@@ -138,4 +138,5 @@ Leon Li | https://gonewiththewind1982.blogspot.com | https://github.com/tianlang
 | Jianpeng Zhang |https://damontui.blogspot.com/2020/09/week2-lab1.html|https://github.com/Supercraft888/lFinder|https://github.com/tuidamon/Webpage-status-checking-tool|N/A
 | Paul Sin | https://osd600.blogspot.com/2020/09/working-with-others.html | https://github.com/MLJBrackett/link-check|https://github.com/jiyoungsin/OSD_A1_Tool| Michael Brackett
 | Mamadou Diallo | https://mamadou--diallo.blogspot.com/2020/09/reviewing-code.html | https://github.com/NathanPang001/PYLinkChecker |https://github.com/mamadou-diallo/HTML-Link-Reviewer-| Nathan Pang
-| Nathan Pang | https://osdnathanp.wordpress.com/2020/09/30/lab-1/ | https://github.com/mamadou-diallo/HTML-Link-Reviewer- | https://github.com/NathanPang001/PYLinkChecker | Mamadou Diallo
+| Nathan Pang | https://osdnathanp.wordpress.com/2020/09/30/lab-1/ | https://github.com/mamadou-diallo/HTML-Link-Reviewer- | https://github.com/NathanPang001/PYLinkChecker | Mamadou Diallo |
+| Anthony Slater | https://dev.to/slaterslater/reviewing-urlchecker-1ngg | https://github.com/danishalim/URLChecker | https://github.com/slaterslater/gustavo | N/A |
