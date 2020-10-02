@@ -123,3 +123,4 @@ When you have completed all the requirements above, please add your details to t
 | Philip Golovin | https://1jz.tech.blog/2020/10/02/leaving-my-mark/ | https://github.com/tonyvugithub/GoURLsCheckerCLI/pull/6 | [1](https://github.com/1jz/WISA/pull/12) and [2](https://github.com/1jz/WISA/pull/10) |
 |Mohammed Niaz Ul Haque |https://dev.to/niazulhaque/first-ever-pr-job-hunting-starts-hacktober-is-here-5dbe |https://github.com/joelazwar/linkChek/pull/8
 |Raymond Rambo |https://dev.to/fluentinstroll/what-is-rejection-even-16ip | https://github.com/danishalim/URLChecker/pull/3 |
+|Jongwon Jang| to be updated | https://github.com/jiyoungsin/OSD_A1_Tool/pull/7 | N/A |
