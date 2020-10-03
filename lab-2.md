@@ -131,4 +131,4 @@ When you have completed all the requirements above, please add your details to t
 |Alexander Hugh|https://medium.com/@ahugh2000/making-changes-and-more-cli-stuffs-23f1e88d5634|https://github.com/sanji11/find-broken-link/pull/11|https://github.com/Supercraft888/lFinder/pull/14 and https://github.com/Supercraft888/lFinder/pull/12|
 |Badal Sarkar|http://badalsarkar.ca/blog-opensource/opensource/My-First-PR/ |https://github.com/VietnameZe/insane-cli/pull/7|
 |Bing Pan| https://dev.to/bpan2/learning-from-working-on-other-s-project-1o8h | https://github.com/badalsarkar/Blink/pull/3 | N/A|
-| Palak Chawla|Upcoming | https://github.com/egrinberg/Utest/pull/3 |https://github.com/chawlapalak/Url-Inspector/pull/7|
+| Palak Chawla|https://www.blogger.com/blog/post/edit/8121618679391583778/8276136230877741527?hl=en| https://github.com/egrinberg/Utest/pull/3 |https://github.com/chawlapalak/Url-Inspector/pull/7|
