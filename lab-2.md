@@ -141,3 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Isabella Liu | https://dev.to/isabellaliu77/lab-2-update-756 | https://github.com/1jz/WISA/pull/12 | https://github.com/isabellaliu77/urlChecker/pull/7 |
 |Mohammed Ahmed (Mo) | https://medium.com/@moho472/working-on-github-162238d7dc1b | [PR-1](https://github.com/mozilla/OpenWPM/pull/754), [PR-2](https://github.com/mozilla/kitsune/pull/4541), [PR-3](https://github.com/HyperTHD/URLAutomationMachine/pull/3) | [Ruby's](https://github.com/Metropass/url_tester/pull/6), [Tim's](https://github.com/Metropass/url_tester/pull/2)
 |Zong Jin Jiang| https://zjjiang2.blogspot.com/2020/10/lab-2-blog.html | https://github.com/Jasper-Mui/me-check-links/pull/7 | https://github.com/zjjiang2/project-checkurl/pull/10 |
+|Devansh Shah|https://dev.to/zg3d/fork-issue-pull-merge-3bd6 | https://github.com/hyunjiLeeTech/URL-FI/pull/7 , https://github.com/joey2031/OSD600-Release0.1/pull/8.|
