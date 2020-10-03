@@ -135,3 +135,4 @@ When you have completed all the requirements above, please add your details to t
 |Jasper Mui | https://wordpress.com/block-editor/post/muioverflow.wordpress.com/95| https://github.com/Wei-J-Huang/dlcheck/pull/11||
 |Matthew Ross | https://os-discovery.blogspot.com/2020/10/pulling-my-weight.html | https://github.com/Jasper-Mui/me-check-links/pull/5 | https://github.com/matt-ross16/CheckMyLinks/pull/10 |
 |Wei Huang | https://weihuangosd.blogspot.com/2020/10/first-github-pull-request.html | https://github.com/zjjiang2/project-checkurl/pull/10 | https://github.com/Wei-J-Huang/dlcheck/pull/11 |
+|Joel Azwar | https://joelazwaros.blogspot.com/2020/10/pull-requestin.html | https://github.com/abuZayed15/check-link/pull/15 | https://github.com/joelazwar/linkChek/pull/6 |
