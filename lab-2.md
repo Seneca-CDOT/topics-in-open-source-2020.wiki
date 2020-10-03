@@ -132,3 +132,4 @@ When you have completed all the requirements above, please add your details to t
 |Badal Sarkar|http://badalsarkar.ca/blog-opensource/opensource/My-First-PR/ |https://github.com/VietnameZe/insane-cli/pull/7|
 |Bing Pan| https://dev.to/bpan2/learning-from-working-on-other-s-project-1o8h | https://github.com/badalsarkar/Blink/pull/3 | N/A|
 | Palak Chawla|https://www.blogger.com/blog/post/edit/8121618679391583778/8276136230877741527?hl=en| https://github.com/egrinberg/Utest/pull/3 |https://github.com/chawlapalak/Url-Inspector/pull/7|
+|Jasper Mui | https://wordpress.com/block-editor/post/muioverflow.wordpress.com/95| https://github.com/Wei-J-Huang/dlcheck/pull/11||
