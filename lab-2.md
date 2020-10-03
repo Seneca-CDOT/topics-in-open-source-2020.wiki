@@ -138,3 +138,4 @@ When you have completed all the requirements above, please add your details to t
 |Joel Azwar | https://joelazwaros.blogspot.com/2020/10/pull-requestin.html | https://github.com/abuZayed15/check-link/pull/15 | https://github.com/joelazwar/linkChek/pull/6 |
 |Thomas-Jayrell LeBlanc| https://tjstavern24697521.wordpress.com/2020/10/02/lab-2-pull-requests/ | https://github.com/slaterslater/gustavo/pull/1 | https://github.com/IcemanEtika/deadlinkz/pull/3 |
 |Abu Zayed Kazi| https://www.abuzayed.ca/my-blog/osd600/2020/10/03/lab2-the-prep-for-hacktoberfest/ | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/9 | [PR-1](https://github.com/abuZayed15/check-link/pull/14) & [PR-2](https://github.com/abuZayed15/check-link/pull/15) |
+| Isabella Liu | https://dev.to/isabellaliu77/lab-2-update-756 | https://github.com/1jz/WISA/pull/12 | https://github.com/isabellaliu77/urlChecker/pull/7 |
