@@ -144,3 +144,5 @@ When you have completed all the requirements above, please add your details to t
 |Devansh Shah|https://dev.to/zg3d/fork-issue-pull-merge-3bd6 | https://github.com/hyunjiLeeTech/URL-FI/pull/7 , https://github.com/joey2031/OSD600-Release0.1/pull/8.|
 |Danish Ali Mussa|https://medium.com/@danishali_mussa/gotta-make-that-pull-request-c2452d567f96|https://github.com/hyunjiLeeTech/URL-FI/pull/9|N/A
 |Jianpeng Zhang|https://damontui.blogspot.com/2020/10/week3lab2.html|https://github.com/sanji11/find-broken-link/pull/13|https://github.com/tuidamon/Webpage-status-checking-tool/pull/4
+| Anthony Slater | https://dev.to/slaterslater/refactoring-verify-url-2p45 | https://github.com/abhaseen/Verify-URL/pull/9 | https://github.com/slaterslater/gustavo/pull/1 |
+
