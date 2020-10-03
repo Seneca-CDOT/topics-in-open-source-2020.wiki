@@ -136,3 +136,4 @@ When you have completed all the requirements above, please add your details to t
 |Matthew Ross | https://os-discovery.blogspot.com/2020/10/pulling-my-weight.html | https://github.com/Jasper-Mui/me-check-links/pull/5 | https://github.com/matt-ross16/CheckMyLinks/pull/10 |
 |Wei Huang | https://weihuangosd.blogspot.com/2020/10/first-github-pull-request.html | https://github.com/zjjiang2/project-checkurl/pull/10 | https://github.com/Wei-J-Huang/dlcheck/pull/11 |
 |Joel Azwar | https://joelazwaros.blogspot.com/2020/10/pull-requestin.html | https://github.com/abuZayed15/check-link/pull/15 | https://github.com/joelazwar/linkChek/pull/6 |
+|Thomas-Jayrell LeBlanc| https://tjstavern24697521.wordpress.com/2020/10/02/lab-2-pull-requests/ | https://github.com/slaterslater/gustavo/pull/1 | https://github.com/IcemanEtika/deadlinkz/pull/3 |
