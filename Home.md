@@ -15,6 +15,7 @@ Our [[community is made up of these amazing people|people]].
 1. [[Week 1|week-01]]
 1. [[Week 2|week-02]]
 1. [[Week 3|week-03]]
+1. [[Week 4|week-04]]
 
 ## Releases
 
