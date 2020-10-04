@@ -99,7 +99,7 @@ When you close your issue, add a comment like this:
 
 > Closed by https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca
 
-## Step 8. Write a Blog Post
+## Step 7. Write a Blog Post
 
 Write a blog post about the process of working in parallel branches in your project.  In your post, include links to everything you discuss (e.g., the project repo, your issues, your merge commits).
 
