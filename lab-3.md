@@ -60,7 +60,7 @@ $ git merge issue-10
 
 This merge should go smoothly, and assuming you haven't changed anything on `master` since you created your branches, git will do a `fast-forward` merge.  Confirm that it did.  If it didn't, determine why not.
 
-## Step 4. Merge You Second Feature Branch
+## Step 5. Merge You Second Feature Branch
 
 After you've merged your first branch, it's time to merge the second (e.g., `issue-11`) into `master`:
 
@@ -77,7 +77,7 @@ When you're done, the `master` branch should contain the code for both feature b
 
 Test, test, test, and test again.  Is the `master` branch still working?  Do you need to fix anything before going to the next step?  If so, commit to `master` to correct the problem(s).  Keep track of this, and discuss in your blog below.
 
-## Step 5. Push your Master Branch to GitHub
+## Step 6. Push your Master Branch to GitHub
 
 Push your fully merged and tested `master` branch to GitHub:
 
@@ -85,7 +85,7 @@ Push your fully merged and tested `master` branch to GitHub:
 $ git push origin master
 ```
 
-## Step 6. Close your Issues
+## Step 7. Close your Issues
 
 Close your original issues, and provide a link in the comments to the merge commit on GitHub that closes the feature.  On GitHub the URL for a commit follows this format:
 
@@ -99,7 +99,7 @@ When you close your issue, add a comment like this:
 
 > Closed by https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca
 
-## Step 7. Write a Blog Post
+## Step 8. Write a Blog Post
 
 Write a blog post about the process of working in parallel branches in your project.  In your post, include links to everything you discuss (e.g., the project repo, your issues, your merge commits).
 
