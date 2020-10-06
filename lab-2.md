@@ -106,7 +106,7 @@ When you have completed all the requirements above, please add your details to t
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/10/01/lab-2-one-more-feature/ | https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/pull/8 | https://github.com/rogercyyu/cligon-url-checker/pull/6 |
 | Eunbee Kim | https://ekim105.wordpress.com/2020/10/01/git-pull-request/ | https://github.com/jossiey/LinkChecker-CmdLC/pull/10 | https://github.com/eunbeek/findBrokenGlass/pull/8 |
 | Pedro Fonseca | https://medium.com/@pedrofonsecadev/newissue-then-pullrequest-1161d67a47e3 | https://github.com/Shinh18/urltester/pull/1| N/A |
-| Henry Nguyen | to-be-updated | https://github.com/matt-ross16/CheckMyLinks/pull/11 | https://github.com/HenryZerocool/henz-cli/pull/4 |
+| Henry Nguyen | https://dev.to/henryzerocool/make-a-pull-request-2f8k | https://github.com/matt-ross16/CheckMyLinks/pull/11 | https://github.com/HenryZerocool/henz-cli/pull/4 |
 | Muskan Shinh | https://muskanshinh.wordpress.com/2020/10/02/lab-2/ | https://github.com/chawlapalak/Url-Inspector/pull/7 | https://github.com/Shinh18/urltester/pull/1 |
 | Kimin Lee | https://dev.to/klee214/find-wrong-urls-of-your-files-inside-your-projects-a57 | https://github.com/hyunjiLeeTech/URL-FI/pull/6 | N/A |
 | Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/10/open-source-progression-lab-2.html | [PR-1](https://github.com/chrispinkney/He-s-Dead-Jim/pull/15) & [PR-2](https://github.com/chrispinkney/He-s-Dead-Jim/pull/16) | [PR-1](https://github.com/pyvelkov/DeadLinkage/pull/10) & [PR-2](https://github.com/pyvelkov/DeadLinkage/pull/11) |
