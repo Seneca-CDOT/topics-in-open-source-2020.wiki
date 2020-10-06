@@ -133,7 +133,7 @@ When you have completed all the requirements above, please add your details to t
 |Badal Sarkar|http://badalsarkar.ca/blog-opensource/opensource/My-First-PR/ |https://github.com/VietnameZe/insane-cli/pull/7|
 |Bing Pan| https://dev.to/bpan2/learning-from-working-on-other-s-project-1o8h | https://github.com/badalsarkar/Blink/pull/3 | N/A|
 | Palak Chawla|https://www.blogger.com/blog/post/edit/8121618679391583778/8276136230877741527?hl=en| https://github.com/egrinberg/Utest/pull/3 |https://github.com/chawlapalak/Url-Inspector/pull/7|
-|Jasper Mui | https://wordpress.com/block-editor/post/muioverflow.wordpress.com/95| https://github.com/Wei-J-Huang/dlcheck/pull/11||
+|Jasper Mui | https://muioverflow.wordpress.com/2020/10/06/my-first-pull-request-dlcheck/| https://github.com/Wei-J-Huang/dlcheck/pull/11||
 |Matthew Ross | https://os-discovery.blogspot.com/2020/10/pulling-my-weight.html | https://github.com/Jasper-Mui/me-check-links/pull/5 | https://github.com/matt-ross16/CheckMyLinks/pull/10 |
 |Wei Huang | https://weihuangosd.blogspot.com/2020/10/first-github-pull-request.html | https://github.com/zjjiang2/project-checkurl/pull/10 | https://github.com/Wei-J-Huang/dlcheck/pull/11 |
 |Joel Azwar | https://joelazwaros.blogspot.com/2020/10/pull-requestin.html | https://github.com/abuZayed15/check-link/pull/15 | https://github.com/joelazwar/linkChek/pull/6 |
