@@ -163,3 +163,18 @@ When you have completed all the requirements above, please add a section below f
 1. https://dps909tddr.tech.blog/hacktoberfest-0-2-0-my-first-real-world-contribution/
 
 ***
+#### [hyunjiLeeTech](https://github.com/hyunjiLeeTech) - Hyunji Lee
+
+##### Issues
+
+1. https://github.com/ahampriyanshu/algo_ds_101/issues/697
+
+##### Pull Requests
+
+1. https://github.com/ahampriyanshu/algo_ds_101/pull/938
+
+##### Blog Posts
+
+1. To be continue
+
+***
