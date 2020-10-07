@@ -173,6 +173,25 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/ahampriyanshu/algo_ds_101/pull/938
 
+
+*** 
+#### [HyperTHD](https://github.com/HyperTHD) - Abdulbasid Guled
+
+#### Issues
+
+1. https://github.com/sabesansathananthan/React-GitHub-Resume/issues/1
+
+#### Pull Requests
+
+1. https://github.com/sabesansathananthan/React-GitHub-Resume/pull/12
+
+#### Blog Posts
+
+1. https://dev.to/hyperthd/hacktoberfest-pr-1-a-pr-almost-as-simple-as-typing-hello-world-1ijc
+
+
+
+***
 ##### Blog Posts
 
 1. To be continue
