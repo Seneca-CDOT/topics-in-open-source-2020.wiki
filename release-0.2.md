@@ -175,7 +175,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-1. Working
+1. https://hyunjijanelee.blogspot.com/2020/10/hacktoberfest-first-pull-request-tower.html
 *** 
 #### [HyperTHD](https://github.com/HyperTHD) - Abdulbasid Guled
 
