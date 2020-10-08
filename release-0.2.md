@@ -194,3 +194,19 @@ When you have completed all the requirements above, please add a section below f
 
 
 ***
+#### [Strawberries73]( https://github.com/strawberries73) – Jennifer Croft
+
+##### Issues
+
+1.  https://github.com/NiallEccles/Hacktoberfest-animations/issues/294
+
+##### Pull Requests
+
+1. https://github.com/NiallEccles/Hacktoberfest-animations/pull/295
+
+
+##### Blog Posts
+
+1. https://dev.to/strawberries73/release-0-2-hacktoberfest-week-1-16p6
+
+***
