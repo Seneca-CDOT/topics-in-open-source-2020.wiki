@@ -21,7 +21,7 @@ You are going to make changes to your repo.  Pick at least 2 of the following fe
 
 1. Make sure the program honours the `CLICOLOR` environment variable.  If `CLICOLOR=1` is set, the program can use colours in the output.  If `CLICOLOR=0` is set, do not output any colour.
 1. Make sure that the program exits with an appropriate error code.  If there are no errors (all links are good), exit with `0`.  Otherwise, exit with a non-zero exit code.
-1. Add a `-j`, `--json`, and/or `\j` flag, which causes the program to output JSON.  The JSON output should look like `[ { url: 'https://www.google.com': status '200' }, { url: 'https://bad-link.com': status: '404' } ]`
+1. Add a `-j`, `--json`, and/or `\j` flag, which causes the program to output JSON.  The JSON output should look like `[ { url: 'https://www.google.com', status: '200' }, { url: 'https://bad-link.com', status: '404' } ]`
 1. Support `--all`, `--good`, and `--bad` flags.  The `--all` flag is the default, and if none of these are present, it will display good and bad URLs.  The `--good` flag causes only good URLs to get displayed; the `--bad` flag causes only bad URLs to get displayed.
 
 In your project's GitHub repo, file Issues for each of the features, and discuss the changes you will make.
