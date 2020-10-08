@@ -210,3 +210,17 @@ When you have completed all the requirements above, please add a section below f
 1. https://dev.to/strawberries73/release-0-2-hacktoberfest-week-1-16p6
 
 ***
+#### [IcemanEtika](https://github.com/IcemanEtika) - Thomas-Jayrell LeBlanc
+
+##### Issues
+
+1. https://github.com/DavidMatthewFraser/easy-to-git/issues/194
+
+##### Pull Requests
+
+1. https://github.com/DavidMatthewFraser/easy-to-git/pull/197
+
+##### Blog Posts
+
+1. https://tjstavern24697521.wordpress.com/2020/10/08/hacktoberfest-week-1-working-on-a-webpage/
+*** 
