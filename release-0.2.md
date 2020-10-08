@@ -173,7 +173,9 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/ahampriyanshu/algo_ds_101/pull/938
 
+##### Blog Posts
 
+1. Working
 *** 
 #### [HyperTHD](https://github.com/HyperTHD) - Abdulbasid Guled
 
@@ -190,10 +192,5 @@ When you have completed all the requirements above, please add a section below f
 1. https://dev.to/hyperthd/hacktoberfest-pr-1-a-pr-almost-as-simple-as-typing-hello-world-1ijc
 
 
-
-***
-##### Blog Posts
-
-1. To be continue
 
 ***
