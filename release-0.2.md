@@ -254,6 +254,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
+0. https://sostellajung.blogspot.com/2020/10/exploring-to-open-source-world.html
 1. https://sostellajung.blogspot.com/2020/10/hactoberfest-is-very-competitive.html
 2. coming soon
 3. coming soon
