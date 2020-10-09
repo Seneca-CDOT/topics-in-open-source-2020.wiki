@@ -224,3 +224,17 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://tjstavern24697521.wordpress.com/2020/10/08/hacktoberfest-week-1-working-on-a-webpage/
 *** 
+#### [eunbeek](https://github.com/eunbeek) - Eunbee Kim
+
+##### Issues
+
+1. https://github.com/TheAlgorithms/Java/issues/1704
+
+##### Pull Requests
+
+1. https://github.com/TheAlgorithms/Java/pull/1705
+
+##### Blog Posts
+
+1. https://ekim105.wordpress.com/2020/10/09/hacktoberfest1-reported-small-bug/
+*** 
