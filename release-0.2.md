@@ -238,3 +238,22 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://ekim105.wordpress.com/2020/10/09/hacktoberfest1-reported-small-bug/
 *** 
+#### [StellaJung-Student](https://github.com/StellaJung-Student) - Stella Jung
+
+##### Issues
+
+1. https://github.com/claramiranda/PrevisaoDoTempo/issues/2
+2. https://github.com/mazipan/buku-saku-pramuka/issues/14
+3. https://github.com/mazipan/buku-saku-pramuka/issues/15
+
+##### Pull Requests
+
+1. https://github.com/claramiranda/PrevisaoDoTempo/pull/5
+2. https://github.com/mazipan/buku-saku-pramuka/pull/17
+3. https://github.com/mazipan/buku-saku-pramuka/pull/17
+
+##### Blog Posts
+
+1. https://sostellajung.blogspot.com/2020/10/hactoberfest-is-very-competitive.html
+2. coming soon
+3. coming soon
