@@ -285,7 +285,9 @@ When you have completed all the requirements above, please add a section below f
 4. Coming Soon
 5. Coming Soon
 
-####[egrinberg](https://github.com/egrinberg/) - Ekaterina Grinberg
+***
+
+#### [egrinberg](https://github.com/egrinberg/) - Ekaterina Grinberg
 
 ##### Issues
 
