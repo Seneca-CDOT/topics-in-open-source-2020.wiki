@@ -104,7 +104,7 @@ $ git push origin issue-6
 
 ## Step 3. Collaborate with the Repo Owner
 
-Throughout the week work, as you work on the feature, keep in regular contact with the owner of the repo.  You are likely going to run into problems, have questions, or need advice on how they want something handled.
+Throughout the week, as you work on the feature, keep in regular contact with the owner of the repo.  You are likely going to run into problems, have questions, or need advice on how they want something handled.
 
 Remember, you don't need to do this all by yourself.  Make use of the community, talk to people, share your ideas and questions.  Open source is about collaboration. Use Slack and the GitHub Issue you filed to discuss your work.  
 
