@@ -337,7 +337,7 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
-#### [1jz](https://github.com/joey2031/) - Joseph Assal
+#### [joey2031](https://github.com/joey2031/) - Joseph Assal
 
 ##### Issues
 
