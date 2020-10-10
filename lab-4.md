@@ -16,6 +16,8 @@ To accomplish this we'll continue to add a new feature to our link checker repos
 - using `git merge` and doing practice merges
 - fixing merge conflicts
 
+**NOTE:** it is highly recommended that you watch this week's video on git remotes before you start this lab.
+
 ## Feature: Ignore URL Patterns
 
 Users want to be able to run our link checker tools and be able to include an extra argument, a filename of URL patterns to be ignored.  This week's feature will add the ability to exclude URLs from our check based on a URL pattern file.  
