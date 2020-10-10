@@ -319,6 +319,21 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://ryudeveloper.wordpress.com/2020/10/09/release-0-2-first-public-pr/
 
+***
+
+#### [1jz](https://github.com/1jz/) - Philip Golovin
+
+##### Issues
+
+1. https://github.com/runelite/runelite/issues/12518
+
+##### Pull Requests
+
+1. https://github.com/runelite/runelite/pull/12602
+
+##### Blog Posts
+
+1. https://1jz.tech.blog/2020/10/09/my-first-contribution/
 
 
 
