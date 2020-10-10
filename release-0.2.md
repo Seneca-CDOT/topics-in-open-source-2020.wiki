@@ -302,6 +302,23 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://medium.com/@egrinberg/hacktoberfest-dps909-e9b97ce2b2ef
 
+***
+
+#### [rogercyyu](https://github.com/rogercyyu) - Roger Yu
+
+##### Issues
+
+1. https://github.com/samyakbambole/twitch-live-chat-history/issues/1
+
+
+##### Pull Requests
+
+1. https://github.com/samyakbambole/twitch-live-chat-history/pull/18
+
+##### Blog Posts
+
+1. https://ryudeveloper.wordpress.com/2020/10/09/release-0-2-first-public-pr/
+
 
 
 
