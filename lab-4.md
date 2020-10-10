@@ -20,7 +20,7 @@ To accomplish this we'll continue to add a new feature to our link checker repos
 
 ## Feature: Ignore URL Patterns
 
-Users want to be able to run our link checker tools and be able to include an extra argument, a filename of URL patterns to be ignored.  This week's feature will add the ability to exclude URLs from our check based on a URL pattern file.  
+Users want to be able to run our link checker tools and be able to include an extra argument, a file of URL patterns to be ignored.  This week's feature will add the ability to exclude URLs from our check based on a URL pattern file.  
 
 ### Description
 
