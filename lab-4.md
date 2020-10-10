@@ -117,7 +117,7 @@ $ git checkout issue-6
 $ git push origin issue-6
 ```
 
-Let the other student know that you're done in the GitHub Issue, and ask them to add your fork as a remote, fetch, and test your branch.
+Let the other student know that you're done in the GitHub Issue, and ask them to add your fork as a remote, fetch, and test your branch (see Step 5 below).
 
 They will likely have feedback for you as you go, and ask you to make some changes.  They may also want to share a branch with you, based on your changes.  Work with the repo owner to get the code ready to be merged.
 
