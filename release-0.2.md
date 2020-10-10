@@ -335,5 +335,21 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://1jz.tech.blog/2020/10/09/my-first-contribution/
 
+***
+
+#### [1jz](https://github.com/joey2031/) - Joseph Assal
+
+##### Issues
+
+1. https://github.com/alucardthefish/CodeNowHere/issues/1
+
+##### Pull Requests
+
+1. https://github.com/alucardthefish/CodeNowHere/pull/15
+
+##### Blog Posts
+
+1. https://osd600-joey-assal.blogspot.com/2020/10/osd600-release-02-pr-1.html
+
 
 
