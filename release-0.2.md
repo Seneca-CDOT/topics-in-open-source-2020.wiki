@@ -379,3 +379,28 @@ When you have completed all the requirements above, please add a section below f
 3. Coming Soon
 4. Coming Soon
 
+***
+
+#### [lixiaoqity](https://github.com/lixiaoqity) - Leon Li
+
+##### Issues
+
+1. https://github.com/dpkp/kafka-python/issues/2125
+2. 
+3. 
+4. 
+
+##### Pull Requests
+
+1. https://github.com/dpkp/kafka-python/pull/2138
+2. 
+3. 
+4. 
+
+##### Blog Posts
+
+1. Coming Soon
+2. 
+3. 
+4. 
+
