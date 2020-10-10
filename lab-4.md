@@ -86,7 +86,9 @@ If the file isn't valid, give an appropriate error message and exit. Otherwise, 
 
 You are asked to add this new ignore feature to another student's link checker repo.  You may NOT add it to your own.  Pick a [repo from the 0.1 Submissions list](https://github.com/Seneca-CDOT/topics-in-open-source-2020/wiki/release-0.1#submission), ideally one you haven't worked on before.
 
-Only one student can add the feature per repo.  File an Issue in the other student's repo letting them know what you intend to do, and get their permission to start the work (e.g., via Slack or a comment in the Issue on GitHub).
+Only one student can add the feature per repo.  Before you begin, check to see if an Issue is already filed for this feature.  If not, file a new Issue in the other student's repo letting them know what you intend to do, and get their permission to start the work (e.g., via Slack or a comment in the Issue on GitHub).
+
+If you notice two people filing the same issue in your repo, make sure you close the second (third, ...) one as a duplicate of the first.
 
 Fork and clone their repo to your local machine.
 
