@@ -352,4 +352,28 @@ When you have completed all the requirements above, please add a section below f
 1. https://osd600-joey-assal.blogspot.com/2020/10/osd600-release-02-pr-1.html
 
 
+***
+
+#### [NesaByte](https://github.com/NesaByte) - Nesa Bertanico
+
+##### Issues
+
+1. https://github.com/BetaPundit/Yoga-Guru/issues/8
+2. https://github.com/BetaPundit/Yoga-Guru/issues/10
+3. Coming Soon
+4. Coming Soon
+
+##### Pull Requests
+
+1. https://github.com/BetaPundit/Yoga-Guru/pull/9
+2. https://github.com/BetaPundit/Yoga-Guru/pull/11
+3. Coming Soon
+4. Coming Soon
+
+##### Blog Posts
+
+1. https://nesabyte.wordpress.com/2020/10/10/hacktoberfest-1-0-baby-steps-adding-a-command-on-a-readme-md/
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
 
