@@ -404,3 +404,28 @@ When you have completed all the requirements above, please add a section below f
 3. 
 4. 
 
+***
+
+#### [yuanLeeMidori](https://github.com/yuanLeeMidori) - Yuan-Hsi Lee
+
+##### Issues
+
+1. https://github.com/drgn-hart/Countdown-Timer/issues/20
+2. https://github.com/drgn-hart/Countdown-Timer/issues/14
+3. 
+4. 
+
+##### Pull Requests
+
+1. https://github.com/drgn-hart/Countdown-Timer/pull/21
+2. 
+3. 
+4. 
+
+##### Blog Posts
+
+1. Coming Soon
+2. 
+3. 
+4. 
+
