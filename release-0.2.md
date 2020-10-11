@@ -515,3 +515,18 @@ When you have completed all the requirements above, please add a section below f
 1. https://matthew-k-stewardson.blogspot.com/2020/10/week-4-pr1.html
 
 ***
+#### [Niaz-Ul-Haque](https://github.com/Niaz-Ul-Haque) - Mohammed Niaz Ul Haque
+
+##### Issues
+
+1. https://github.com/kelumsampath/health_assistant_client/issues/2
+
+##### Pull Requests
+
+1. https://github.com/kelumsampath/health_assistant_client/pull/3
+
+##### Blog Posts
+
+1. https://dev.to/niazulhaque/late-start-to-hacktober-life-updates-kdramas-new-fun-2gp8
+
+***
