@@ -399,7 +399,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-1. Coming Soon
+1. https://gonewiththewind1982.blogspot.com/2020/10/hacktoberfest-pull-request-1.html
 2. 
 3. 
 4. 
