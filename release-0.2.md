@@ -470,5 +470,18 @@ When you have completed all the requirements above, please add a section below f
 1. https://medium.com/@pedrofonsecadev/release-0-2-pull-request-1-8b2a53136c89
 *** 
 
+#### [sonechca](https://github.com/sonechca) - Mintae Kim
 
+##### Issues
+
+1. https://github.com/karakun/OpenWebStart/issues/302
+
+##### Pull Requests
+
+1. https://github.com/karakun/OpenWebStart/pull/335
+
+##### Blog Posts
+
+1. To be updated soon
+*** 
 
