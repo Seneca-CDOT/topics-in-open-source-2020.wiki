@@ -493,10 +493,25 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Pull Requests
 
-1. https://github.com/o2sh/onefetch/pull/254
+1. https://github.com/AlexanderLapygin/dags/pull/22
 
 ##### Blog Posts
 
 1. https://jliu396.blogspot.com/2020/10/my-first-pr-for-hacktoberfest.html
 *** 
 
+#### [MSTEWARDSON](https://github.com/MSTEWARDSON?tab=repositories) - Matthew Stewardson
+
+##### Issues
+
+* https://github.com/AlexanderLapygin/dags/issues/6
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+
+##### Blog Posts
+
+1. https://matthew-k-stewardson.blogspot.com/2020/10/week-4-pr1.html
+
+***
