@@ -485,3 +485,18 @@ When you have completed all the requirements above, please add a section below f
 1. To be updated soon
 *** 
 
+#### [tianlangwu](https://github.com/tianlangwu) - Junyong Liu
+
+##### Issues
+
+1. https://github.com/o2sh/onefetch/issues/250
+
+##### Pull Requests
+
+1. https://github.com/o2sh/onefetch/pull/254
+
+##### Blog Posts
+
+1. https://jliu396.blogspot.com/2020/10/my-first-pr-for-hacktoberfest.html
+*** 
+
