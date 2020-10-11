@@ -429,3 +429,31 @@ When you have completed all the requirements above, please add a section below f
 3. 
 4. 
 
+***
+
+#### [sanji11](https://github.com/sanji11) - Sanjida Afrin
+
+##### Issues
+
+1. https://github.com/rico-projects/rico/issues/169
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+
+##### Pull Requests
+
+1. https://github.com/rico-projects/rico/pull/171
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+
+##### Blog Posts
+
+1. https://medium.com/@safrin2/first-pr-to-real-world-c8663e6ec2fa
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+
+***
+
+
