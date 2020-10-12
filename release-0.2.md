@@ -665,7 +665,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-1. https://student.blog.com/hacktoberfest-week-one
+1. [https://medium.com/@tonyknvu/had-a-taste-on-real-world-osd-approved-merged-twice-cd58d898924c](https://medium.com/@tonyknvu/had-a-taste-on-real-world-osd-approved-merged-twice-cd58d898924c)
 1. To be updated
 1. To be updated
 1. To be updated
