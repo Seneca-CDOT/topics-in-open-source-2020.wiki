@@ -605,6 +605,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://joelazwaros.blogspot.com/2020/10/i-fixed-typo.html
 
 ***
+#### [joelazwar](https://github.com/joelazwar) - Joel Azwar
+
+##### Issues
+
+1. https://github.com/pettnaut/frontend-code/issues/17
+
+##### Pull Requests
+
+1. https://github.com/pettnaut/frontend-code/pull/19
+
+##### Blog Posts
+
+1. https://dev.to/klee214/hacktoberfest-my-first-small-contribution-to-open-source-3m44
+
+***
 
 
 
