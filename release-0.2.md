@@ -681,9 +681,12 @@ When you have completed all the requirements above, please add a section below f
 1. [https://github.com/bitsandbytes1708/FlappyBirdClone/issues/3](https://github.com/bitsandbytes1708/FlappyBirdClone/issues/3)
 1. To be updated
 1. To be updated
+1. To be updated
+
 ##### Pull Requests
 
 1. [https://github.com/bitsandbytes1708/FlappyBirdClone/pull/6](https://github.com/bitsandbytes1708/FlappyBirdClone/pull/6)
+1. To be updated
 1. To be updated
 1. To be updated
 
