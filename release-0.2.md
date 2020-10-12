@@ -648,5 +648,29 @@ When you have completed all the requirements above, please add a section below f
 1. Updating (recap)
 
 ***
+#### [tonyvugithub](https://github.com/tonyvugithub) - Khoi Nguyen Vu (Tony)
+
+##### Issues
+
+* [https://github.com/Seneca-CDOT/telescope/issues/1179](https://github.com/Seneca-CDOT/telescope/issues/1179)
+* [https://github.com/Seneca-CDOT/telescope/issues/1180](https://github.com/Seneca-CDOT/telescope/issues/1180)
+* To be updated
+* To be updated
+##### Pull Requests
+
+1. [https://github.com/Seneca-CDOT/telescope/pull/1181](https://github.com/Seneca-CDOT/telescope/pull/1181)
+1. [https://github.com/Seneca-CDOT/telescope/pull/1184](https://github.com/Seneca-CDOT/telescope/pull/1184)
+1. To be updated
+1. To be updated
+
+##### Blog Posts
+
+1. https://student.blog.com/hacktoberfest-week-one
+1. To be updated
+1. To be updated
+1. To be updated
+1. To be updated
+
+***
 
 
