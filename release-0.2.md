@@ -621,5 +621,32 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
+***
+
+#### [VietnameZe](https://github.com/VietnameZe) - Minh Huy Nguyen
+
+##### Issues
+
+* https://github.com/kentor/flush-promises/issues/24
+* Updating
+* Updating
+* Updating
+
+##### Pull Requests
+
+1. https://github.com/kentor/flush-promises/pull/25
+2. Updating
+3. Updating
+4. Updating
+
+##### Blog Posts
+
+1. https://x7z.net/release0-2
+1. Updating
+1. Updating
+1. Updating
+1. Updating (recap)
+
+***
 
 
