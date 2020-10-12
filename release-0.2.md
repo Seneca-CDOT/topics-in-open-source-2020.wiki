@@ -530,3 +530,37 @@ When you have completed all the requirements above, please add a section below f
 1. https://dev.to/niazulhaque/late-start-to-hacktober-life-updates-kdramas-new-fun-2gp8
 
 ***
+***
+
+#### [jossiey](https://github.com/jossiey) - Jie Yang
+
+##### Issues
+
+* https://github.com/ahampriyanshu/algo_ds_101/issues/800
+* Coming Soon
+* Coming Soon
+* Coming Soon
+
+##### Pull Requests
+
+1. https://github.com/ahampriyanshu/algo_ds_101/pull/802
+1. Coming Soon
+1. Coming Soon
+1. Coming Soon
+
+##### Blog Posts
+
+1. https://jyangblogs.wordpress.com/2020/10/12/hacktoberfest-2020-week-1/
+1. Coming Soon
+1. Coming Soon
+1. Coming Soon
+1. Coming Soon
+
+***
+
+
+
+
+
+
+
