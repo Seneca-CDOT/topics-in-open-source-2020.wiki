@@ -673,4 +673,28 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
+***
+#### [mamadou-diallo](https://github.com/mamadou-diallo) - Mamadou Diallo 
+
+##### Issues
+
+1. [https://github.com/bitsandbytes1708/FlappyBirdClone/issues/3](https://github.com/bitsandbytes1708/FlappyBirdClone/issues/3)
+1. To be updated
+1. To be updated
+##### Pull Requests
+
+1. [https://github.com/bitsandbytes1708/FlappyBirdClone/pull/6](https://github.com/bitsandbytes1708/FlappyBirdClone/pull/6)
+1. To be updated
+1. To be updated
+
+##### Blog Posts
+
+1. [https://mamadou--diallo.blogspot.com/2020/10/hacktoberfest-1.html](https://mamadou--diallo.blogspot.com/2020/10/hacktoberfest-1.html)
+1. To be updated
+1. To be updated
+1. To be updated
+1. To be updated
+
+***
+
 
