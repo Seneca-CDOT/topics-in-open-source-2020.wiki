@@ -557,7 +557,21 @@ When you have completed all the requirements above, please add a section below f
 1. Coming Soon
 
 ***
+#### [Paul Sin](https://github.com/jiyoungsin) - Paul Sin
 
+##### Issues
+
+1. https://github.com/JanusGraph/janusgraph/issues/2230
+
+##### Pull Requests
+
+1. https://github.com/JanusGraph/janusgraph/pull/2233
+
+##### Blog Posts
+
+1. https://osd600.blogspot.com/2020/10/release-v02.html
+
+***
 
 
 
