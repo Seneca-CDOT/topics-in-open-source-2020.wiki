@@ -573,7 +573,21 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
+#### [NathanPang001](https://github.com/NathanPang001) - Nathan Pang
 
+##### Issues
+
+1. https://github.com/Auto-DL/Generator/issues/25
+
+##### Pull Requests
+
+1. https://github.com/Auto-DL/Generator/pull/26
+
+##### Blog Posts
+
+1. https://osdnathanp.wordpress.com/2020/10/12/release-0-2-pull-request-1/
+
+***
 
 
 
