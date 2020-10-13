@@ -774,5 +774,30 @@ When you have completed all the requirements above, please add a section below f
 4. Coming soon
 
 ***
+#### [zg3d](https://github.com/zg3d) - Devansh Shah
+
+##### Issues
+
+1. [https://github.com/utkarshpant/telemetry/issues/6](https://github.com/utkarshpant/telemetry/issues/6)
+1. [https://github.com/crimson-med/react-prisma2-graphql-boilerplate/issues/2](https://github.com/crimson-med/react-prisma2-graphql-boilerplate/issues/2)
+1. To be updated
+1. To be updated
+
+##### Pull Requests
+
+1. [https://github.com/utkarshpant/telemetry/pull/7](https://github.com/utkarshpant/telemetry/pull/7)
+1. To be updated
+1. To be updated
+1. To be updated
+
+##### Blog Posts
+
+1. [https://dev.to/zg3d/first-week-of-hacktoberfest-596e](https://dev.to/zg3d/first-week-of-hacktoberfest-596e)
+1. To be updated
+1. To be updated
+1. To be updated
+
+***
+
 
 
