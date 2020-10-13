@@ -699,4 +699,29 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
+***
+#### [fluentinstroll](https://github.com/fluentinstroll) - Raymond Rambo
+
+##### Issues
+
+1. [https://github.com/Jain-Sanchit/webseries-quotes/issues/39](https://github.com/Jain-Sanchit/webseries-quotes/issues/39)
+2. Coming soon
+3. Coming soon
+4. Coming soon
+
+##### Pull Requests
+
+1. [https://github.com/Jain-Sanchit/webseries-quotes/pull/40](https://github.com/Jain-Sanchit/webseries-quotes/pull/40)
+2. Coming soon
+3. Coming soon
+4. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+3. Coming soon
+4. Coming soon
+
+***
 
