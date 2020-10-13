@@ -799,7 +799,7 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
-#### [zg3d](https://github.com/zg3d) - Devansh Shah
+#### [isabellaliu77](https://github.com/isabellaliu77) - Xiaolu Liu
 
 ##### Issues
 
