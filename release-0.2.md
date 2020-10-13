@@ -799,5 +799,29 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
+#### [zg3d](https://github.com/zg3d) - Devansh Shah
+
+##### Issues
+
+1. [https://github.com/codethesaurus/codethesaur.us/issues/60](https://github.com/codethesaurus/codethesaur.us/issues/60)
+1. To be updated
+1. To be updated
+1. To be updated
+
+##### Pull Requests
+
+1. [https://github.com/codethesaurus/codethesaur.us/pull/63](https://github.com/codethesaurus/codethesaur.us/pull/63)
+1. To be updated
+1. To be updated
+1. To be updated
+
+##### Blog Posts
+
+1. To be updated
+1. To be updated
+1. To be updated
+1. To be updated
+
+***
 
 
