@@ -799,7 +799,7 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
-#### [isabellaliu77](https://github.com/isabellaliu77) - Xiaolu Liu
+#### [isabellaliu77](https://github.com/isabellaliu77) - Isabella Liu
 
 ##### Issues
 
@@ -817,7 +817,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-1. To be updated
+1. https://dev.to/isabellaliu77/release-0-2-1-first-pr-for-hacktoberfest-4ac6
 1. To be updated
 1. To be updated
 1. To be updated
