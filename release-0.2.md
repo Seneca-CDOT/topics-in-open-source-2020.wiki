@@ -900,8 +900,6 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
-***
-
 #### [Jasper-Mui](https://github.com/Jasper-Mui) - Jasper Mui
 
 ##### Issues
@@ -927,3 +925,27 @@ When you have completed all the requirements above, please add a section below f
 5. 
 
 ***
+
+#### [Shinh18](https://github.com/Shinh18) - Muskan Shinh
+
+##### Issues
+
+* https://github.com/owjs3901/SSU_World/issues/1
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/owjs3901/SSU_World/pull/2
+2. 
+3. 
+4. 
+
+##### Blog Posts
+
+1. to be updated
+2. 
+3. 
+4. 
+
