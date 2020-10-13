@@ -874,3 +874,30 @@ When you have completed all the requirements above, please add a section below f
 5. To be added
 
 ***
+
+***
+
+#### [Wei-J-Huang](https://github.com/Wei-J-Huang) - Wei Huang
+
+##### Issues
+
+* https://github.com/FOSS-UCSC/FOSSALGO/issues/486
+* To be added
+* To be added
+* To be added
+
+##### Pull Requests
+
+1. https://github.com/FOSS-UCSC/FOSSALGO/pull/512
+2. To be added
+3. To be added
+4. To be added
+
+##### Blog Posts
+
+1. https://weihuangosd.blogspot.com/2020/10/hacktoberfest-1.html
+2. To be added
+3. To be added
+4. To be added
+
+***
