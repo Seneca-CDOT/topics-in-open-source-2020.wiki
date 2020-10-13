@@ -930,22 +930,23 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Issues
 
-* https://github.com/owjs3901/SSU_World/issues/1
-* 
-* 
-* 
+1. https://github.com/owjs3901/SSU_World/issues/1
+2. coming soon
+3. coming soon
+4.coming soon
 
 ##### Pull Requests
 
 1. https://github.com/owjs3901/SSU_World/pull/2
-2. 
-3. 
-4. 
+2. coming soon
+3. coming soon
+4. coming soon
 
 ##### Blog Posts
 
 1. to be updated
-2. 
-3. 
-4. 
+2. coming soon
+3. coming soon
+4. coming soon
 
+***
