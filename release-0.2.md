@@ -899,3 +899,31 @@ When you have completed all the requirements above, please add a section below f
 4. To be added
 
 ***
+
+***
+
+#### [Jasper-Mui](https://github.com/Jasper-Mui) - Jasper Mui
+
+##### Issues
+
+* https://github.com/code4romania/vot-romania-api/issues/26
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/code4romania/vot-romania-api/pull/119
+2. 
+3. 
+4. 
+
+##### Blog Posts
+
+1. https://muioverflow.wordpress.com/2020/10/13/hacktoberfest-week-one/
+2. 
+3. 
+4. 
+5. 
+
+***
