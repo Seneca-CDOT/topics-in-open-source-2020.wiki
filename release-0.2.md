@@ -754,7 +754,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Issues
 
-1. https://github.com/LukasJoswiak/etch/issues/10](https://github.com/LukasJoswiak/etch/issues/10)
+1. [https://github.com/LukasJoswiak/etch/issues/10](https://github.com/LukasJoswiak/etch/issues/10)
 2. Coming soon
 3. Coming soon
 4. Coming soon
