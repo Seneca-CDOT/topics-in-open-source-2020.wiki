@@ -875,8 +875,6 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
-***
-
 #### [Wei-J-Huang](https://github.com/Wei-J-Huang) - Wei Huang
 
 ##### Issues
