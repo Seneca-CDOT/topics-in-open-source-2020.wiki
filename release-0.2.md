@@ -849,3 +849,28 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
+#### [MLJBrackett](https://github.com/MLJBrackett) - Michael Brackett
+
+##### Issues
+
+* https://github.com/mozilla/OpenWPM/issues/651
+* To be added
+* To be added
+* To be added
+
+##### Pull Requests
+
+1. https://github.com/mozilla/OpenWPM/pull/762
+2. To be added
+3. To be added
+4. To be added
+
+##### Blog Posts
+
+1. https://dev.to/mljbrackett/my-first-public-pr-dbo
+2. To be added
+3. To be added
+4. To be added
+5. To be added
+
+***
