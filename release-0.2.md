@@ -518,7 +518,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Pull Requests
 
-1. https://github.com/AlexanderLapygin/dags/pull/22
+1. https://github.com/o2sh/onefetch/pull/254
 
 ##### Blog Posts
 
