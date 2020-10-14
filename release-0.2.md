@@ -977,3 +977,14 @@ When you have completed all the requirements above, please add a section below f
 5. Coming Soon!
 
 ***
+
+### [Supercraft888](https://github.com/Supercraft888) - Alexander Hugh
+
+#### Issues
+1. https://github.com/kookmin-sw/capstone-2020-12/issues/136
+
+#### Pull Requests
+1. https://github.com/kookmin-sw/capstone-2020-12/pull/167
+
+##### Blog Posts
+1. soon
