@@ -533,7 +533,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
+1. https://github.com/AlexanderLapygin/dags/pull/22
 
 ##### Blog Posts
 
