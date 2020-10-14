@@ -743,7 +743,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-1. Coming soon
+1. [https://dev.to/fluentinstroll/a-diatribe-on-how-hard-coding-is-d26](https://dev.to/fluentinstroll/a-diatribe-on-how-hard-coding-is-d26)
 2. Coming soon
 3. Coming soon
 4. Coming soon
