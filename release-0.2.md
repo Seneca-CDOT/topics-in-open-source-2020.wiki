@@ -987,4 +987,4 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/kookmin-sw/capstone-2020-12/pull/167
 
 ##### Blog Posts
-1. soon
+1. https://medium.com/@ahugh2000/going-international-2e2dd24342d3
