@@ -988,3 +988,30 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 1. https://medium.com/@ahugh2000/going-international-2e2dd24342d3
+
+***
+
+#### [abuZayed15](https://github.com/abuZayed15) - Abu Zayed Kazi
+
+##### Issues
+
+1. [Issue1.1](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/issues/2076) & [Issue1.2](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/issues/2080)
+2. https://github.com/dragonfruitnetwork/Dragon6-API/issues/110
+3. https://github.com/aherd2985/UtilityBelt/issues/42
+4. https://github.com/bjorno43/NMS-Advanced-Modding-Station/issues/1
+
+##### Pull Requests
+
+1. [PR1.1](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/pull/2095) & [PR1.2](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/pull/2098)
+2. https://github.com/dragonfruitnetwork/Dragon6-API/pull/121 (ongoing)
+3. https://github.com/aherd2985/UtilityBelt/pull/69
+4. https://github.com/bjorno43/NMS-Advanced-Modding-Station/pull/6 (ongoing)
+
+##### Blog Posts
+
+1. https://www.abuzayed.ca/my-blog/osd600/2020/10/13/my-first-prs-for-hactoberfest/
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+
+***
