@@ -393,14 +393,14 @@ When you have completed all the requirements above, please add a section below f
 ##### Pull Requests
 
 1. https://github.com/BetaPundit/Yoga-Guru/pull/9
-2. https://github.com/BetaPundit/Yoga-Guru/pull/11
+2. https://github.com/BetaPundit/Yoga-Guru/pull/13
 3. Coming Soon
 4. Coming Soon
 
 ##### Blog Posts
 
 1. https://nesabyte.wordpress.com/2020/10/10/hacktoberfest-1-0-baby-steps-adding-a-command-on-a-readme-md/
-2. Coming Soon
+2. https://nesabyte.wordpress.com/2020/10/14/hacktoberfest-2-0-dart-adding-camera-switch-button/
 3. Coming Soon
 4. Coming Soon
 
