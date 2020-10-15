@@ -178,6 +178,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://hyunjijanelee.blogspot.com/2020/10/hacktoberfest-first-pull-request-tower.html
+2. https://hyunjijanelee.blogspot.com/2020/10/hacktoberfest-second-pull-request.html
 *** 
 #### [HyperTHD](https://github.com/HyperTHD) - Abdulbasid Guled
 
