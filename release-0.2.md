@@ -297,15 +297,18 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/lsacera/KiuwanDeliveryAction/issues/1
+2. https://github.com/mdolr/survol/issues/130
 
 
 ##### Pull Requests
 
 1. https://github.com/lsacera/KiuwanDeliveryAction/pull/2
+2. https://github.com/mdolr/survol/pull/133
 
 ##### Blog Posts
 
 1. https://medium.com/@egrinberg/hacktoberfest-dps909-e9b97ce2b2ef
+2. https://egrinberg.medium.com/hacktoberfest-dps909-second-pr-9841a1e8be85
 
 ***
 
