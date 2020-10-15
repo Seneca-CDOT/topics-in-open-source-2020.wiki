@@ -941,7 +941,7 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/owjs3901/SSU_World/issues/1
 2. https://github.com/antievictionmappingproject/covid-19-map/issues/167
 3. coming soon
-4.coming soon
+4. coming soon
 
 ##### Pull Requests
 
