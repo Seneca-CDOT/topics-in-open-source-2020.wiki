@@ -862,21 +862,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 * https://github.com/mozilla/OpenWPM/issues/651
-* To be added
+* https://github.com/Mustafiz04/Covid-19-website/issues/2 & https://github.com/Mustafiz04/Covid-19-website/issues/6
 * To be added
 * To be added
 
 ##### Pull Requests
 
 1. https://github.com/mozilla/OpenWPM/pull/762
-2. To be added
+2. https://github.com/Mustafiz04/Covid-19-website/pull/5 & https://github.com/Mustafiz04/Covid-19-website/pull/7
 3. To be added
 4. To be added
 
 ##### Blog Posts
 
 1. https://dev.to/mljbrackett/my-first-public-pr-dbo
-2. To be added
+2. https://dev.to/mljbrackett/contributing-to-a-covid-19-website-41jm
 3. To be added
 4. To be added
 5. To be added
