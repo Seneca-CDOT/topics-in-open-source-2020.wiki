@@ -503,14 +503,17 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/karakun/OpenWebStart/issues/302
+2. [issue-193](https://github.com/DavidMatthewFraser/easy-to-git/issues/193) | [issue-196](https://github.com/DavidMatthewFraser/easy-to-git/issues/196)
 
 ##### Pull Requests
 
 1. https://github.com/karakun/OpenWebStart/pull/335
-
+2. [PR#229](https://github.com/DavidMatthewFraser/easy-to-git/pull/229)|
+[PR#230](https://github.com/DavidMatthewFraser/easy-to-git/pull/230)
 ##### Blog Posts
 
 1. https://mintaedotblog.wordpress.com/2020/10/11/release-0-2-first-hacktoberfest/
+2. to be updated soon
 *** 
 
 #### [tianlangwu](https://github.com/tianlangwu) - Junyong Liu
