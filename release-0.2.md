@@ -508,7 +508,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Pull Requests
 
 1. https://github.com/karakun/OpenWebStart/pull/335
-2. [PR#229](https://github.com/DavidMatthewFraser/easy-to-git/pull/229)|
+2. [PR#229](https://github.com/DavidMatthewFraser/easy-to-git/pull/229) |
 [PR#230](https://github.com/DavidMatthewFraser/easy-to-git/pull/230)
 ##### Blog Posts
 
