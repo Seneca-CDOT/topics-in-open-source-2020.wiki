@@ -1020,3 +1020,29 @@ When you have completed all the requirements above, please add a section below f
 4. Coming Soon
 
 ***
+
+#### [zjjiang2](https://github.com/zjjiang2) - Zong Jin Jiang
+
+##### Issues
+
+1. [Issue 432](https://github.com/FOSS-UCSC/FOSSALGO/issues/432)
+2. coming soon
+3. coming soon
+4. coming soon
+
+##### Pull Requests
+
+1. [PR583](https://github.com/FOSS-UCSC/FOSSALGO/pull/583)
+2. coming soon
+3. coming soon
+4. coming soon
+
+##### Blog Posts
+
+1. 
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+
+***
+
