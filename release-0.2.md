@@ -686,13 +686,13 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. [https://github.com/Seneca-CDOT/telescope/issues/1179](https://github.com/Seneca-CDOT/telescope/issues/1179)
-1. [https://github.com/Seneca-CDOT/telescope/issues/1180](https://github.com/Seneca-CDOT/telescope/issues/1180)
+1. [https://github.com/Seneca-CDOT/telescope/issues/1190](https://github.com/Seneca-CDOT/telescope/issues/1190)
 1. To be updated
 1. To be updated
 ##### Pull Requests
 
 1. [https://github.com/Seneca-CDOT/telescope/pull/1181](https://github.com/Seneca-CDOT/telescope/pull/1181)
-1. [https://github.com/Seneca-CDOT/telescope/pull/1184](https://github.com/Seneca-CDOT/telescope/pull/1184)
+1. [https://github.com/Seneca-CDOT/telescope/pull/1209](https://github.com/Seneca-CDOT/telescope/pull/1209)
 1. To be updated
 1. To be updated
 
