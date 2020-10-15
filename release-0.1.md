@@ -144,3 +144,4 @@ Minh Huy Nguyen | https://x7z.net/getting-started-release01 | https://github.com
 | Anthony Slater | https://dev.to/slaterslater/introducing-gustavo-1n3b | https://github.com/slaterslater/gustavo | Python |
 | Abdul Abdi |https://abdulosd.blogspot.com/2020/09/osd600-release-01-deadornot-cli-url.html | https://github.com/AbdulMAbdi/deadOrNot | Python |
 |Mohammed Niaz Ul haque |https://dev.to/niazulhaque/aha-the-feeling-of-completing-the-start-2inn | https://github.com/Niaz-Ul-Haque/nlinks | Node|
+|Yifan Zhao|https://joy3van.blogspot.com/2020/10/you-already-know-linkedin-but-have-you.html|https://github.com/Joy3van/linked-out|Node.js|
