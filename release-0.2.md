@@ -1039,7 +1039,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-1. 
+1. https://zjjiang2.blogspot.com/2020/10/hacktoberfest-pr-1.html
 2. coming soon
 3. coming soon
 4. coming soon
