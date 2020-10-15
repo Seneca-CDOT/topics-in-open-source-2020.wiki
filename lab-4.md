@@ -213,4 +213,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Issue URL | Merge Commit URL on upstream master |
 |---------------|-------------------------|---------------|-------------------------------|
 |Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10)| [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca) |
-|Khoi Nguyen Vu (Tony)   | To be updated | [10](https://github.com/isabellaliu77/urlChecker/issues/10) | [adf3cf3](https://github.com/isabellaliu77/urlChecker/commit/adf3cf3a8cde366e88619a492046b1d001e82163#diff-6d64c7fef23829c0db2326a41ec9a3d086a1fc7c378205297522c9fb4944070d) |
+|Khoi Nguyen Vu (Tony)   | To be updated | [10](https://github.com/isabellaliu77/urlChecker/issues/10), [11](https://github.com/isabellaliu77/urlChecker/issues/11) | [adf3cf3](https://github.com/isabellaliu77/urlChecker/commit/adf3cf3a8cde366e88619a492046b1d001e82163#diff-6d64c7fef23829c0db2326a41ec9a3d086a1fc7c378205297522c9fb4944070d) |
