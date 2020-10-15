@@ -297,13 +297,13 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/lsacera/KiuwanDeliveryAction/issues/1
-2. https://github.com/mdolr/survol/issues/130
+2. https://github.com/mdolr/survol/issues/116
 
 
 ##### Pull Requests
 
 1. https://github.com/lsacera/KiuwanDeliveryAction/pull/2
-2. https://github.com/mdolr/survol/pull/133
+2. https://github.com/mdolr/survol/pull/134
 
 ##### Blog Posts
 
