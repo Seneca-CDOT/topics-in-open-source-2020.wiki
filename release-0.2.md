@@ -1025,14 +1025,14 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Issues
 
-1. [Issue 432](https://github.com/FOSS-UCSC/FOSSALGO/issues/432)
+1. https://github.com/FOSS-UCSC/FOSSALGO/issues/432
 2. coming soon
 3. coming soon
 4. coming soon
 
 ##### Pull Requests
 
-1. [PR583](https://github.com/FOSS-UCSC/FOSSALGO/pull/583)
+1. https://github.com/FOSS-UCSC/FOSSALGO/pull/583
 2. coming soon
 3. coming soon
 4. coming soon
@@ -1040,9 +1040,9 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. 
-2. Coming Soon
-3. Coming Soon
-4. Coming Soon
+2. coming soon
+3. coming soon
+4. coming soon
 
 ***
 
