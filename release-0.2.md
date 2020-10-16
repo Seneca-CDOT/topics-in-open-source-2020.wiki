@@ -515,7 +515,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://mintaedotblog.wordpress.com/2020/10/11/release-0-2-first-hacktoberfest/
-2. to be updated soon
+2. https://wordpress.com/block-editor/post/mintaedotblog.wordpress.com/133
 *** 
 
 #### [tianlangwu](https://github.com/tianlangwu) - Junyong Liu
