@@ -217,3 +217,4 @@ When you have completed all the requirements above, please add your details to t
 | Paul Sin  | [README](https://osd600.blogspot.com/2020/10/lab-4.html) | [16](https://github.com/Niaz-Ul-Haque/nlinks/issues/16), [17](https://github.com/Niaz-Ul-Haque/nlinks/pull/17) | [c84fd58f3](https://github.com/Niaz-Ul-Haque/nlinks/pull/18) |
 | Hyunji Lee  | To be updated | [9](https://github.com/tuidamon/Webpage-status-checking-tool/issues/9), | To be updated |
 | Roger Yu | To be updated | [8](https://github.com/slaterslater/gustavo/issues/8) | To be updated |
+| Ekaterina Grinberg | to be updated | [12](https://github.com/chawlapalak/Url-Inspector/issues/12) | to be updated |
