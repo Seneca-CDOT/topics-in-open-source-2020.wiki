@@ -334,14 +334,17 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/runelite/runelite/issues/12518
+2. https://github.com/runelite/runelite/issues/12467
 
 ##### Pull Requests
 
 1. https://github.com/runelite/runelite/pull/12602
+2. https://github.com/runelite/runelite/pull/12651
 
 ##### Blog Posts
 
 1. https://1jz.tech.blog/2020/10/09/my-first-contribution/
+2. In Progress.
 
 ***
 
