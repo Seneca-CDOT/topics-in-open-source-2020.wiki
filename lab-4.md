@@ -219,3 +219,4 @@ When you have completed all the requirements above, please add your details to t
 | Roger Yu | To be updated | [8](https://github.com/slaterslater/gustavo/issues/8) | To be updated |
 | Ekaterina Grinberg | to be updated | [12](https://github.com/chawlapalak/Url-Inspector/issues/12) | to be updated |
 | Muskan Shinh | to be updates | [6](https://github.com/egrinberg/Utest/issues/6) | to be updated |
+| Eunbee Kim | to be updates | [14](https://github.com/NesaByte/Bapples/pull/15) | [15](https://github.com/NesaByte/Bapples/commit/ed4bf2ec2dd1bc1949da6efebb95d55ee91ed70b) |
