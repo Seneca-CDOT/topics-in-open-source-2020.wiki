@@ -146,21 +146,23 @@ When you have completed all the requirements above, please add a section below f
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
-***
 
 #### [TDDR](https://github.com/TDDR) - Tim Roberts
 
 ##### Issues
 
 1. https://github.com/electron/apps/issues/1548
+2. https://github.com/theadd336/ThavalonWeb/issues/26
 
 ##### Pull Requests
 
 1. https://github.com/electron/apps/pull/1550
+2. https://github.com/theadd336/ThavalonWeb/pull/28
 
 ##### Blog Posts
 
 1. https://dps909tddr.tech.blog/hacktoberfest-0-2-0-my-first-real-world-contribution/
+2. https://dps909tddr.tech.blog/hacktoberfest-0-2-1-crisis-averted/
 
 ***
 #### [hyunjiLeeTech](https://github.com/hyunjiLeeTech) - Hyunji Lee
