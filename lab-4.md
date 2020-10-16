@@ -220,3 +220,4 @@ When you have completed all the requirements above, please add your details to t
 | Ekaterina Grinberg | to be updated | [12](https://github.com/chawlapalak/Url-Inspector/issues/12) | to be updated |
 | Muskan Shinh | to be updates | [6](https://github.com/egrinberg/Utest/issues/6) | to be updated |
 | Eunbee Kim | https://ekim105.wordpress.com/2020/10/16/avoid-to-broken-code/ | [14](https://github.com/NesaByte/Bapples/pull/15) | [ed4bf2e](https://github.com/NesaByte/Bapples/commit/ed4bf2ec2dd1bc1949da6efebb95d55ee91ed70b) |
+| Junyong Liu | to be updated | [12](https://github.com/hyunjiLeeTech/URL-FI/issues/12) | [c53f6c9](https://github.com/hyunjiLeeTech/URL-FI/pull/13/commits/c53f6c94ff4ea3046444c969fd25fe18f6955606) |
