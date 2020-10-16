@@ -220,14 +220,18 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/DavidMatthewFraser/easy-to-git/issues/194
+2. https://github.com/EnigmaVSSUT/Demo/issues/2
 
 ##### Pull Requests
 
 1. https://github.com/DavidMatthewFraser/easy-to-git/pull/197
+2. https://github.com/EnigmaVSSUT/Demo/pull/3
 
 ##### Blog Posts
 
 1. https://tjstavern24697521.wordpress.com/2020/10/08/hacktoberfest-week-1-working-on-a-webpage/
+2. https://tjstavern24697521.wordpress.com/2020/10/16/hacktoberfest-week-2-preparing-for-the-future/
+
 *** 
 #### [eunbeek](https://github.com/eunbeek) - Eunbee Kim
 
