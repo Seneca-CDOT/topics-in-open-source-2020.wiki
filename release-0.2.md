@@ -1061,3 +1061,20 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
+#### [rjayroso](https://github.com/rjayroso) - Royce Ayroso-Ong
+##### Issues
+1. [Updating the README.md](https://github.com/Xx-Ashutosh-xX/SongBird/issues/3)
+2. [Upgrading the homepage UI](https://github.com/shrpereira/coviewer_flutter/issues/14)
+3. Coming Soon
+4. Coming Soon
+##### Pull Requests
+1. [Updating the README.md](https://github.com/Xx-Ashutosh-xX/SongBird/pull/6)
+2. [Upgrading the homepage UI](https://github.com/shrpereira/coviewer_flutter/pull/15)
+3. Coming Soon
+4. Coming Soon
+##### Blog Posts
+1. Coming Soon
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+***
