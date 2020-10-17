@@ -583,21 +583,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 * https://github.com/ahampriyanshu/algo_ds_101/issues/800
-* Coming Soon
-* Coming Soon
+* https://github.com/Seneca-CDOT/telescope/issues/606
+* https://github.com/Seneca-CDOT/telescope/issues/1195
 * Coming Soon
 
 ##### Pull Requests
 
 1. https://github.com/ahampriyanshu/algo_ds_101/pull/802
-1. Coming Soon
-1. Coming Soon
+1. https://github.com/Seneca-CDOT/telescope/pull/1186
+1. https://github.com/Seneca-CDOT/telescope/pull/1198
 1. Coming Soon
 
 ##### Blog Posts
 
 1. https://jyangblogs.wordpress.com/2020/10/12/hacktoberfest-2020-week-1/
-1. Coming Soon
+1. https://jyangblogs.wordpress.com/2020/10/17/hacktoberfest-2020-week-2/
 1. Coming Soon
 1. Coming Soon
 1. Coming Soon
