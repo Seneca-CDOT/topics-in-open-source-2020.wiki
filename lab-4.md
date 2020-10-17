@@ -228,5 +228,5 @@ When you have completed all the requirements above, please add your details to t
 | Sanjida Afrin | To be Updated | [10](https://github.com/phast184/link-checker-tool/issues/10) | To be Updated |
 |Yifan Zhao|To be updated|[7](https://github.com/fluentinstroll/Link-Checker/issues/7)|To be updated|
 | Jie Yang | To be Updated | [13](https://github.com/joelazwar/linkChek/issues/13) | To be Updated |
-| Stella Jung | To be Updated | [13](https://github.com/zjjiang2/project-checkurl/issues/13) | To be Updated |
+| Stella Jung | https://sostellajung.blogspot.com/2020/10/how-to-communicate-with-other-people.html | [13](https://github.com/zjjiang2/project-checkurl/issues/13) | [a31ea17](https://github.com/zjjiang2/project-checkurl/commit/a31ea175b4fec7365456c4fab1c33b4d2ccf174f) |
 | Abu Zayed Kazi | To be Updated | [14](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/issues/14) | To be Updated |
