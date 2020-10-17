@@ -230,3 +230,4 @@ When you have completed all the requirements above, please add your details to t
 | Jie Yang | https://jyangblogs.wordpress.com/2020/10/17/git-remote/ | [13](https://github.com/joelazwar/linkChek/issues/13) | [e83fe72](https://github.com/joelazwar/linkChek/commit/e83fe7259ccf8f41cd8f727078c21c10708950c8) |
 | Stella Jung | https://sostellajung.blogspot.com/2020/10/how-to-communicate-with-other-people.html | [13](https://github.com/zjjiang2/project-checkurl/issues/13) | [a31ea17](https://github.com/zjjiang2/project-checkurl/commit/a31ea175b4fec7365456c4fab1c33b4d2ccf174f) |
 | Abu Zayed Kazi | To be Updated | [14](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/issues/14) | To be Updated |
+| Leon Li | To be Updated | [17](https://github.com/Supercraft888/lFinder/issues/17) | To be Updated |
