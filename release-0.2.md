@@ -350,7 +350,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://1jz.tech.blog/2020/10/09/my-first-contribution/
-2. In Progress.
+2. https://1jz.tech.blog/2020/10/16/another-contribution-to-my-favourite-project/
 
 ***
 
