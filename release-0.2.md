@@ -323,15 +323,17 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/samyakbambole/twitch-live-chat-history/issues/1
-
+2. https://github.com/drodil/rustybeer/issues/54
 
 ##### Pull Requests
 
 1. https://github.com/samyakbambole/twitch-live-chat-history/pull/18
+2. https://github.com/drodil/rustybeer/pull/80
 
 ##### Blog Posts
 
 1. https://ryudeveloper.wordpress.com/2020/10/09/release-0-2-first-public-pr/
+2. https://ryudeveloper.wordpress.com/2020/10/17/release-0-2-first-public-pr-2/
 
 ***
 
