@@ -476,14 +476,14 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/rico-projects/rico/issues/169
-2. Coming Soon
+2. https://github.com/Harvesthru-Inc/Harvesthru-Web/issues/30
 3. Coming Soon
 4. Coming Soon
 
 ##### Pull Requests
 
 1. https://github.com/rico-projects/rico/pull/171
-2. Coming Soon
+2. https://github.com/Harvesthru-Inc/Harvesthru-Web/pull/42
 3. Coming Soon
 4. Coming Soon
 
