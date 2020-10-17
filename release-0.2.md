@@ -576,7 +576,6 @@ When you have completed all the requirements above, please add a section below f
 1. https://dev.to/niazulhaque/late-start-to-hacktober-life-updates-kdramas-new-fun-2gp8
 
 ***
-***
 
 #### [jossiey](https://github.com/jossiey) - Jie Yang
 
