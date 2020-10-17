@@ -227,3 +227,4 @@ When you have completed all the requirements above, please add your details to t
 |Mintae Kim | to be updated soon | [6](https://github.com/IcemanEtika/deadlinkz/issues/6)| [8146f9a](https://github.com/IcemanEtika/deadlinkz/commit/8146f9a4762ba4446bb64e32d23ae8e36712f69e) |
 | Sanjida Afrin | To be Updated | [10](https://github.com/phast184/link-checker-tool/issues/10) | To be Updated |
 |Yifan Zhao|To be updated|[7](https://github.com/fluentinstroll/Link-Checker/issues/7)|To be updated|
+| Jie Yang | To be Updated | [13](https://github.com/joelazwar/linkChek/issues/13) | To be Updated |
