@@ -726,21 +726,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. [https://github.com/bitsandbytes1708/FlappyBirdClone/issues/3](https://github.com/bitsandbytes1708/FlappyBirdClone/issues/3)
-1. To be updated
+1. [Issue 2.1](https://github.com/msandfor/10-Easy-Steps/issues/141) and [Issue 2.2](https://github.com/NiallEccles/Hacktoberfest-animations/issues/9)
 1. To be updated
 1. To be updated
 
 ##### Pull Requests
 
 1. [https://github.com/bitsandbytes1708/FlappyBirdClone/pull/6](https://github.com/bitsandbytes1708/FlappyBirdClone/pull/6)
-1. To be updated
+1. [PR 2.1](https://github.com/msandfor/10-Easy-Steps/pull/277) and [PR 2.2](https://github.com/NiallEccles/Hacktoberfest-animations/pull/331)
 1. To be updated
 1. To be updated
 
 ##### Blog Posts
 
 1. [https://mamadou--diallo.blogspot.com/2020/10/hacktoberfest-1.html](https://mamadou--diallo.blogspot.com/2020/10/hacktoberfest-1.html)
-1. To be updated
+1. [https://mamadou--diallo.blogspot.com/2020/10/10-easy-steps-and-animations.html](https://mamadou--diallo.blogspot.com/2020/10/10-easy-steps-and-animations.html)
 1. To be updated
 1. To be updated
 
