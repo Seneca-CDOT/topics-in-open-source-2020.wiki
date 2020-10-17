@@ -227,6 +227,6 @@ When you have completed all the requirements above, please add your details to t
 |Mintae Kim | https://mintaedotblog.wordpress.com/2020/10/16/lab4-git-remote-and-merge/ | [6](https://github.com/IcemanEtika/deadlinkz/issues/6)| [8146f9a](https://github.com/IcemanEtika/deadlinkz/commit/8146f9a4762ba4446bb64e32d23ae8e36712f69e) |
 | Sanjida Afrin | To be Updated | [10](https://github.com/phast184/link-checker-tool/issues/10) | To be Updated |
 |Yifan Zhao|To be updated|[7](https://github.com/fluentinstroll/Link-Checker/issues/7)|To be updated|
-| Jie Yang | To be Updated | [13](https://github.com/joelazwar/linkChek/issues/13) | [e83fe72](https://github.com/joelazwar/linkChek/commit/e83fe7259ccf8f41cd8f727078c21c10708950c8) |
+| Jie Yang | https://jyangblogs.wordpress.com/2020/10/17/git-remote/ | [13](https://github.com/joelazwar/linkChek/issues/13) | [e83fe72](https://github.com/joelazwar/linkChek/commit/e83fe7259ccf8f41cd8f727078c21c10708950c8) |
 | Stella Jung | https://sostellajung.blogspot.com/2020/10/how-to-communicate-with-other-people.html | [13](https://github.com/zjjiang2/project-checkurl/issues/13) | [a31ea17](https://github.com/zjjiang2/project-checkurl/commit/a31ea175b4fec7365456c4fab1c33b4d2ccf174f) |
 | Abu Zayed Kazi | To be Updated | [14](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/issues/14) | To be Updated |
