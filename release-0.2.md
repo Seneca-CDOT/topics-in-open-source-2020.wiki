@@ -500,14 +500,18 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/974
+2. https://github.com/Seneca-CDOT/telescope/issues/1078
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1148
+2. https://github.com/Seneca-CDOT/telescope/pull/1162
 
 ##### Blog Posts
 
 1. https://medium.com/@pedrofonsecadev/release-0-2-pull-request-1-8b2a53136c89
+2. https://medium.com/@pedrofonsecadev/release-0-2-2-cfed719b25fc
+
 *** 
 
 #### [sonechca](https://github.com/sonechca) - Mintae Kim
