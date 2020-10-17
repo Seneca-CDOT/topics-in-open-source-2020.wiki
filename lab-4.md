@@ -231,3 +231,4 @@ When you have completed all the requirements above, please add your details to t
 | Stella Jung | https://sostellajung.blogspot.com/2020/10/how-to-communicate-with-other-people.html | [13](https://github.com/zjjiang2/project-checkurl/issues/13) | [a31ea17](https://github.com/zjjiang2/project-checkurl/commit/a31ea175b4fec7365456c4fab1c33b4d2ccf174f) |
 | Abu Zayed Kazi | To be Updated | [14](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/issues/14) | To be Updated |
 | Leon Li | To be Updated | [17](https://github.com/Supercraft888/lFinder/issues/17) | [58536f9](https://github.com/Supercraft888/lFinder/pull/18/commits/58536f9785617493c5b6537a084cb796f8232511) |
+| Tim Roberts | https://dps909tddr.tech.blog/lab-4-mix-master-manual-merger/ | [7](https://github.com/MLJBrackett/link-check/issues/7) | [aa43a46](https://github.com/MLJBrackett/link-check/commit/aa43a4655c16a968b6c97c25cc772a6bb72c0720) |
