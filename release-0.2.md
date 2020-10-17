@@ -233,19 +233,24 @@ When you have completed all the requirements above, please add a section below f
 2. https://tjstavern24697521.wordpress.com/2020/10/16/hacktoberfest-week-2-preparing-for-the-future/
 
 *** 
+
 #### [eunbeek](https://github.com/eunbeek) - Eunbee Kim
 
 ##### Issues
 
 1. https://github.com/TheAlgorithms/Java/issues/1704
+2.https://github.com/EbookFoundation/free-programming-books/issues/4337
 
 ##### Pull Requests
 
 1. https://github.com/TheAlgorithms/Java/pull/1705
+2. https://github.com/EbookFoundation/free-programming-books/pull/4338
 
 ##### Blog Posts
 
 1. https://ekim105.wordpress.com/2020/10/09/hacktoberfest1-reported-small-bug/
+2. https://ekim105.wordpress.com/2020/10/17/hacktoberfest2-used-my-repository-to-check-the-bug-of-the-new-repo/
+
 *** 
 #### [StellaJung-Student](https://github.com/StellaJung-Student) - Stella Jung
 
