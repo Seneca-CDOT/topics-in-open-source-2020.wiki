@@ -543,14 +543,17 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/o2sh/onefetch/issues/250
+2. https://github.com/trybick/issue-collab/issues/57
 
 ##### Pull Requests
 
 1. https://github.com/o2sh/onefetch/pull/254
+2. https://github.com/trybick/issue-collab/pull/65
 
 ##### Blog Posts
 
 1. https://jliu396.blogspot.com/2020/10/my-first-pr-for-hacktoberfest.html
+2. to be updated
 *** 
 
 #### [MSTEWARDSON](https://github.com/MSTEWARDSON?tab=repositories) - Matthew Stewardson
