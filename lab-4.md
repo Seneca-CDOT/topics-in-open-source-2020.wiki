@@ -241,3 +241,5 @@ When you have completed all the requirements above, please add your details to t
 | Joey Assal| https://osd600-joey-assal.blogspot.com/2020/10/osd600-lab-5.html | [15](https://github.com/joey2031/OSD600-Release0.1/issues/15) [9](https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/issues/9) | [95c7](https://github.com/joey2031/OSD600-Release0.1/commit/6a15d742bc5d3e68da964d766d04ea38ff8f18a5)
 |Raymond Rambo| https://dev.to/fluentinstroll/let-s-merge-a-remote-26j0 | [1](https://github.com/Joy3van/linked-out/issues/1) | To be updated |
 | Zongwei Yang| https://dev.to/yzwdroid/lab-4-reinvent-pr-by-remote-repos-alo | [issue-16](https://github.com/MSTEWARDSON/LinkStatus/issues/16) | [c1a7d4e](https://github.com/MSTEWARDSON/LinkStatus/commit/c1a7d4ef8ad6e52c344f29a7d25c1fb9b61c9849) [5d0d3376](https://github.com/MSTEWARDSON/LinkStatus/commit/5d0d337634c3ef6e63bf4f28d19a475667460b7d) |
+| Kimin Lee | https://dev.to/klee214/add-i-ignore-option-to-insane-cli-finding-broken-url-cli-program-a9h | [issue-10](https://github.com/VietnameZe/insane-cli/issues/10) | [
+3c0fe4d](https://github.com/klee214/insane-cli/commit/3c0fe4d73370d395f7dd890791583df4ff38a7c0) 
