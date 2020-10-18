@@ -366,14 +366,16 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/alucardthefish/CodeNowHere/issues/1
+2. https://github.com/aniketsharma00411/algorithmsUse/issues/1
 
 ##### Pull Requests
 
 1. https://github.com/alucardthefish/CodeNowHere/pull/15
-
+2. https://github.com/aniketsharma00411/algorithmsUse/pull/117
 ##### Blog Posts
 
 1. https://osd600-joey-assal.blogspot.com/2020/10/osd600-release-02-pr-1.html
+2. https://osd600-joey-assal.blogspot.com/2020/10/osd600-release-02-pr-2.html
 
 ***
 
