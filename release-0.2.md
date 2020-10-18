@@ -457,8 +457,8 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Issues
 
-1. https://github.com/drgn-hart/Countdown-Timer/issues/20
-2. https://github.com/drgn-hart/Countdown-Timer/issues/14
+1. [this](https://github.com/drgn-hart/Countdown-Timer/issues/20) and [this](https://github.com/drgn-hart/Countdown-Timer/issues/14)
+2.  https://github.com/infokiller/web-search-navigator/issues/91
 3. 
 4. 
 
