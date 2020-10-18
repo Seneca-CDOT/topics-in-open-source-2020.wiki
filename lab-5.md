@@ -6,7 +6,7 @@ Friday October 23 by Midnight.
 
 ## Overview
 
-This week we are going to practice doing rewriting git history.  We're also going to give our link checker project a bit of a clean-up, and start to refactor the code.
+This week we are going to practice rewriting git history.  We're also going to give our link checker project a bit of a clean-up, and start to refactor the code.
 
 This lab will help you practice the following:
 
