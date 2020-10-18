@@ -497,7 +497,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://medium.com/@safrin2/first-pr-to-real-world-c8663e6ec2fa
-2. Coming Soon
+2. https://medium.com/@safrin2/first-time-fixing-bug-in-others-repo-a228fcebd17a
 3. Coming Soon
 4. Coming Soon
 
