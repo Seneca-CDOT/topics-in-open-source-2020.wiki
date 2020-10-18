@@ -470,7 +470,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://github.com/infokiller/web-search-navigator/pull/221
 3. 
 4. 
-https://github.com/Seneca-CDOT/topics-in-open-source-2020/wiki/_new
+
 ##### Blog Posts
 
 1. https://dev.to/yuanleemidori/hacktoberfest-week-1-l9j
