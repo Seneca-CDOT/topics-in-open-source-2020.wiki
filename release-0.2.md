@@ -553,7 +553,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://jliu396.blogspot.com/2020/10/my-first-pr-for-hacktoberfest.html
-2. to be updated
+2. https://jliu396.blogspot.com/2020/10/second-pr-for-hacktoberfest.html
 *** 
 
 #### [MSTEWARDSON](https://github.com/MSTEWARDSON?tab=repositories) - Matthew Stewardson
