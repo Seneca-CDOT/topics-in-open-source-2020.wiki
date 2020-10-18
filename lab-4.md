@@ -239,3 +239,4 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Tien Phat Nguyen | To be updated | [6](https://github.com/PedroFonsecaDEV/URLpilgrim/issues/6) | To be updated |
 | Wei Huang | To be updated | [7](https://github.com/tianlangwu/urlStatusChecker/issues/7) | To be updated |
 | Joey Assal| https://osd600-joey-assal.blogspot.com/2020/10/osd600-lab-5.html | [15](https://github.com/joey2031/OSD600-Release0.1/issues/15) [9](https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/issues/9) | [95c7](https://github.com/joey2031/OSD600-Release0.1/commit/6a15d742bc5d3e68da964d766d04ea38ff8f18a5)
+|Raymond Rambo| https://dev.to/fluentinstroll/let-s-merge-a-remote-26j0 | [1](https://github.com/Joy3van/linked-out/issues/1) | To be updated |
