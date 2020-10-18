@@ -236,3 +236,4 @@ When you have completed all the requirements above, please add your details to t
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/git-remote-192p | [issue#20](https://github.com/abuZayed15/check-link/issues/20) | [42f554](https://github.com/abuZayed15/check-link/commit/42f5548ce8d7dda12a947dfbe2fe1b08920126fe) |
 | Minh Huy Nguyen | https://x7z.net/lab04-osd600 | [24](https://github.com/sanji11/find-broken-link/issues/24) | [463e05e](https://github.com/sanji11/find-broken-link/pull/25/commits/463e05e7dfb6689b53ac6e29aea5bb1f4a5cc477) |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/10/18/lab-4-ignoring-urls-but-not-git-remote-issues/ | [9](https://github.com/sonechca/Dead_Link_Checker/issues/9) | [58a2dfd](https://github.com/sonechca/Dead_Link_Checker/commit/58a2dfd6a4e3504de1c4330864ac09de4ca7f2ed) |
+| Thanh Tien Phat Nguyen | To be updated | [6](https://github.com/PedroFonsecaDEV/URLpilgrim/issues/6) | To be updated |
