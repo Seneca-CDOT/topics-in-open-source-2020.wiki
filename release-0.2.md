@@ -799,21 +799,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. [https://github.com/LukasJoswiak/etch/issues/10](https://github.com/LukasJoswiak/etch/issues/10)
-2. Coming soon
+2. [https://github.com/jamesmawm/golang-user-microservice/issues/17](https://github.com/jamesmawm/golang-user-microservice/issues/17)
 3. Coming soon
 4. Coming soon
 
 ##### Pull Requests
 
 1. [https://github.com/LukasJoswiak/etch/pull/11](https://github.com/LukasJoswiak/etch/pull/11)
-2. Coming soon
+2. [https://github.com/jamesmawm/golang-user-microservice/pull/18](https://github.com/jamesmawm/golang-user-microservice/pull/18)
 3. Coming soon
 4. Coming soon
 
 ##### Blog Posts
 
 1. https://dev.to/yzwdroid/hacktoberfest-week-1-2j43
-2. Coming soon
+2. https://dev.to/yzwdroid/release-0-2-hn9
 3. Coming soon
 4. Coming soon
 
