@@ -248,3 +248,4 @@ Anthony Slater | [dev.to/slaterslater](https://dev.to/slaterslater/checking-link
 | Jasper Mui | https://muioverflow.wordpress.com/2020/10/18/ignore-url-features/ | [Issue-10](https://github.com/lixiaoqity/testLink/issues/10) | [pending]() |
 | Joel Azwar | https://joelazwaros.blogspot.com/2020/10/im-almost-git-ting-it.html | [Issue-10](https://github.com/Jasper-Mui/me-check-links/issues/10) | [30e9766](https://github.com/Jasper-Mui/me-check-links/commit/30e9766d055c26a72445817ce381966d1e8231f8) |
 | Xiaolu(Isabella) Liu | coming soon | [issue-7](https://github.com/yzwdroid/goURL/issues/7) |  |
+| Royce Ayroso-Ong | Coming Soon | [8](https://github.com/rubyAnneB/linkReaper-cli/issues/8) | Coming Soon |
