@@ -250,3 +250,4 @@ Anthony Slater | [dev.to/slaterslater](https://dev.to/slaterslater/checking-link
 | Xiaolu(Isabella) Liu | coming soon | [issue-7](https://github.com/yzwdroid/goURL/issues/7) |  |
 | Royce Ayroso-Ong | Coming Soon | [8](https://github.com/rubyAnneB/linkReaper-cli/issues/8) | Coming Soon |
 | Jennifer Croft | https://dev.to/strawberries73/osd600-lab4-remotes-and-merges-1fde | [Issue-9](https://github.com/joey2031/OSD600-Journey-on-rocky-trails/tree/issue-9) | [0268201e](https://github.com/joey2031/OSD600-Journey-on-rocky-trails/pull/1/commits/0268201e996cf7f8ab6d5f82a33aea306d0de178) |
+| Abdulbasid Guled | https://dev.to/hyperthd/lab-4-fetch-merge-commit-push-pull-just-do-them-all-39am | https://github.com/Metropass/url_tester/issues/12 | [e8e7d243](https://github.com/Metropass/url_tester/commit/e8e7d243a71ded64c1ffd6e77e7e1f7bf769833f)
