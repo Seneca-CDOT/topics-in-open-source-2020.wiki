@@ -929,7 +929,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://weihuangosd.blogspot.com/2020/10/hacktoberfest-1.html
-2. To be added
+2. https://weihuangosd.blogspot.com/2020/10/hacktoberfest-2.html
 3. To be added
 4. To be added
 
