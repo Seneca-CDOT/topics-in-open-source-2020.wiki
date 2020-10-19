@@ -438,21 +438,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/dpkp/kafka-python/issues/2125
-2. 
+2. https://github.com/sanijalal/random-dessert-generator/issues/24
 3. 
 4. 
 
 ##### Pull Requests
 
 1. https://github.com/dpkp/kafka-python/pull/2138
-2. 
+2. https://github.com/sanijalal/random-dessert-generator/pull/25
 3. 
 4. 
 
 ##### Blog Posts
 
 1. https://gonewiththewind1982.blogspot.com/2020/10/hacktoberfest-pull-request-1.html
-2. 
+2. https://gonewiththewind1982.blogspot.com/2020/10/the-second-pull-request-for-release02.html
 3. 
 4. 
 
