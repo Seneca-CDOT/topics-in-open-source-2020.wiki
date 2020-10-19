@@ -565,15 +565,18 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Issues
 
-* https://github.com/AlexanderLapygin/dags/issues/6
+1. https://github.com/AlexanderLapygin/dags/issues/6
+2. https://github.com/ryzbaka/PyLot/issues/7
 
 ##### Pull Requests
 
 1. https://github.com/AlexanderLapygin/dags/pull/22
+2. https://github.com/ryzbaka/PyLot/pull/10
 
 ##### Blog Posts
 
 1. https://matthew-k-stewardson.blogspot.com/2020/10/week-4-pr1.html
+2. https://matthew-k-stewardson.blogspot.com/2020/10/week-5-pr2.html
 
 ***
 #### [Niaz-Ul-Haque](https://github.com/Niaz-Ul-Haque) - Mohammed Niaz Ul Haque
