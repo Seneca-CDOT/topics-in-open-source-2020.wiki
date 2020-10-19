@@ -256,3 +256,4 @@ Mohammed Ahmed (Mo) | https://medium.com/@moho472/lab-4-git-galore-4ca61631da2a 
 |Zong Jin Jiang|https://zjjiang2.blogspot.com/2020/10/lab-4-blog.html|[14](https://github.com/Wei-J-Huang/dlcheck/issues/14)|Coming Soon|
 | Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/well-just-remot-ed-hacktober-updates-exam-weeeeeek-4fai | [13](https://github.com/jiyoungsin/OSD_A1_Tool/issues/13) | [a4e9a5b17](https://github.com/Niaz-Ul-Haque/OSD_A1_Tool/commit/a4e9a5b173604ed93d42bc441f0f28899c6211eb)
 |Pedro Fonseca|https://medium.com/@pedrofonsecadev/git-df5350ce1c26|[11](https://github.com/StellaJung-Student/http-parser/issues/11)| [ddeb53ea](https://github.com/PedroFonsecaDEV/URLpilgrim/commit/ddeb53ea4fcc8cc2c4330e85543b252be4e104f0)|
+| Matthew Ross | [Why Ignoring Is Useful](https://os-discovery.blogspot.com/2020/10/why-ignoring-is-useful.html) | [Issue 6](https://github.com/AbdulMAbdi/deadOrNot/issues/6) | Coming Soon |
