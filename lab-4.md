@@ -249,3 +249,5 @@ Anthony Slater | [dev.to/slaterslater](https://dev.to/slaterslater/checking-link
 | Joel Azwar | https://joelazwaros.blogspot.com/2020/10/im-almost-git-ting-it.html | [Issue-10](https://github.com/Jasper-Mui/me-check-links/issues/10) | [30e9766](https://github.com/Jasper-Mui/me-check-links/commit/30e9766d055c26a72445817ce381966d1e8231f8) |
 | Xiaolu(Isabella) Liu | coming soon | [issue-7](https://github.com/yzwdroid/goURL/issues/7) |  |
 | Royce Ayroso-Ong | Coming Soon | [8](https://github.com/rubyAnneB/linkReaper-cli/issues/8) | Coming Soon |
+| Jennifer Croft | https://dev.to/strawberries73/osd600-lab4-remotes-and-merges-1fde | [Issue-9](https://github.com/joey2031/OSD600-Journey-on-rocky-trails/tree/issue-9) | [0268201e](https://github.com/joey2031/OSD600-Journey-on-rocky-trails/pull/1/commits/0268201e996cf7f8ab6d5f82a33aea306d0de178) |
+| Jennifer Croft | https://dev.to/strawberries73/osd600-lab4-remotes-and-merges-1fde | [Issue-9](https://github.com/joey2031/OSD600-Journey-on-rocky-trails/tree/issue-9) | [0268201e](https://github.com/joey2031/OSD600-Journey-on-rocky-trails/pull/1/commits/0268201e996cf7f8ab6d5f82a33aea306d0de178) |
