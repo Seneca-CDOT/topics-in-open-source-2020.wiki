@@ -635,14 +635,17 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/Auto-DL/Generator/issues/25
+2. https://github.com/uzair-ashraf/genshin-impact-wish-simulator/issues/8
 
 ##### Pull Requests
 
 1. https://github.com/Auto-DL/Generator/pull/26
+2. https://github.com/uzair-ashraf/genshin-impact-wish-simulator/pull/9
 
 ##### Blog Posts
 
 1. https://osdnathanp.wordpress.com/2020/10/12/release-0-2-pull-request-1/
+2. https://osdnathanp.wordpress.com/2020/10/18/release-0-2-pull-request-2/
 
 ***
 ***
