@@ -477,7 +477,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://dev.to/yuanleemidori/hacktoberfest-week-1-l9j
-2. 
+2. https://dev.to/yuanleemidori/hacktoberfest-week-2-to-be-continued-4hla
 3. 
 4. 
 
