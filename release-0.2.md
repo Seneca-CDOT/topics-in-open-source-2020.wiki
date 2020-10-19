@@ -204,15 +204,18 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1.  https://github.com/NiallEccles/Hacktoberfest-animations/issues/294
+2.  https://github.com/strawberries73/remote-jobs/tree/Issue-639
 
 ##### Pull Requests
 
 1. https://github.com/NiallEccles/Hacktoberfest-animations/pull/295
+2. https://github.com/remoteintech/remote-jobs/pull/816
 
 
 ##### Blog Posts
 
 1. https://dev.to/strawberries73/release-0-2-hacktoberfest-week-1-16p6
+2. https://dev.to/strawberries73/hacktoberfest-the-second-pr-4mag
 
 ***
 #### [IcemanEtika](https://github.com/IcemanEtika) - Thomas-Jayrell LeBlanc
