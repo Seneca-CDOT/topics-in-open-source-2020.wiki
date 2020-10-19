@@ -624,15 +624,18 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Issues
 
-1. https://github.com/JanusGraph/janusgraph/issues/2230
+1. [https://github.com/JanusGraph/janusgraph/issues/2230](https://github.com/JanusGraph/janusgraph/issues/2230)
+2. [https://github.com/Blank1611/jsonmergeutils/issues/2](https://github.com/Blank1611/jsonmergeutils/issues/2)
 
 ##### Pull Requests
 
-1. https://github.com/JanusGraph/janusgraph/pull/2233
+1. [https://github.com/JanusGraph/janusgraph/pull/2233](https://github.com/JanusGraph/janusgraph/pull/2233)
+2. [https://github.com/Blank1611/jsonmergeutils/pull/11](https://github.com/Blank1611/jsonmergeutils/pull/11)
 
 ##### Blog Posts
 
-1. https://osd600.blogspot.com/2020/10/release-v02.html
+1. [https://osd600.blogspot.com/2020/10/release-v02.html](https://osd600.blogspot.com/2020/10/release-v02.html)
+2. [https://osd600.blogspot.com/2020/10/02v-conflicts-struggles-and-pain-all.html](https://osd600.blogspot.com/2020/10/02v-conflicts-struggles-and-pain-all.html)
 
 ***
 
