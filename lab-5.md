@@ -409,4 +409,5 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Single commit on `master` for merged refactoring work |
 |---------------|-------------------------|-------------------------------------------------------|
-|Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)|
+|Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)| 
+| Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/10/week-6-lab-5.html | [7915d57](https://github.com/MSTEWARDSON/LinkStatus/commit/7915d57bc4377fc22b3e747c1cbc0b18398de0da)|
