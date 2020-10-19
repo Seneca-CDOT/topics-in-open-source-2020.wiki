@@ -218,7 +218,8 @@ When you have completed all the requirements above, please add your details to t
 | Hyunji Lee  | https://hyunjijanelee.blogspot.com/2020/10/lab4-practice-git-remotes-and-merges.html | [9](https://github.com/tuidamon/Webpage-status-checking-tool/issues/9) | To be updated |
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/10/16/lab-4-git-remotes/ | [8](https://github.com/slaterslater/gustavo/issues/8) | [28883bdc](https://github.com/slaterslater/gustavo/commit/28883bdc80345a86c63682542e6427c3049e5272) |
 | Ekaterina Grinberg | https://egrinberg.medium.com/lab-4-dps909-73c8c3df9665 | [12](https://github.com/chawlapalak/Url-Inspector/issues/12) | to be updated |
-| Muskan Shinh | to be updates | [6](https://github.com/egrinberg/Utest/issues/6) | to be updated |
+| Muskan Shinh | to be updated | [6](https://github.com/egrinberg/Utest/issues/6) | [8adf38f
+](https://github.com/Shinh18/Utest/commit/8adf38fc0a432a4f216069c32c7fe06a413cc338) |
 | Eunbee Kim | https://ekim105.wordpress.com/2020/10/16/avoid-to-broken-code/ | [14](https://github.com/NesaByte/Bapples/pull/15) | [ed4bf2e](https://github.com/NesaByte/Bapples/commit/ed4bf2ec2dd1bc1949da6efebb95d55ee91ed70b) |
 | Junyong Liu | https://jliu396.blogspot.com/2020/10/osd-600-lab4.html | [12](https://github.com/hyunjiLeeTech/URL-FI/issues/12) | [c53f6c9](https://github.com/hyunjiLeeTech/URL-FI/pull/13/commits/c53f6c94ff4ea3046444c969fd25fe18f6955606), [e90c3bb](https://github.com/hyunjiLeeTech/URL-FI/pull/13/commits/e90c3bb2f6875ce1648b9b198bb9b31579fe8f93) |
 | Michael Brackett | https://dev.to/mljbrackett/osd-lab4-35l0 | [7](https://github.com/jongwon-jang/detectURL/issues/7) | [228fff4](https://github.com/MLJBrackett/link-check/commit/228fff47279312b83acb291373485ecdd3ed7c5e), [1e21f76](https://github.com/MLJBrackett/link-check/commit/1e21f76f104b03b03b0f8017922a90b7a3147c1e), [aa43a46](https://github.com/MLJBrackett/link-check/commit/aa43a4655c16a968b6c97c25cc772a6bb72c0720) |
