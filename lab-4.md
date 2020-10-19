@@ -247,4 +247,4 @@ Anthony Slater | [dev.to/slaterslater](https://dev.to/slaterslater/checking-link
 | Palak Chawla | https://palak-chawla.blogspot.com/2020/10/lab-4-hustle.html | [Issue-6](https://github.com/Shinh18/urltester/issues/6) | [bf4e7d3](https://github.com/chawlapalak/urltester/commit/bf4e7d3cf786e1d7a8af1c9a3e0f47bdf92cd151) , [f583339](https://github.com/chawlapalak/urltester/commit/f583339fc0e1d26c9c202133027c89ef1f948cac) , [4de3280](https://github.com/chawlapalak/urltester/commit/4de3280fe49cccc1dd008f8349c6714e8aad0f27)|
 | Jasper Mui | https://muioverflow.wordpress.com/2020/10/18/ignore-url-features/ | [Issue-10](https://github.com/lixiaoqity/testLink/issues/10) | [pending]() |
 | Joel Azwar | https://joelazwaros.blogspot.com/2020/10/im-almost-git-ting-it.html | [Issue-10](https://github.com/Jasper-Mui/me-check-links/issues/10) | [30e9766](https://github.com/Jasper-Mui/me-check-links/commit/30e9766d055c26a72445817ce381966d1e8231f8) |
-
+| Xiaolu(Isabella) Liu | coming soon | [issue-7](https://github.com/yzwdroid/goURL/issues/7) |  |
