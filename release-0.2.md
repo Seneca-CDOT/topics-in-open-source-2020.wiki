@@ -875,22 +875,22 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Issues
 
-* https://github.com/abhishekpatel946/PassManager-pyScript/issues/3
-2. Coming Soon
+1. https://github.com/abhishekpatel946/PassManager-pyScript/issues/3
+2. https://github.com/interledger-rs/interledger-rs/issues/158
 3. Coming Soon
 4. Coming Soon
 
 ##### Pull Requests
 
 1. https://github.com/abhishekpatel946/PassManager-pyScript/pull/4
-2. Coming Soon
+2. https://github.com/interledger-rs/interledger-rs/pull/655
 3. Coming Soon
 4. Coming Soon
 
 ##### Blog Posts
 
 1. https://palak-chawla.blogspot.com/2020/10/release-02-pr-1.html
-2. Coming Soon
+2. https://palak-chawla.blogspot.com/2020/10/release-02-pr-2.html
 3. Coming Soon
 4. Coming Soon
 
