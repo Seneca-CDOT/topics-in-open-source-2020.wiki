@@ -700,7 +700,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 * https://github.com/kentor/flush-promises/issues/24
-* Updating
+* https://github.com/30-seconds/30-seconds-of-code/issues/1653
 * Updating
 * Updating
 
