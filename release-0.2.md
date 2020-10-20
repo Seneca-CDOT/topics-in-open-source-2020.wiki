@@ -1043,8 +1043,8 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. [Issue1.1](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/issues/2076) & [Issue1.2](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/issues/2080)
-2. https://github.com/dragonfruitnetwork/Dragon6-API/issues/110
-3. https://github.com/aherd2985/UtilityBelt/issues/42
+2. https://github.com/aherd2985/UtilityBelt/issues/42
+3. [Issue3.1](https://github.com/dragonfruitnetwork/Dragon6-API/issues/110), [Issue3.2](https://github.com/dragonfruitnetwork/Dragon6-API/issues/122), [Issue3.3](https://github.com/dragonfruitnetwork/Dragon6-API/issues/124)
 4. https://github.com/bjorno43/NMS-Advanced-Modding-Station/issues/1
 
 ##### Pull Requests
