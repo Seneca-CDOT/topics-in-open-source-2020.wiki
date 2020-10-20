@@ -584,14 +584,17 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/kelumsampath/health_assistant_client/issues/2
+2. https://github.com/shkaushal/Manage-Expenses/issues/1
 
 ##### Pull Requests
 
 1. https://github.com/kelumsampath/health_assistant_client/pull/3
+2. https://github.com/shkaushal/Manage-Expenses/pull/3
 
 ##### Blog Posts
 
 1. https://dev.to/niazulhaque/late-start-to-hacktober-life-updates-kdramas-new-fun-2gp8
+2. TBD
 
 ***
 
