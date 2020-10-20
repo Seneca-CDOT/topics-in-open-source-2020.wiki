@@ -1004,21 +1004,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/blockspacer/flextool/issues/2
-2. Coming Soon!
+2. https://github.com/enarx/enarx-keepldr/issues/85
 3. Coming Soon!
 4. Coming Soon!
 
 ##### Pull Requests
 
 1. https://github.com/blockspacer/flextool/pull/3
-2. Coming Soon!
+2. https://github.com/enarx/enarx-keepldr/pull/86
 3. Coming Soon!
 4. Coming Soon!
 
 ##### Blog Posts
 
 1. https://os-discovery.blogspot.com/2020/10/spooky-prs.html
-2. Coming Soon!
+2. https://os-discovery.blogspot.com/2020/10/halloween-badges.html
 3. Coming Soon!
 4. Coming Soon!
 5. Coming Soon!
