@@ -412,4 +412,5 @@ When you have completed all the requirements above, please add your details to t
 |Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)| 
 | Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/10/week-6-lab-5.html | [7915d57](https://github.com/MSTEWARDSON/LinkStatus/commit/7915d57bc4377fc22b3e747c1cbc0b18398de0da)|
 | Ekaterina Grinberg | to be updated | [aca94df](https://github.com/egrinberg/Utest/commit/aca94df13f54cdd5ddf24284df8bcafdb04fb58f)|
-| Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/10/osd600-lab-5_20.html | [98b2b4](https://github.com/joey2031/OSD600-Release0.1/commit/98b2b4cdd59751abff59183406440505f4c39543)
+| Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/10/osd600-lab-5_20.html | [98b2b4](https://github.com/joey2031/OSD600-Release0.1/commit/98b2b4cdd59751abff59183406440505f4c39543) |
+| Jennifer Croft | To be updated | [298b27e](https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/298b27e0f094f2f2550fedb3a8b8d056342f10ff) |
