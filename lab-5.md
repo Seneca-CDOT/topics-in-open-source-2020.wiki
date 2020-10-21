@@ -416,3 +416,4 @@ When you have completed all the requirements above, please add your details to t
 | Jennifer Croft | To be updated | [298b27e](https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/298b27e0f094f2f2550fedb3a8b8d056342f10ff) |
 | Tim Roberts | https://dps909tddr.tech.blog/lab-5-rewriting-history/ | [b2eb2c4](https://github.com/TDDR/checkThatLink/commit/b2eb2c4087b51f60eb23ab0c4d07832464f6608e) |
 | Eunbee Kim |https://ekim105.wordpress.com/2020/10/21/refactoring-and-git-rebase/| [930de40](https://github.com/eunbeek/findBrokenGlass/commit/930de401934a9b23a98f99dcebb06322eff83d7b) |
+| Paul Sin | [https://osd600.blogspot.com/2020/10/lab-5.html](https://osd600.blogspot.com/2020/10/lab-5.html) | [9ba4c12](https://github.com/jiyoungsin/OSD_A1_Tool/commit/9ba4c120697302ae27b5cc1a5029cb889fb025b2) |
