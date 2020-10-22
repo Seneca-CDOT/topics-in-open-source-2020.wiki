@@ -420,4 +420,4 @@ When you have completed all the requirements above, please add your details to t
 | Khoi Nguyen Vu (Tony)   | [https://tonyknvu.medium.com/i-feel-like-an-empowered-git-user-6792a1d5ccbb](https://tonyknvu.medium.com/i-feel-like-an-empowered-git-user-6792a1d5ccbb) | [4782760](https://github.com/tonyvugithub/GoURLsCheckerCLI/commit/4782760fce91e0c8de51642a94a7406ba28fab21)| 
 | Chris Pinkney | https://dev.to/chrispinkney/he-refactored-he-s-dead-jim-while-rome-burned-2dpi | [4dad067](https://github.com/chrispinkney/He-s-Dead-Jim/commit/4dad0671092496decc1823f1562ea59d5ad07b86) |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/10/22/git-rebase-refactor/ | [d4e1403](https://github.com/jossiey/LinkChecker-CmdLC/commit/d4e140338f8e8ede71a65a76612fae1d13d8fadc) |
-| Minh Huy Nguyen | Updating | [c27996b](https://github.com/VietnameZe/insane-cli/commit/c27996b7e9b094d1549b8eb7caa95771009cd132) |
+| Minh Huy Nguyen | https://x7z.net/lab05 | [c27996b](https://github.com/VietnameZe/insane-cli/commit/c27996b7e9b094d1549b8eb7caa95771009cd132) |
