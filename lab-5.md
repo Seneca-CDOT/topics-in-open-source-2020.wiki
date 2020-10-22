@@ -423,4 +423,4 @@ When you have completed all the requirements above, please add your details to t
 | Minh Huy Nguyen | https://x7z.net/lab05 | [c27996b](https://github.com/VietnameZe/insane-cli/commit/c27996b7e9b094d1549b8eb7caa95771009cd132) |
 | Hyunji Lee | https://hyunjijanelee.blogspot.com/2020/10/lab5-refactor-code-to-improve.html | [e7bcb97](https://github.com/hyunjiLeeTech/URL-FI/commit/e7bcb976c0a703e504a0ad15ad8e3659c4739079) |
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/10/22/lab-5-refactoring/ | [631f2b](https://github.com/rogercyyu/cligon-url-checker/commit/631f2ba064d5bb4e5aafe02ace31b3308fb133f2) |
-| Roger Yu | https://jliu396.blogspot.com/2020/10/osd-600-lab5.html | [d54ea96](https://github.com/tianlangwu/urlStatusChecker/commit/d54ea961aaf54e3e6904d25a73afa34d876c5313) |
+| Junyong Liu | https://jliu396.blogspot.com/2020/10/osd-600-lab5.html | [d54ea96](https://github.com/tianlangwu/urlStatusChecker/commit/d54ea961aaf54e3e6904d25a73afa34d876c5313) |
