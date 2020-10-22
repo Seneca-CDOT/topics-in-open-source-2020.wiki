@@ -1116,3 +1116,21 @@ When you have completed all the requirements above, please add a section below f
 3. Coming Soon
 4. Coming Soon
 ***
+
+#### [phast184](https://github.com/phast184) - Thanh Tien Phat Nguyen
+##### Issues
+1. [Added CountPairDivisible.js](https://github.com/ahampriyanshu/algo_ds_101/issues/842)
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+##### Pull Requests
+1. [Added CountPairDivisible.js](https://github.com/ahampriyanshu/algo_ds_101/pull/1202)
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+##### Blog Posts
+1. Coming Soon
+2. Coming Soon
+3. Coming Soon
+4. Coming Soon
+***
