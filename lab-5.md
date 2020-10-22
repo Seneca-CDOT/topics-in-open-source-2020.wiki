@@ -417,4 +417,4 @@ When you have completed all the requirements above, please add your details to t
 | Tim Roberts | https://dps909tddr.tech.blog/lab-5-rewriting-history/ | [b2eb2c4](https://github.com/TDDR/checkThatLink/commit/b2eb2c4087b51f60eb23ab0c4d07832464f6608e) |
 | Eunbee Kim |https://ekim105.wordpress.com/2020/10/21/refactoring-and-git-rebase/| [930de40](https://github.com/eunbeek/findBrokenGlass/commit/930de401934a9b23a98f99dcebb06322eff83d7b) |
 | Paul Sin | [https://osd600.blogspot.com/2020/10/lab-5.html](https://osd600.blogspot.com/2020/10/lab-5.html) | [9ba4c12](https://github.com/jiyoungsin/OSD_A1_Tool/commit/9ba4c120697302ae27b5cc1a5029cb889fb025b2) |
-| Khoi Nguyen Vu (Tony)   | to be updated | [4782760](https://github.com/tonyvugithub/GoURLsCheckerCLI/commit/4782760fce91e0c8de51642a94a7406ba28fab21)| 
+| Khoi Nguyen Vu (Tony)   | [https://tonyknvu.medium.com/i-feel-like-an-empowered-git-user-6792a1d5ccbb](https://tonyknvu.medium.com/i-feel-like-an-empowered-git-user-6792a1d5ccbb) | [4782760](https://github.com/tonyvugithub/GoURLsCheckerCLI/commit/4782760fce91e0c8de51642a94a7406ba28fab21)| 
