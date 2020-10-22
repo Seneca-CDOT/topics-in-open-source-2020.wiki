@@ -260,7 +260,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://ekim105.wordpress.com/2020/10/09/hacktoberfest1-reported-small-bug/
 2. https://ekim105.wordpress.com/2020/10/17/hacktoberfest2-used-my-repository-to-check-the-bug-of-the-new-repo/
-3. 
+3. https://ekim105.wordpress.com/2020/10/22/hacktoberfest3-not-necessary-but-not-bad-trial/
 
 *** 
 #### [StellaJung-Student](https://github.com/StellaJung-Student) - Stella Jung
