@@ -672,7 +672,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 * https://github.com/kelumsampath/health_assistant_client/issues/7
-*https://github.com/mdolr/survol/issues/108
+* https://github.com/mdolr/survol/issues/108
 
 ##### Pull Requests
 
