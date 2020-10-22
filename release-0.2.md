@@ -1154,3 +1154,25 @@ When you have completed all the requirements above, please add a section below f
 2. [Coming Real Soon]
 3. [Coming Real Soon]
 4. [Coming Real Soon]
+
+***
+
+#### [slaterslater](https://github.com/slaterslater) - Anthony Slater
+
+##### Issues
+
+* https://github.com/Mimic-Tools/name-generation/issues/52
+* https://github.com/HarshdipD/job-tracker/issues/28
+* https://github.com/nimit2801/MorseCodeMessenger/issues/2
+
+
+##### Pull Requests
+
+1. https://github.com/Mimic-Tools/name-generation/pull/55
+1. https://github.com/HarshdipD/job-tracker/pull/29
+1. https://github.com/nimit2801/MorseCodeMessenger/pull/3
+
+
+##### Blog Posts
+
+1. ...
