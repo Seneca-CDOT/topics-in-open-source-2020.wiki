@@ -247,7 +247,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/TheAlgorithms/Java/issues/1704
-2.https://github.com/EbookFoundation/free-programming-books/issues/4337
+2. https://github.com/EbookFoundation/free-programming-books/issues/4337
 3. https://github.com/30-seconds/30-seconds-of-code/issues/1683
 
 ##### Pull Requests
