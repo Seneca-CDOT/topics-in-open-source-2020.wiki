@@ -1129,7 +1129,7 @@ When you have completed all the requirements above, please add a section below f
 3. Coming Soon
 4. Coming Soon
 ##### Blog Posts
-1. Coming Soon
+1. https://dev.to/phast184/hacktoberfest-the-first-pr-30hc
 2. Coming Soon
 3. Coming Soon
 4. Coming Soon
