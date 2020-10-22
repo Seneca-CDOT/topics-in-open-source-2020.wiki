@@ -685,7 +685,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://joelazwaros.blogspot.com/2020/10/i-fixed-typo.html
-2. To be updated
+2. https://joelazwaros.blogspot.com/2020/10/hacktoberfest-entry-no2.html
 
 ***
 #### [klee214](https://github.com/klee214) - Kimin Lee
