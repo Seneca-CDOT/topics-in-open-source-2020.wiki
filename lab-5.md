@@ -421,3 +421,4 @@ When you have completed all the requirements above, please add your details to t
 | Chris Pinkney | https://dev.to/chrispinkney/he-refactored-he-s-dead-jim-while-rome-burned-2dpi | [4dad067](https://github.com/chrispinkney/He-s-Dead-Jim/commit/4dad0671092496decc1823f1562ea59d5ad07b86) |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/10/22/git-rebase-refactor/ | [d4e1403](https://github.com/jossiey/LinkChecker-CmdLC/commit/d4e140338f8e8ede71a65a76612fae1d13d8fadc) |
 | Minh Huy Nguyen | https://x7z.net/lab05 | [c27996b](https://github.com/VietnameZe/insane-cli/commit/c27996b7e9b094d1549b8eb7caa95771009cd132) |
+| Hyunji Lee | To be updated | [e7bcb97](https://github.com/hyunjiLeeTech/URL-FI/commit/e7bcb976c0a703e504a0ad15ad8e3659c4739079) |
