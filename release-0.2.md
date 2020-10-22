@@ -1175,4 +1175,4 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-1. ...
+1. https://dev.to/slaterslater/contributing-to-a-rpg-with-csv-1moj
