@@ -1137,3 +1137,20 @@ When you have completed all the requirements above, please add a section below f
 3. Coming Soon
 4. Coming Soon
 ***
+
+#### [Metropass](https://github.com/Metropass) - Mohammed Ahmed (Mo)
+##### Issues 
+1. https://github.com/mozilla/OpenWPM/issues/619
+2. https://github.com/Todarith/mathgenerator/issues/289
+3. https://github.com/Todarith/mathgenerator/issues/278
+4. https://github.com/EvgenyKashin/stylegan2-distillation/issues/9
+##### Pull Requests
+1. https://github.com/mozilla/OpenWPM/pull/768
+2. https://github.com/Todarith/mathgenerator/pull/298
+3. https://github.com/Todarith/mathgenerator/pull/296
+4. https://github.com/EvgenyKashin/stylegan2-distillation/pull/8
+##### Blog Posts
+1. https://moho472.medium.com/release-0-2-my-first-big-contribution-867578a0b5a4
+2. [Coming Real Soon]
+3. [Coming Real Soon]
+4. [Coming Real Soon]
