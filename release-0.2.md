@@ -672,14 +672,17 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 * https://github.com/kelumsampath/health_assistant_client/issues/7
+*https://github.com/mdolr/survol/issues/108
 
 ##### Pull Requests
 
 1. https://github.com/kelumsampath/health_assistant_client/pull/8
+2. https://github.com/mdolr/survol/pull/145
 
 ##### Blog Posts
 
 1. https://joelazwaros.blogspot.com/2020/10/i-fixed-typo.html
+2. To be updated
 
 ***
 #### [klee214](https://github.com/klee214) - Kimin Lee
