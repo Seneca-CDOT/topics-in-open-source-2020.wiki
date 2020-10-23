@@ -1176,3 +1176,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://dev.to/slaterslater/contributing-to-a-rpg-with-csv-1moj
+
+***
+#### [badalsarkar](https://github.com/badalsarkar) - Badal Sarkar
+
+##### Issues
+
+* https://github.com/SirLich/bedrock-wiki/issues/185
+* https://github.com/bennyboer/thaw/issues/62
+
+##### Pull Requests
+
+* https://github.com/SirLich/bedrock-wiki/pull/186
+* https://github.com/bennyboer/thaw/pull/64
+
+##### Blog Posts
+
+* [Coming Soon]
+* [Coming soon]
