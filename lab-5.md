@@ -428,4 +428,5 @@ When you have completed all the requirements above, please add your details to t
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/10/22/lab-5-code-cleanup/ | [7d5f3a6](https://github.com/IcemanEtika/deadlinkz/commit/7d5f3a6878a51215815718cf835792be5d75c83d) |
 | Mintae Kim | to be updated soon | [8d15321](https://github.com/sonechca/Dead_Link_Checker/commit/855f65368aad3863571a1e168d2852cf0bd9282e) |
 | Stella Jung | https://sostellajung.blogspot.com/2020/10/dont-worry-about-commit-message.html | [9e4cd53](https://github.com/StellaJung-Student/http-parser/commit/9e4cd53e573fd6006f0717f533640e2dad95be99) |
-| Bing Pan | https://dev.to/bpan2/git-rebase-4806 | [2e9a11a](https://github.com/bpan2/httplinkchecker/commit/2e9a11a2df8af2b7417c6ed21a2f1815fc803e08) |
+| Bing Pan | https://dev.to/bpan2/git-rebase-4806 | [c22a005](https://github.com/bpan2/httplinkchecker/commit/2e9a11a2df8af2b7417c6ed21a2f1815fc803e08) |
+| Thanh Tien Phat Nguyen| Updating | [2e9a11a](https://github.com/phast184/link-checker-tool/commit/c22a005e8d1998b3970dec741bf2afa8bdcdabab) |
