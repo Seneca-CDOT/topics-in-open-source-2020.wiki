@@ -427,3 +427,4 @@ When you have completed all the requirements above, please add your details to t
 | Jasper Mui | https://muioverflow.wordpress.com/2020/10/22/refactoring-and-rebasing-me-check-link/ | [2ce67cd](https://github.com/Jasper-Mui/me-check-links/commit/2ce67cd9bd8be3c60356cf650ae53cadf63750bf) |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/10/22/lab-5-code-cleanup/ | [7d5f3a6](https://github.com/IcemanEtika/deadlinkz/commit/7d5f3a6878a51215815718cf835792be5d75c83d) |
 | Mintae Kim | to be updated soon | [8d15321](https://github.com/sonechca/Dead_Link_Checker/commit/855f65368aad3863571a1e168d2852cf0bd9282e) |
+| Stella Jung | https://sostellajung.blogspot.com/2020/10/dont-worry-about-commit-message.html | [9e4cd53](https://github.com/StellaJung-Student/http-parser/commit/9e4cd53e573fd6006f0717f533640e2dad95be99) |
