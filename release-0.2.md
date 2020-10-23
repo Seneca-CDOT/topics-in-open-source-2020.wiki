@@ -1153,7 +1153,7 @@ When you have completed all the requirements above, please add a section below f
 1. https://moho472.medium.com/release-0-2-my-first-big-contribution-867578a0b5a4
 2. [Coming Real Soon]
 3. [Coming Real Soon]
-4. [Coming Real Soon]
+4. https://moho472.medium.com/release-0-2-depreciation-for-days-66b7f0527534
 
 ***
 
