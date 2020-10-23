@@ -389,7 +389,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://osd600-joey-assal.blogspot.com/2020/10/osd600-release-02-pr-1.html
 2. https://osd600-joey-assal.blogspot.com/2020/10/osd600-release-02-pr-2.html
-3. Comming soon!
+3. https://osd600-joey-assal.blogspot.com/2020/10/osd600-release-02-pr-3.html
 
 ***
 
