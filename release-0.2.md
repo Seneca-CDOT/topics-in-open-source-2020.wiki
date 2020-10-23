@@ -919,14 +919,14 @@ When you have completed all the requirements above, please add a section below f
 
 * https://github.com/mozilla/OpenWPM/issues/651
 * https://github.com/Mustafiz04/Covid-19-website/issues/2 & https://github.com/Mustafiz04/Covid-19-website/issues/6
-* To be added
+* https://github.com/Blank1611/jsonmergeutils/issues/1
 * To be added
 
 ##### Pull Requests
 
 1. https://github.com/mozilla/OpenWPM/pull/762
 2. https://github.com/Mustafiz04/Covid-19-website/pull/5 & https://github.com/Mustafiz04/Covid-19-website/pull/7
-3. To be added
+3. https://github.com/Blank1611/jsonmergeutils/pull/14
 4. To be added
 
 ##### Blog Posts
