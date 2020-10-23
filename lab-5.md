@@ -431,3 +431,5 @@ When you have completed all the requirements above, please add your details to t
 | Bing Pan | https://dev.to/bpan2/git-rebase-4806 | [c22a005](https://github.com/bpan2/httplinkchecker/commit/2e9a11a2df8af2b7417c6ed21a2f1815fc803e08) |
 | Thanh Tien Phat Nguyen| Updating | [2e9a11a](https://github.com/phast184/link-checker-tool/commit/c22a005e8d1998b3970dec741bf2afa8bdcdabab) |
 | Zongwei Yang | https://dev.to/yzwdroid/refactoring-code-git-rebase-hkk | [a8d0627](https://github.com/yzwdroid/goURL/commit/a8d0627c35871f75f24629ae1b5610db9ec6227c) |
+|
+|Badal Sarkar | Upcoming | [4b04ba1](https://github.com/badalsarkar/Blink/commit/4b04ba16cd4fb1e266e185fd284dc7f26b1bbed3)|
