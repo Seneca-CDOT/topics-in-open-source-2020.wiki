@@ -435,3 +435,4 @@ When you have completed all the requirements above, please add your details to t
 | Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/10/lab-5-changing-course-of-time.html | [995b34a](https://github.com/pyvelkov/DeadLinkage/commit/995b34abef3918b1498eadfb36ae3ce46d3f5f2f)|
 | Kimin Lee | https://dev.to/klee214/refactoring-findbreakurl-to-improve-maintainability-4i80 | [d740f80](https://github.com/klee214/findBreakURL/commit/d740f80e8c0e2b1d4c9d50613e5812016bcf86de)|
 | Muskan Shinh| to be updated | [55066d5](https://github.com/Shinh18/urltester/commit/55066d5969bbb32eb90f8b9970553d119996c462)
+| Michael Brackett | to be updated| [bee1842](https://github.com/MLJBrackett/link-check/commit/bee1842b6de4228ad85b2b32b64292520acde8d1)|
