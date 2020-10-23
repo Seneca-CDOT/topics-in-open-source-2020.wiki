@@ -426,3 +426,4 @@ When you have completed all the requirements above, please add your details to t
 | Junyong Liu | https://jliu396.blogspot.com/2020/10/osd-600-lab5.html | [d54ea96](https://github.com/tianlangwu/urlStatusChecker/commit/d54ea961aaf54e3e6904d25a73afa34d876c5313) |
 | Jasper Mui | https://muioverflow.wordpress.com/2020/10/22/refactoring-and-rebasing-me-check-link/ | [2ce67cd](https://github.com/Jasper-Mui/me-check-links/commit/2ce67cd9bd8be3c60356cf650ae53cadf63750bf) |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/10/22/lab-5-code-cleanup/ | [7d5f3a6](https://github.com/IcemanEtika/deadlinkz/commit/7d5f3a6878a51215815718cf835792be5d75c83d) |
+| Mintae Kim | to be updated soon | [8d15321](https://github.com/sonechca/Dead_Link_Checker/commit/855f65368aad3863571a1e168d2852cf0bd9282e) |
