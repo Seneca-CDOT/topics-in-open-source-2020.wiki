@@ -424,5 +424,5 @@ When you have completed all the requirements above, please add your details to t
 | Hyunji Lee | https://hyunjijanelee.blogspot.com/2020/10/lab5-refactor-code-to-improve.html | [e7bcb97](https://github.com/hyunjiLeeTech/URL-FI/commit/e7bcb976c0a703e504a0ad15ad8e3659c4739079) |
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/10/22/lab-5-refactoring/ | [631f2b](https://github.com/rogercyyu/cligon-url-checker/commit/631f2ba064d5bb4e5aafe02ace31b3308fb133f2) |
 | Junyong Liu | https://jliu396.blogspot.com/2020/10/osd-600-lab5.html | [d54ea96](https://github.com/tianlangwu/urlStatusChecker/commit/d54ea961aaf54e3e6904d25a73afa34d876c5313) |
-| Jasper Mui | https://muioverflow.wordpress.com/2020/10/22/refactoring-and-rebasing-me-check-link/ | [3d37252](https://github.com/Jasper-Mui/me-check-links/commit/3d37252966d04c95111fe2e4c9110fe1092245a1) |
+| Jasper Mui | https://muioverflow.wordpress.com/2020/10/22/refactoring-and-rebasing-me-check-link/ | [2ce67cd](https://github.com/Jasper-Mui/me-check-links/commit/2ce67cd9bd8be3c60356cf650ae53cadf63750bf) |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/10/22/lab-5-code-cleanup/ | [7d5f3a6](https://github.com/IcemanEtika/deadlinkz/commit/7d5f3a6878a51215815718cf835792be5d75c83d) |
