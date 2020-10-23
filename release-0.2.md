@@ -171,16 +171,19 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/ahampriyanshu/algo_ds_101/issues/697
 2. https://github.com/upsetdog/wanikani-notifier/issues/9
+3. https://github.com/MStewGT/FindMeBeer/issues/17
 
 ##### Pull Requests
 
 1. https://github.com/ahampriyanshu/algo_ds_101/pull/938
 2. https://github.com/upsetdog/wanikani-notifier/pull/10
+3. https://github.com/MStewGT/FindMeBeer/pull/20
 
 ##### Blog Posts
 
 1. https://hyunjijanelee.blogspot.com/2020/10/hacktoberfest-first-pull-request-tower.html
 2. https://hyunjijanelee.blogspot.com/2020/10/hacktoberfest-second-pull-request.html
+3. To be updated
 *** 
 #### [HyperTHD](https://github.com/HyperTHD) - Abdulbasid Guled
 
