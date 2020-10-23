@@ -1192,5 +1192,5 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-* [Coming Soon]
+* [Blog Post](https://badalsarkar.ca/blog-opensource/opensource/Hactoberfest-week1/)
 * [Coming soon]
