@@ -212,7 +212,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/NiallEccles/Hacktoberfest-animations/pull/295
 2. https://github.com/remoteintech/remote-jobs/pull/816
-3. Coming soon
+3. https://github.com/aherd2985/UtilityBelt/pull/95
 4. Coming soon
 
 ##### Blog Posts
