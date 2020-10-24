@@ -437,3 +437,4 @@ When you have completed all the requirements above, please add your details to t
 | Muskan Shinh| to be updated | [55066d5](https://github.com/Shinh18/urltester/commit/55066d5969bbb32eb90f8b9970553d119996c462)
 | Michael Brackett | https://dev.to/mljbrackett/osd-lab5-14ca | [bee1842](https://github.com/MLJBrackett/link-check/commit/bee1842b6de4228ad85b2b32b64292520acde8d1)|
 | Philip Golovin | TBU | [ee87884](https://github.com/1jz/WISA/commit/ee87884b029c8df4d683e2f382e675756472b5ce) |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/git-rebase-33k3 | [18ea7f](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/commit/18ea7fb48725146059a39212cfa8af4209449dba) |
