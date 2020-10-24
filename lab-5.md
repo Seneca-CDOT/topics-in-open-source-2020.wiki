@@ -413,7 +413,7 @@ When you have completed all the requirements above, please add your details to t
 | Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/10/week-6-lab-5.html | [7915d57](https://github.com/MSTEWARDSON/LinkStatus/commit/7915d57bc4377fc22b3e747c1cbc0b18398de0da)|
 | Ekaterina Grinberg | to be updated | [aca94df](https://github.com/egrinberg/Utest/commit/aca94df13f54cdd5ddf24284df8bcafdb04fb58f)|
 | Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/10/osd600-lab-5_20.html | [98b2b4](https://github.com/joey2031/OSD600-Release0.1/commit/98b2b4cdd59751abff59183406440505f4c39543) |
-| Jennifer Croft | To be updated | [298b27e](https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/298b27e0f094f2f2550fedb3a8b8d056342f10ff) |
+| Jennifer Croft | https://dev.to/strawberries73/osd600-lab-5-refactoring-and-rebasing-2ip3 | [298b27e](https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/298b27e0f094f2f2550fedb3a8b8d056342f10ff) |
 | Tim Roberts | https://dps909tddr.tech.blog/lab-5-rewriting-history/ | [b2eb2c4](https://github.com/TDDR/checkThatLink/commit/b2eb2c4087b51f60eb23ab0c4d07832464f6608e) |
 | Eunbee Kim |https://ekim105.wordpress.com/2020/10/21/refactoring-and-git-rebase/| [930de40](https://github.com/eunbeek/findBrokenGlass/commit/930de401934a9b23a98f99dcebb06322eff83d7b) |
 | Paul Sin | [https://osd600.blogspot.com/2020/10/lab-5.html](https://osd600.blogspot.com/2020/10/lab-5.html) | [9ba4c12](https://github.com/jiyoungsin/OSD_A1_Tool/commit/9ba4c120697302ae27b5cc1a5029cb889fb025b2) |
