@@ -1090,7 +1090,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://www.abuzayed.ca/my-blog/osd600/2020/10/13/my-first-prs-for-hactoberfest/
 2. https://www.abuzayed.ca/my-blog/osd600/2020/10/20/utilitybelt-console-api/
-3. Coming Soon
+3. https://www.abuzayed.ca/my-blog/osd600/2020/10/24/dragonfruit-six-rainbow-6-seige-api/
 4. Coming Soon
 
 ***
