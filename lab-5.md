@@ -439,3 +439,4 @@ When you have completed all the requirements above, please add your details to t
 | Philip Golovin | TBU | [ee87884](https://github.com/1jz/WISA/commit/ee87884b029c8df4d683e2f382e675756472b5ce) |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/git-rebase-33k3 | [18ea7f](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/commit/18ea7fb48725146059a39212cfa8af4209449dba) |
 | Matthew Ross | [All Your (Re)Base Are Belong To Us](https://os-discovery.blogspot.com/2020/10/all-your-rebase-are-belong-to-us.html) | [121d386](https://github.com/matt-ross16/CheckMyLinks/commit/121d38669a4c8819d12660f47488b3aaa2cb0f79) |
+| Abu Zayed Kazi | To be added | [305e4b8](https://github.com/abuZayed15/check-link/commit/305e4b8fc2ed0491834bd7fcb31b0e7b05088a3e) |
