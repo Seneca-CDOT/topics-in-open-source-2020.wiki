@@ -112,7 +112,6 @@ You will be graded on the following.  Please make sure you have addressed everyt
     * Discussion of the changes you made.  What was your process?  What did you learn?  What would you do differently next time, or what worked and you would do again?
     * Link to the Issues you filed, and discuss the bug/problem/addition you wanted to address.
     * Link to the Pull Requests you created, and discuss the fix.
-    * Link to the Pull Requests you reviewed, and discuss what you did and found.
     * Discussion of what you did to address your review comments.
 
 ## Submission
