@@ -297,21 +297,21 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/ramboxapp/community-edition/issues/2828
 2. https://github.com/mjswensen/shoulders/issues/5
-3. Coming Soon
+3. https://github.com/revir/dictionaries/issues/20
 4. Coming Soon
 
 ##### Pull Requests
 
 1. https://github.com/ramboxapp/community-edition/pull/2841
 2. https://github.com/mjswensen/shoulders/pull/8
-3. Coming Soon
+3. https://github.com/revir/dictionaries/pull/23
 4. Coming Soon
 
 ##### Blog Posts
 
 1. https://dev.to/chrispinkney/release-0-2-1-or-how-hacktoberfest-ruins-everything-me-too-probably-9l2
 2. https://dev.to/chrispinkney/release-0-2-2-or-standing-on-the-shoulders-of-a-small-project-3op
-3. Coming Soon
+3. https://dev.to/chrispinkney/release-0-2-3-or-pivoting-by-a-beautiful-little-fool-378g
 4. Coming Soon
 5. Coming Soon
 
