@@ -577,7 +577,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://jliu396.blogspot.com/2020/10/my-first-pr-for-hacktoberfest.html
 2. https://jliu396.blogspot.com/2020/10/second-pr-for-hacktoberfest.html
-3. https://www.blogger.com/blog/post/edit/preview/2078455126141937282/616699964499984341
+3. https://jliu396.blogspot.com/2020/10/my-third-pull-request-for-hacktoberfest.html
 *** 
 
 #### [MSTEWARDSON](https://github.com/MSTEWARDSON?tab=repositories) - Matthew Stewardson
