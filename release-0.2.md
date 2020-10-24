@@ -402,23 +402,26 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/skyreep/quest-fan-info/issues/1
 2. https://github.com/madmagic007/Oculus-Quest-Presence/issues/21
-3. Coming Soon
+3. https://github.com/Tithibots/tithif/issues/1
+   and
+   https://github.com/Tithibots/tithiwa/issues/51
 4. Coming Soon
 
 ##### Pull Requests
 
 1. https://github.com/skyreep/quest-fan-info/pull/2
 2. https://github.com/madmagic007/Oculus-Quest-Presence/pull/22
-3. Coming Soon
+3. https://github.com/Tithibots/tithif/pull/3
+   and
+   https://github.com/Tithibots/tithiwa/pull/65
 4. Coming Soon
 
 ##### Blog Posts
 
 1. https://plamenvelkovtech.blogspot.com/2020/10/release-021-entry-into-open-source.html
 2. https://plamenvelkovtech.blogspot.com/2020/10/release-022-entering-anothervirtual.html
-3. Coming Soon
+3. In progress...
 4. Coming Soon
-5. Coming Soon
 
 ***
 
