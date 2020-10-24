@@ -439,7 +439,7 @@ When you have completed all the requirements above, please add your details to t
 | Philip Golovin | https://1jz.tech.blog/2020/10/23/squashing-commits/ | [ee87884](https://github.com/1jz/WISA/commit/ee87884b029c8df4d683e2f382e675756472b5ce) |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/git-rebase-33k3 | [18ea7f](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/commit/18ea7fb48725146059a39212cfa8af4209449dba) |
 | Matthew Ross | [All Your (Re)Base Are Belong To Us](https://os-discovery.blogspot.com/2020/10/all-your-rebase-are-belong-to-us.html) | [121d386](https://github.com/matt-ross16/CheckMyLinks/commit/121d38669a4c8819d12660f47488b3aaa2cb0f79) |
-| Abu Zayed Kazi | To be added | [305e4b8](https://github.com/abuZayed15/check-link/commit/305e4b8fc2ed0491834bd7fcb31b0e7b05088a3e) |
+| Abu Zayed Kazi | https://www.abuzayed.ca/my-blog/osd600/2020/10/24/lab-5-git-rebase/ | [305e4b8](https://github.com/abuZayed15/check-link/commit/305e4b8fc2ed0491834bd7fcb31b0e7b05088a3e) |
 | Leon Li | https://gonewiththewind1982.blogspot.com/2020/10/practice-git-rebase-in-lab5.html | [8590afc](https://github.com/lixiaoqity/testLink/commit/8590afc0a853f4b56d428e131007a2843b9a0ca1) |
 | Pedro Fonseca| TODO | [b9b7167b](https://github.com/PedroFonsecaDEV/URLpilgrim/commit/b9b7167b0b1b3e8c69da80d4b0e18811cba4ba40) |
 | Xiaolu Liu | https://dev.to/isabellaliu77/git-rebase-32lp  | [677dcf3](https://github.com/isabellaliu77/urlChecker/commit/677dcf39c4b649b04d3c7dd608a9d44a10f6fb38) |
