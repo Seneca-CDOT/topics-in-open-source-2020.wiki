@@ -1075,7 +1075,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Pull Requests
 
 1. [PR1.1](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/pull/2095) & [PR1.2](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/pull/2098)
-2. https://github.com/aherd2985/UtilityBelt/pull/69 (ongoing)
+2. https://github.com/aherd2985/UtilityBelt/pull/69
 3. [PR3.1](https://github.com/dragonfruitnetwork/Dragon6-API/pull/121), [PR3.2](https://github.com/dragonfruitnetwork/Dragon6-API/pull/123), [PR3.3](https://github.com/dragonfruitnetwork/Dragon6-API/pull/125)
 4. https://github.com/bjorno43/NMS-Advanced-Modding-Station/pull/6 (ongoing)
 
