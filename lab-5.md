@@ -429,7 +429,7 @@ When you have completed all the requirements above, please add your details to t
 | Mintae Kim | https://mintaedotblog.wordpress.com/2020/10/23/lab5-refactoring/ | [8d15321](https://github.com/sonechca/Dead_Link_Checker/commit/855f65368aad3863571a1e168d2852cf0bd9282e) |
 | Stella Jung | https://sostellajung.blogspot.com/2020/10/dont-worry-about-commit-message.html | [9e4cd53](https://github.com/StellaJung-Student/http-parser/commit/9e4cd53e573fd6006f0717f533640e2dad95be99) |
 | Bing Pan | https://dev.to/bpan2/git-rebase-4806 | [c22a005](https://github.com/bpan2/httplinkchecker/commit/2e9a11a2df8af2b7417c6ed21a2f1815fc803e08) |
-| Thanh Tien Phat Nguyen| Updating | [2e9a11a](https://github.com/phast184/link-checker-tool/commit/c22a005e8d1998b3970dec741bf2afa8bdcdabab) |
+| Thanh Tien Phat Nguyen| https://dev.to/phast184/clean-your-code-by-using-git-rebase-5601| [2e9a11a](https://github.com/phast184/link-checker-tool/commit/c22a005e8d1998b3970dec741bf2afa8bdcdabab) |
 | Zongwei Yang | https://dev.to/yzwdroid/refactoring-code-git-rebase-hkk | [a8d0627](https://github.com/yzwdroid/goURL/commit/a8d0627c35871f75f24629ae1b5610db9ec6227c) |
 |Badal Sarkar | [https://badalsarkar.ca/blog-opensource/opensource/Refactoring/](https://badalsarkar.ca/blog-opensource/opensource/Refactoring/) | [4b04ba1](https://github.com/badalsarkar/Blink/commit/4b04ba16cd4fb1e266e185fd284dc7f26b1bbed3)|
 | Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/10/lab-5-changing-course-of-time.html | [995b34a](https://github.com/pyvelkov/DeadLinkage/commit/995b34abef3918b1498eadfb36ae3ce46d3f5f2f)|
