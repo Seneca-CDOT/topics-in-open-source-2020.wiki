@@ -444,3 +444,4 @@ When you have completed all the requirements above, please add your details to t
 | Pedro Fonseca| TODO | [b9b7167b](https://github.com/PedroFonsecaDEV/URLpilgrim/commit/b9b7167b0b1b3e8c69da80d4b0e18811cba4ba40) |
 | Xiaolu Liu | https://dev.to/isabellaliu77/git-rebase-32lp  | [677dcf3](https://github.com/isabellaliu77/urlChecker/commit/677dcf39c4b649b04d3c7dd608a9d44a10f6fb38) |
 | Wei Huang | Coming soon | [8209ed6](https://github.com/Wei-J-Huang/dlcheck/commit/8209ed617da49df6e059b7486de5ecbb10aac6f3)|
+| Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/10/lab-5-blog.html  | [8f273d4](https://github.com/zjjiang2/project-checkurl/commit/8f273d4d76414437d27e24cfa8a766c40c596ef0) |
