@@ -426,7 +426,7 @@ When you have completed all the requirements above, please add your details to t
 | Junyong Liu | https://jliu396.blogspot.com/2020/10/osd-600-lab5.html | [d54ea96](https://github.com/tianlangwu/urlStatusChecker/commit/d54ea961aaf54e3e6904d25a73afa34d876c5313) |
 | Jasper Mui | https://muioverflow.wordpress.com/2020/10/22/refactoring-and-rebasing-me-check-link/ | [2ce67cd](https://github.com/Jasper-Mui/me-check-links/commit/2ce67cd9bd8be3c60356cf650ae53cadf63750bf) |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/10/22/lab-5-code-cleanup/ | [7d5f3a6](https://github.com/IcemanEtika/deadlinkz/commit/7d5f3a6878a51215815718cf835792be5d75c83d) |
-| Mintae Kim | to be updated soon | [8d15321](https://github.com/sonechca/Dead_Link_Checker/commit/855f65368aad3863571a1e168d2852cf0bd9282e) |
+| Mintae Kim | https://mintaedotblog.wordpress.com/2020/10/23/lab5-refactoring/ | [8d15321](https://github.com/sonechca/Dead_Link_Checker/commit/855f65368aad3863571a1e168d2852cf0bd9282e) |
 | Stella Jung | https://sostellajung.blogspot.com/2020/10/dont-worry-about-commit-message.html | [9e4cd53](https://github.com/StellaJung-Student/http-parser/commit/9e4cd53e573fd6006f0717f533640e2dad95be99) |
 | Bing Pan | https://dev.to/bpan2/git-rebase-4806 | [c22a005](https://github.com/bpan2/httplinkchecker/commit/2e9a11a2df8af2b7417c6ed21a2f1815fc803e08) |
 | Thanh Tien Phat Nguyen| Updating | [2e9a11a](https://github.com/phast184/link-checker-tool/commit/c22a005e8d1998b3970dec741bf2afa8bdcdabab) |
