@@ -440,7 +440,7 @@ When you have completed all the requirements above, please add your details to t
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/git-rebase-33k3 | [18ea7f](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/commit/18ea7fb48725146059a39212cfa8af4209449dba) |
 | Matthew Ross | [All Your (Re)Base Are Belong To Us](https://os-discovery.blogspot.com/2020/10/all-your-rebase-are-belong-to-us.html) | [121d386](https://github.com/matt-ross16/CheckMyLinks/commit/121d38669a4c8819d12660f47488b3aaa2cb0f79) |
 | Abu Zayed Kazi | To be added | [305e4b8](https://github.com/abuZayed15/check-link/commit/305e4b8fc2ed0491834bd7fcb31b0e7b05088a3e) |
-| Leon Li | To be added | [8590afc](https://github.com/lixiaoqity/testLink/commit/8590afc0a853f4b56d428e131007a2843b9a0ca1) |
+| Leon Li | https://gonewiththewind1982.blogspot.com/2020/10/practice-git-rebase-in-lab5.html | [8590afc](https://github.com/lixiaoqity/testLink/commit/8590afc0a853f4b56d428e131007a2843b9a0ca1) |
 | Pedro Fonseca| TODO | [b9b7167b](https://github.com/PedroFonsecaDEV/URLpilgrim/commit/b9b7167b0b1b3e8c69da80d4b0e18811cba4ba40) |
 | Xiaolu Liu | https://dev.to/isabellaliu77/git-rebase-32lp  | [677dcf3](https://github.com/isabellaliu77/urlChecker/commit/677dcf39c4b649b04d3c7dd608a9d44a10f6fb38) |
 | Wei Huang | https://weihuangosd.blogspot.com/2020/10/git-rebase.html | [8209ed6](https://github.com/Wei-J-Huang/dlcheck/commit/8209ed617da49df6e059b7486de5ecbb10aac6f3)|
