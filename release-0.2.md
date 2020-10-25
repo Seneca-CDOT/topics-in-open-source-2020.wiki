@@ -652,7 +652,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://jyangblogs.wordpress.com/2020/10/12/hacktoberfest-2020-week-1/
 1. https://jyangblogs.wordpress.com/2020/10/17/hacktoberfest-2020-week-2/
-1. Coming Soon
+1. https://jyangblogs.wordpress.com/2020/10/25/hacktoberfest-2020-week-3/
 1. Coming Soon
 1. Coming Soon
 
