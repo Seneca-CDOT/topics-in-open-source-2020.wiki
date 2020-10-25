@@ -447,3 +447,4 @@ When you have completed all the requirements above, please add your details to t
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/10/lab-5-blog.html  | [8f273d4](https://github.com/zjjiang2/project-checkurl/commit/8f273d4d76414437d27e24cfa8a766c40c596ef0) |
 | Sanjida Afrin | https://medium.com/@safrin2/squashing-commit-is-fun-843441ed1711 | [7191318](https://github.com/sanji11/find-broken-link/commit/719131802edbb90f3b2bf57ce731b3a0599fb5e6)|
 | Joel Azwar | https://joelazwaros.blogspot.com/2020/10/git-rebasing-refactoring-amending.html | [5337338](https://github.com/joelazwar/linkChek/commit/5337338b493b0f8bb95a529a560479ce34c6bf18)|
+| Nathan Pang | https://osdnathanp.wordpress.com/2020/10/24/lab-5/ | [20a83ab6](https://github.com/NathanPang001/PYLinkChecker/commit/20a83ab6daf7ea1b1f21e903225702e68a8a63df)|
