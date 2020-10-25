@@ -486,21 +486,21 @@ When you have completed all the requirements above, please add a section below f
 
 1. [this](https://github.com/drgn-hart/Countdown-Timer/issues/20) and [this](https://github.com/drgn-hart/Countdown-Timer/issues/14)
 2. https://github.com/infokiller/web-search-navigator/issues/91
-3. 
+3. https://github.com/sindresorhus/refined-twitter/issues/197
 4. 
 
 ##### Pull Requests
 
 1. https://github.com/drgn-hart/Countdown-Timer/pull/21
 2. https://github.com/infokiller/web-search-navigator/pull/221
-3. 
+3. https://github.com/sindresorhus/refined-twitter/pull/198
 4. 
 
 ##### Blog Posts
 
 1. https://dev.to/yuanleemidori/hacktoberfest-week-1-l9j
 2. https://dev.to/yuanleemidori/hacktoberfest-week-2-to-be-continued-4hla
-3. 
+3. https://dev.to/yuanleemidori/hacktoberfest-week-3-3m40
 4. 
 
 ***
