@@ -555,11 +555,14 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/karakun/OpenWebStart/issues/302
 2. https://github.com/DavidMatthewFraser/easy-to-git/issues/193
+3. https://github.com/TheAlgorithms/Javascript/issues/14
 
 ##### Pull Requests
 
 1. https://github.com/karakun/OpenWebStart/pull/335
 2. https://github.com/DavidMatthewFraser/easy-to-git/pull/229
+3. https://github.com/TheAlgorithms/Javascript/pull/513
+
 ##### Blog Posts
 
 1. https://mintaedotblog.wordpress.com/2020/10/11/release-0-2-first-hacktoberfest/
