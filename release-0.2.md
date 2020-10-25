@@ -636,14 +636,14 @@ When you have completed all the requirements above, please add a section below f
 * https://github.com/ahampriyanshu/algo_ds_101/issues/800
 * https://github.com/Seneca-CDOT/telescope/issues/606
 * https://github.com/Seneca-CDOT/telescope/issues/1195
-* Coming Soon
+* https://github.com/the-pat/spooky/issues/5
 
 ##### Pull Requests
 
 1. https://github.com/ahampriyanshu/algo_ds_101/pull/802
 1. https://github.com/Seneca-CDOT/telescope/pull/1186
 1. https://github.com/Seneca-CDOT/telescope/pull/1198
-1. Coming Soon
+1. https://github.com/the-pat/spooky/pull/18
 
 ##### Blog Posts
 
