@@ -335,7 +335,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://medium.com/@egrinberg/hacktoberfest-dps909-e9b97ce2b2ef
 2. https://egrinberg.medium.com/hacktoberfest-dps909-second-pr-9841a1e8be85
-3. to be updated
+3. https://egrinberg.medium.com/hacktoberfest-dps909-3rd-pr-c56fd059452d
 
 ***
 
