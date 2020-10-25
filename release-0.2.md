@@ -747,14 +747,14 @@ When you have completed all the requirements above, please add a section below f
 
 * https://github.com/kentor/flush-promises/issues/24
 * https://github.com/30-seconds/30-seconds-of-code/issues/1653
-* Updating
+* https://github.com/TheAlgorithms/Java/issues/1906
 * Updating
 
 ##### Pull Requests
 
 1. https://github.com/kentor/flush-promises/pull/25
 2. https://github.com/30-seconds/30-seconds-of-code/pull/1655
-3. Updating
+3. https://github.com/TheAlgorithms/Java/pull/1951
 4. Updating
 
 ##### Blog Posts
