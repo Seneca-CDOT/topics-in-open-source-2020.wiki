@@ -786,7 +786,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. [https://github.com/Seneca-CDOT/telescope/issues/1179](https://github.com/Seneca-CDOT/telescope/issues/1179)
 1. [https://github.com/Seneca-CDOT/telescope/issues/1190](https://github.com/Seneca-CDOT/telescope/issues/1190)
-1. To be updated
+1. [https://github.com/palanik/run.env/pull/6](https://github.com/palanik/run.env/pull/6)
 1. To be updated
 ##### Pull Requests
 
