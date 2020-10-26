@@ -231,16 +231,19 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/DavidMatthewFraser/easy-to-git/issues/194
 2. https://github.com/EnigmaVSSUT/Demo/issues/2
+3. https://github.com/chingu-voyages/moonshot-chingu-quiz/issues/108
 
 ##### Pull Requests
 
 1. https://github.com/DavidMatthewFraser/easy-to-git/pull/197
 2. https://github.com/EnigmaVSSUT/Demo/pull/3
+3. https://github.com/chingu-voyages/moonshot-chingu-quiz/pull/109
 
 ##### Blog Posts
 
 1. https://tjstavern24697521.wordpress.com/2020/10/08/hacktoberfest-week-1-working-on-a-webpage/
 2. https://tjstavern24697521.wordpress.com/2020/10/16/hacktoberfest-week-2-preparing-for-the-future/
+3. https://tjstavern24697521.wordpress.com/2020/10/25/hacktoberfest-week-3-one-letter-off/
 
 *** 
 
