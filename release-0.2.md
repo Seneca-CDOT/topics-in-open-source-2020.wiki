@@ -838,21 +838,21 @@ When you have completed all the requirements above, please add a section below f
 
 1. [https://github.com/Jain-Sanchit/webseries-quotes/issues/39](https://github.com/Jain-Sanchit/webseries-quotes/issues/39)
 2. [issue #20](https://github.com/center-key/fetch-json/issues/20), [issue #26](https://github.com/coderaiser/putout/issues/26)
-3. Coming soon
+3. [https://github.com/vichudson1/empire/issues/17](https://github.com/vichudson1/empire/issues/17)
 4. Coming soon
 
 ##### Pull Requests
 
 1. [https://github.com/Jain-Sanchit/webseries-quotes/pull/40](https://github.com/Jain-Sanchit/webseries-quotes/pull/40)
 2. [pull #21](https://github.com/center-key/fetch-json/pull/21#event-3880675734), [pull #27](https://github.com/coderaiser/putout/pull/27)
-3. Coming soon
+3. [https://github.com/vichudson1/empire/pull/18](https://github.com/vichudson1/empire/pull/18)
 4. Coming soon
 
 ##### Blog Posts
 
 1. [https://dev.to/fluentinstroll/a-diatribe-on-how-hard-coding-is-d26](https://dev.to/fluentinstroll/a-diatribe-on-how-hard-coding-is-d26)
 2. [https://dev.to/fluentinstroll/week-2-and-making-it-up-to-myself-1lfa](https://dev.to/fluentinstroll/week-2-and-making-it-up-to-myself-1lfa)
-3. Coming soon
+3. [https://dev.to/fluentinstroll/release-0-2-week-3-29gm](https://dev.to/fluentinstroll/release-0-2-week-3-29gm)
 4. Coming soon
 
 ***
