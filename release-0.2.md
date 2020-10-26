@@ -1046,7 +1046,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/owjs3901/SSU_World/pull/2
 2. https://github.com/antievictionmappingproject/covid-19-map/pull/168
-3. coming soon
+3. https://github.com/dhritippaul/Data-Structure-Algorithm/pull/24
 4. coming soon
 
 ##### Blog Posts
