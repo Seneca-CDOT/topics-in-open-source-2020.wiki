@@ -257,18 +257,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/TheAlgorithms/Java/issues/1704
 2. https://github.com/EbookFoundation/free-programming-books/issues/4337
 3. https://github.com/30-seconds/30-seconds-of-code/issues/1683
+4. https://github.com/TheAlgorithms/Swift/issues/6
 
 ##### Pull Requests
 
 1. https://github.com/TheAlgorithms/Java/pull/1705
 2. https://github.com/EbookFoundation/free-programming-books/pull/4338
 3. https://github.com/30-seconds/30-seconds-of-code/pull/1684
+4. https://github.com/TheAlgorithms/Swift/pull/7
 
 ##### Blog Posts
 
 1. https://ekim105.wordpress.com/2020/10/09/hacktoberfest1-reported-small-bug/
 2. https://ekim105.wordpress.com/2020/10/17/hacktoberfest2-used-my-repository-to-check-the-bug-of-the-new-repo/
 3. https://ekim105.wordpress.com/2020/10/22/hacktoberfest3-not-necessary-but-not-bad-trial/
+4. https://ekim105.wordpress.com/2020/10/26/hacktoberfest4-swift-language-i-have-never-coded-before/
 
 *** 
 #### [StellaJung-Student](https://github.com/StellaJung-Student) - Stella Jung
