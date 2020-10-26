@@ -300,21 +300,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/ramboxapp/community-edition/issues/2828
 2. https://github.com/mjswensen/shoulders/issues/5
 3. https://github.com/revir/dictionaries/issues/20
-4. Coming Soon
+4. https://github.com/poundifdef/plainoldrecipe/issues/7
 
 ##### Pull Requests
 
 1. https://github.com/ramboxapp/community-edition/pull/2841
 2. https://github.com/mjswensen/shoulders/pull/8
 3. https://github.com/revir/dictionaries/pull/23
-4. Coming Soon
+4. https://github.com/poundifdef/plainoldrecipe/pull/43
 
 ##### Blog Posts
 
 1. https://dev.to/chrispinkney/release-0-2-1-or-how-hacktoberfest-ruins-everything-me-too-probably-9l2
 2. https://dev.to/chrispinkney/release-0-2-2-or-standing-on-the-shoulders-of-a-small-project-3op
 3. https://dev.to/chrispinkney/release-0-2-3-or-pivoting-by-a-beautiful-little-fool-378g
-4. Coming Soon
+4. https://dev.to/chrispinkney/release-0-2-4-or-these-english-muffins-keep-throwing-stuff-at-me-2ool
 5. Coming Soon
 
 ***
