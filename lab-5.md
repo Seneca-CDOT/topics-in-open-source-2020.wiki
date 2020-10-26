@@ -434,7 +434,7 @@ When you have completed all the requirements above, please add your details to t
 |Badal Sarkar | [https://badalsarkar.ca/blog-opensource/opensource/Refactoring/](https://badalsarkar.ca/blog-opensource/opensource/Refactoring/) | [4b04ba1](https://github.com/badalsarkar/Blink/commit/4b04ba16cd4fb1e266e185fd284dc7f26b1bbed3)|
 | Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/10/lab-5-changing-course-of-time.html | [995b34a](https://github.com/pyvelkov/DeadLinkage/commit/995b34abef3918b1498eadfb36ae3ce46d3f5f2f)|
 | Kimin Lee | https://dev.to/klee214/refactoring-findbreakurl-to-improve-maintainability-4i80 | [d740f80](https://github.com/klee214/findBreakURL/commit/d740f80e8c0e2b1d4c9d50613e5812016bcf86de)|
-| Muskan Shinh| to be updated | [55066d5](https://github.com/Shinh18/urltester/commit/55066d5969bbb32eb90f8b9970553d119996c462)
+| Muskan Shinh| https://muskanshinh.wordpress.com/2020/10/23/lab-5/ | [55066d5](https://github.com/Shinh18/urltester/commit/55066d5969bbb32eb90f8b9970553d119996c462)
 | Michael Brackett | https://dev.to/mljbrackett/osd-lab5-14ca | [bee1842](https://github.com/MLJBrackett/link-check/commit/bee1842b6de4228ad85b2b32b64292520acde8d1)|
 | Philip Golovin | https://1jz.tech.blog/2020/10/23/squashing-commits/ | [ee87884](https://github.com/1jz/WISA/commit/ee87884b029c8df4d683e2f382e675756472b5ce) |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/git-rebase-33k3 | [18ea7f](https://github.com/yuanLeeMidori/OSD600.GoodLinkOrBadLink/commit/18ea7fb48725146059a39212cfa8af4209449dba) |
