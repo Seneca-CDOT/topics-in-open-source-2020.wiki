@@ -766,7 +766,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://x7z.net/release0-2
-1. Updating
+1. https://x7z.net/release0-2-2
 1. Updating
 1. Updating
 1. Updating (recap)
