@@ -531,7 +531,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://medium.com/@safrin2/first-pr-to-real-world-c8663e6ec2fa
 2. https://medium.com/@safrin2/first-time-fixing-bug-in-others-repo-a228fcebd17a
-3. Coming Soon
+3. https://medium.com/@safrin2/contribution-in-ember-60f3766f3970
 4. Coming Soon
 
 ***
