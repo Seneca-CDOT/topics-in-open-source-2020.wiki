@@ -221,7 +221,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://dev.to/strawberries73/release-0-2-hacktoberfest-week-1-16p6
 2. https://dev.to/strawberries73/hacktoberfest-the-second-pr-4mag
-3. Coming soon
+3. https://dev.to/strawberries73/hacktoberfest-the-3rd-prrrrrrr-hmmm-5a3p
 4. Coming soon 
 
 ***
