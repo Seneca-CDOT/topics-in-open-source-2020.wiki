@@ -363,18 +363,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/samyakbambole/twitch-live-chat-history/issues/1
 2. https://github.com/drodil/rustybeer/issues/54
 3. https://github.com/o2sh/onefetch/issues/290
+4. https://github.com/samyakbambole/twitch-live-chat-history/issues/1
 
 ##### Pull Requests
 
 1. https://github.com/samyakbambole/twitch-live-chat-history/pull/18
 2. https://github.com/drodil/rustybeer/pull/80
 3. https://github.com/o2sh/onefetch/pull/295
+4. https://github.com/samyakbambole/twitch-live-chat-history/pull/29
 
 ##### Blog Posts
 
 1. https://ryudeveloper.wordpress.com/2020/10/09/release-0-2-first-public-pr/
 2. https://ryudeveloper.wordpress.com/2020/10/17/release-0-2-first-public-pr-2/
 3. https://ryudeveloper.wordpress.com/2020/10/25/release-0-2-third-public-pr/
+4. Coming Soon
 
 ***
 
