@@ -804,13 +804,13 @@ When you have completed all the requirements above, please add a section below f
 1. [https://github.com/Seneca-CDOT/telescope/issues/1179](https://github.com/Seneca-CDOT/telescope/issues/1179)
 1. [https://github.com/Seneca-CDOT/telescope/issues/1190](https://github.com/Seneca-CDOT/telescope/issues/1190)
 1. [https://github.com/palanik/run.env/issues/5](https://github.com/palanik/run.env/issues/5)
-1. To be updated
+1. [https://github.com/Seneca-CDOT/telescope/issues/1145](https://github.com/Seneca-CDOT/telescope/issues/1145)
 ##### Pull Requests
 
 1. [https://github.com/Seneca-CDOT/telescope/pull/1181](https://github.com/Seneca-CDOT/telescope/pull/1181)
 1. [https://github.com/Seneca-CDOT/telescope/pull/1209](https://github.com/Seneca-CDOT/telescope/pull/1209)
 1. [https://github.com/palanik/run.env/pull/6](https://github.com/palanik/run.env/pull/6)
-1. To be updated
+1. [https://github.com/Seneca-CDOT/telescope/pull/1248](https://github.com/Seneca-CDOT/telescope/pull/1248)
 
 ##### Blog Posts
 
