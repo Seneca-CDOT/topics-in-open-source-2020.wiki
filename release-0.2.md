@@ -1016,21 +1016,21 @@ When you have completed all the requirements above, please add a section below f
 
 * https://github.com/code4romania/vot-romania-api/issues/26
 * https://github.com/callbacc/Artistify/issues/87
-* 
+* https://github.com/r-ush/khayaali-pulao/issues/2
 * 
 
 ##### Pull Requests
 
 1. https://github.com/code4romania/vot-romania-api/pull/119
 2. https://github.com/callbacc/Artistify/pull/93
-3. 
+3. https://github.com/r-ush/khayaali-pulao/pull/9
 4. 
 
 ##### Blog Posts
 
 1. https://muioverflow.wordpress.com/2020/10/13/hacktoberfest-week-one/
 2. https://muioverflow.wordpress.com/2020/10/19/hacktoberfest-week-2/
-3. 
+3. https://muioverflow.wordpress.com/2020/10/26/hacktoberfest-week-3/
 4. 
 5. 
 
