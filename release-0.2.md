@@ -556,6 +556,7 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/Seneca-CDOT/telescope/issues/974
 2. https://github.com/Seneca-CDOT/telescope/issues/1078
 3. https://github.com/shaun-chiang/storefront/issues/3
+4. https://github.com/microsoft/vscode/issues/109132
 
 
 ##### Pull Requests
@@ -563,12 +564,14 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/Seneca-CDOT/telescope/pull/1148
 2. https://github.com/Seneca-CDOT/telescope/pull/1162
 3. https://github.com/shaun-chiang/storefront/pull/5
+4. https://github.com/microsoft/vscode/pull/109440
 
 ##### Blog Posts
 
 1. https://medium.com/@pedrofonsecadev/release-0-2-pull-request-1-8b2a53136c89
 2. https://medium.com/@pedrofonsecadev/release-0-2-2-cfed719b25fc
 3. https://medium.com/@pedrofonsecadev/no-answer-293726949c71
+4. TODO
 
 *** 
 
