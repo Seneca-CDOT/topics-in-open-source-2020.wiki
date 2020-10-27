@@ -456,21 +456,21 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/BetaPundit/Yoga-Guru/issues/8
 2. https://github.com/BetaPundit/Yoga-Guru/issues/10
-3. Coming Soon
+3. https://github.com/akshansh2000/learn_ar_flutter/issues/3
 4. Coming Soon
 
 ##### Pull Requests
 
 1. https://github.com/BetaPundit/Yoga-Guru/pull/9
 2. https://github.com/BetaPundit/Yoga-Guru/pull/13
-3. Coming Soon
+3. https://github.com/akshansh2000/learn_ar_flutter/pull/16
 4. Coming Soon
 
 ##### Blog Posts
 
-1. https://nesabyte.wordpress.com/2020/10/10/hacktoberfest-1-0-baby-steps-adding-a-command-on-a-readme-md/
-2. https://nesabyte.wordpress.com/2020/10/14/hacktoberfest-2-0-dart-adding-camera-switch-button/
-3. Coming Soon
+1. [Hacktoberfest 1: Baby Steps - Adding a command on a README.md](https://nesabyte.wordpress.com/2020/10/10/hacktoberfest-1-0-baby-steps-adding-a-command-on-a-readme-md/)
+2. [Hacktoberfest 2: Dart - Adding a FloatingActionButton](https://nesabyte.wordpress.com/2020/10/14/hacktoberfest-2-0-dart-adding-camera-switch-button/)
+3. [COMING SOON - Hacktoberfest 2: Dart - Adding a ThemeData]()
 4. Coming Soon
 
 ***
