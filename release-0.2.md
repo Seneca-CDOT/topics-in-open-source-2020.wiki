@@ -332,7 +332,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://dev.to/chrispinkney/release-0-2-2-or-standing-on-the-shoulders-of-a-small-project-3op
 3. https://dev.to/chrispinkney/release-0-2-3-or-pivoting-by-a-beautiful-little-fool-378g
 4. https://dev.to/chrispinkney/release-0-2-4-or-these-english-muffins-keep-throwing-stuff-at-me-2ool
-5. Coming Soon
+5. https://dev.to/chrispinkney/release-0-2-recap-or-dunce-hat-hacking-4pld
 
 ***
 
