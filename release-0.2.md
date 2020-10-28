@@ -168,6 +168,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://dps909tddr.tech.blog/hacktoberfest-0-2-1-crisis-averted/
 3. https://dps909tddr.tech.blog/hacktoberfest-0-2-2-scrolling-around/
 4. https://dps909tddr.tech.blog/hacktoberfest-0-2-3-the-dynamic-title/
+5. https://dps909tddr.tech.blog/hacktoberfest-recap/
 
 ***
 #### [hyunjiLeeTech](https://github.com/hyunjiLeeTech) - Hyunji Lee
