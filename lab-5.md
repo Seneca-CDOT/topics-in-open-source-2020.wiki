@@ -451,6 +451,7 @@ When you have completed all the requirements above, please add your details to t
 | Nesa Bertanico | [Rewriting Git History](https://nesabyte.wordpress.com/2020/10/25/rewriting-git-history/) | [19a8cfa](https://github.com/NesaByte/Bapples/commit/19a8cfa2a764f589d5bb173e5c0fe5f3e33ed6bc#diff-52126ae4572d404520f3aa40ee6f0fe990ed2249e04cf91c4940de9479f19d83)|
 |Raymond Rambo | https://dev.to/fluentinstroll/lab-05-or-how-to-refactor-code-325a | [8cff971](https://github.com/fluentinstroll/Link-Checker/commit/8cff8712fb29eee9370a046e39eeed7f60ac3ed9?branch=8cff8712fb29eee9370a046e39eeed7f60ac3ed9&diff=unified)|
 | Royce Ayroso-Ong | https://roycedev.medium.com/lets-do-it-again-but-better-610dea9c0893 | [a7adb18](https://github.com/rjayroso/haystack-link-checker/commit/a7adb185f10b3f9f98be8e8ae3db018e22f35b6e)|
+| Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/just-refactor-ed-study-week-fun-updates-final-week-of-hacktober-2lhk| [9fd631](https://github.com/Niaz-Ul-Haque/nlinks/commit/9fd631dfbe036b68843b9575afa3582c230191ca)|
 | Devansh Shah | https://dev.to/zg3d/refactoring-code-23l6 | [1e72670](https://github.com/zg3d/fireLinker/commit/1e72670e94e29504339a4feb7c4469d309f72d8b)|
 | Mamadou Diallo | https://mamadou--diallo.blogspot.com/2020/10/code-refactoring.html | [62e96dd](https://github.com/mamadou-diallo/HTML-Link-Reviewer-/commit/62e96dd7683c14d63caba4a1a7f6fb28c88c98e8)|
 
