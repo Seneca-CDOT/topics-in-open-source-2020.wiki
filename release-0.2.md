@@ -178,12 +178,14 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/ahampriyanshu/algo_ds_101/issues/697
 2. https://github.com/upsetdog/wanikani-notifier/issues/9
 3. https://github.com/MStewGT/FindMeBeer/issues/17
+4. https://github.com/AimeTPGM/traxing/issues/10
 
 ##### Pull Requests
 
 1. https://github.com/ahampriyanshu/algo_ds_101/pull/938
 2. https://github.com/upsetdog/wanikani-notifier/pull/10
 3. https://github.com/MStewGT/FindMeBeer/pull/20
+4. https://github.com/AimeTPGM/traxing/pull/17
 
 ##### Blog Posts
 
