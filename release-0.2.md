@@ -577,7 +577,7 @@ When you have completed all the requirements above, please add a section below f
 1. https://medium.com/@pedrofonsecadev/release-0-2-pull-request-1-8b2a53136c89
 2. https://medium.com/@pedrofonsecadev/release-0-2-2-cfed719b25fc
 3. https://medium.com/@pedrofonsecadev/no-answer-293726949c71
-4. TODO
+4. https://medium.com/@pedrofonsecadev/release-0-2-4-bfdaa7baab65
 
 *** 
 
