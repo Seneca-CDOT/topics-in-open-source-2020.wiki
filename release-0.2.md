@@ -153,18 +153,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/electron/apps/issues/1548
 2. https://github.com/theadd336/ThavalonWeb/issues/26
 3. https://github.com/FreeTubeApp/FreeTube/issues/573
+4. https://github.com/FreeTubeApp/FreeTube/issues/702
 
 ##### Pull Requests
 
 1. https://github.com/electron/apps/pull/1550
 2. https://github.com/theadd336/ThavalonWeb/pull/28
 3. https://github.com/FreeTubeApp/FreeTube/pull/716
+4. https://github.com/FreeTubeApp/FreeTube/pull/739
 
 ##### Blog Posts
 
 1. https://dps909tddr.tech.blog/hacktoberfest-0-2-0-my-first-real-world-contribution/
 2. https://dps909tddr.tech.blog/hacktoberfest-0-2-1-crisis-averted/
 3. https://dps909tddr.tech.blog/hacktoberfest-0-2-2-scrolling-around/
+4. https://dps909tddr.tech.blog/hacktoberfest-0-2-3-the-dynamic-title/
 
 ***
 #### [hyunjiLeeTech](https://github.com/hyunjiLeeTech) - Hyunji Lee
