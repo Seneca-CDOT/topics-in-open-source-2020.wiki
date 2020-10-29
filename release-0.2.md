@@ -1163,7 +1163,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/FOSS-UCSC/FOSSALGO/pull/583
 2. https://github.com/kelumsampath/health_assistant_client/pull/24
-3. coming soon
+3. https://github.com/Seneca-CDOT/telescope/pull/1251
 4. coming soon
 
 ##### Blog Posts
