@@ -827,7 +827,7 @@ When you have completed all the requirements above, please add a section below f
 1. [https://medium.com/@tonyknvu/had-a-taste-on-real-world-osd-approved-merged-twice-cd58d898924c](https://medium.com/@tonyknvu/had-a-taste-on-real-world-osd-approved-merged-twice-cd58d898924c)
 1. [https://medium.com/@tonyknvu/level-up-my-pr-game-86d7539294f9](https://medium.com/@tonyknvu/level-up-my-pr-game-86d7539294f9)
 1. [https://tonyknvu.medium.com/taking-a-detour-to-explore-what-testing-really-means-268c76dca8c0](https://tonyknvu.medium.com/taking-a-detour-to-explore-what-testing-really-means-268c76dca8c0)
-1. To be updated
+1. [https://tonyknvu.medium.com/last-pr-what-should-i-do-maybe-more-testin-8c2ad2c52701](https://tonyknvu.medium.com/last-pr-what-should-i-do-maybe-more-testin-8c2ad2c52701)
 1. To be updated
 
 ***
