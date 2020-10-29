@@ -1262,15 +1262,18 @@ When you have completed all the requirements above, please add a section below f
 * https://github.com/SirLich/bedrock-wiki/issues/185
 * https://github.com/bennyboer/thaw/issues/62
 * https://github.com/paypal/butterfly/issues/360
+* https://github.com/paypal/butterfly/issues/214
 
 ##### Pull Requests
 
 * https://github.com/SirLich/bedrock-wiki/pull/186
 * https://github.com/bennyboer/thaw/pull/64
 * https://github.com/paypal/butterfly/pull/361
+* https://github.com/paypal/butterfly/pull/362
 
 ##### Blog Posts
 
 * [Blog Post](https://badalsarkar.ca/blog-opensource/opensource/Hactoberfest-week1/)
+* [Coming soon]
 * [Coming soon]
 * [Coming soon]
