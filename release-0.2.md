@@ -406,7 +406,7 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/runelite/runelite/pull/12602
 2. https://github.com/runelite/runelite/pull/12651
 3. https://github.com/mattermost/mattermost-webapp/pull/6915
-4. in prog
+4. https://github.com/drodil/rustybeer/pull/94
 
 ##### Blog Posts
 
