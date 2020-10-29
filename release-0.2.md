@@ -1155,14 +1155,14 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. https://github.com/FOSS-UCSC/FOSSALGO/issues/432
-2. coming soon
-3. coming soon
+2. https://github.com/kelumsampath/health_assistant_client/issues/12
+3. https://github.com/Seneca-CDOT/telescope/issues/1220
 4. coming soon
 
 ##### Pull Requests
 
 1. https://github.com/FOSS-UCSC/FOSSALGO/pull/583
-2. coming soon
+2. https://github.com/kelumsampath/health_assistant_client/pull/24
 3. coming soon
 4. coming soon
 
