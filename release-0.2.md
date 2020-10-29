@@ -226,14 +226,14 @@ When you have completed all the requirements above, please add a section below f
 1.  https://github.com/NiallEccles/Hacktoberfest-animations/issues/294
 2.  https://github.com/remoteintech/remote-jobs/issues/639
 3.  https://github.com/aherd2985/UtilityBelt/issues/42
-4.  https://github.com/dotnet/aspnetcore/issues/17840
+4.  https://github.com/alfg/opendrinks/issues/725
 
 ##### Pull Requests
 
 1. https://github.com/NiallEccles/Hacktoberfest-animations/pull/295
 2. https://github.com/remoteintech/remote-jobs/pull/816
 3. https://github.com/aherd2985/UtilityBelt/pull/95
-4. Coming soon
+4. https://github.com/alfg/opendrinks/pull/998
 
 ##### Blog Posts
 
