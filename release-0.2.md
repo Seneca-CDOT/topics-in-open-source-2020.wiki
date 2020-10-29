@@ -1187,7 +1187,7 @@ When you have completed all the requirements above, please add a section below f
 3. Coming Soon
 4. Coming Soon
 ##### Blog Posts
-1. Coming Soon
+1. [Updating the README.md](https://roycedev.medium.com/my-first-hacktoberfest-entry-af193531d470)
 2. Coming Soon
 3. Coming Soon
 4. Coming Soon
