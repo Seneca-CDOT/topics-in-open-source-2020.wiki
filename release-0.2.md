@@ -398,19 +398,22 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/runelite/runelite/issues/12518
 2. https://github.com/runelite/runelite/issues/12467
-2. https://github.com/mattermost/mattermost-server/issues/16028
+3. https://github.com/mattermost/mattermost-server/issues/16028
+4. https://github.com/drodil/rustybeer/issues/55
 
 ##### Pull Requests
 
 1. https://github.com/runelite/runelite/pull/12602
 2. https://github.com/runelite/runelite/pull/12651
 3. https://github.com/mattermost/mattermost-webapp/pull/6915
+4. in prog
 
 ##### Blog Posts
 
 1. https://1jz.tech.blog/2020/10/09/my-first-contribution/
 2. https://1jz.tech.blog/2020/10/16/another-contribution-to-my-favourite-project/
 3. To be Written
+4. To be Written
 
 ***
 
