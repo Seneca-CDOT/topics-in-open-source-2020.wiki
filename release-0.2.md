@@ -388,7 +388,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://ryudeveloper.wordpress.com/2020/10/17/release-0-2-first-public-pr-2/
 3. https://ryudeveloper.wordpress.com/2020/10/25/release-0-2-third-public-pr/
 4. https://ryudeveloper.wordpress.com/2020/10/29/release-0-3-last-pr/
-5. Coming soon.
+5. https://ryudeveloper.wordpress.com/2020/10/29/release-0-2-recap-hacktoberfest/
 
 ***
 
