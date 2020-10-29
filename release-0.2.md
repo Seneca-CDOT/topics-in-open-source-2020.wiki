@@ -773,17 +773,20 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/pettnaut/frontend-code/issues/17
 2. https://github.com/aemmadi/fastdocs/issues/22
 3. https://github.com/PerhapsSomeone/GreenLight/issues/13
+4. https://github.com/redxzeta/Awesome-Adoption/issues/30
 ##### Pull Requests
 
 1. https://github.com/pettnaut/frontend-code/pull/19
 2. https://github.com/aemmadi/fastdocs/pull/23
 3. https://github.com/PerhapsSomeone/GreenLight/pull/16
+4. https://github.com/redxzeta/Awesome-Adoption/pull/34
 
 ##### Blog Posts
 
 1. https://dev.to/klee214/hacktoberfest-my-first-small-contribution-to-open-source-3m44
 2. https://dev.to/klee214/fastdocs-application-crashes-at-invalid-endpoint-cdp
 3. https://dev.to/klee214/greenlight-added-a-syntax-checker-feature-54df
+4. https://dev.to/klee214/last-commit-for-2020-hacktoberfest-1keo
 
 ***
 
