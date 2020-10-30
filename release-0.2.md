@@ -711,18 +711,21 @@ When you have completed all the requirements above, please add a section below f
 1. [https://github.com/JanusGraph/janusgraph/issues/2230](https://github.com/JanusGraph/janusgraph/issues/2230)
 2. [https://github.com/Blank1611/jsonmergeutils/issues/2](https://github.com/Blank1611/jsonmergeutils/issues/2)
 3. [https://github.com/IamJayshree/Pong/issues/1](https://github.com/IamJayshree/Pong/issues/1)
+4. Did not create an Issue
 
 ##### Pull Requests
 
 1. [https://github.com/JanusGraph/janusgraph/pull/2233](https://github.com/JanusGraph/janusgraph/pull/2233)
 2. [https://github.com/Blank1611/jsonmergeutils/pull/11](https://github.com/Blank1611/jsonmergeutils/pull/11)
 3. [https://github.com/IamJayshree/Pong/pull/2](https://github.com/IamJayshree/Pong/pull/2)
+4. [https://github.com/sammchardy/python-binance/pull/602/files](https://github.com/sammchardy/python-binance/pull/602/files)
 
 ##### Blog Posts
 
 1. [https://osd600.blogspot.com/2020/10/release-v02.html](https://osd600.blogspot.com/2020/10/release-v02.html)
 2. [https://osd600.blogspot.com/2020/10/02v-conflicts-struggles-and-pain-all.html](https://osd600.blogspot.com/2020/10/02v-conflicts-struggles-and-pain-all.html)
 3. [https://osd600.blogspot.com/2020/10/pump-up-jam.html](https://osd600.blogspot.com/2020/10/pump-up-jam.html)
+4. [https://osd600.blogspot.com/2020/10/release-v02-4th-pr.html](https://osd600.blogspot.com/2020/10/release-v02-4th-pr.html)
 
 ***
 
