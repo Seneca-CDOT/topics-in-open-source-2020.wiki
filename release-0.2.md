@@ -1221,7 +1221,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 1. https://dev.to/phast184/hacktoberfest-the-first-pr-30hc
 2. https://dev.to/phast184/hacktoberfest-my-second-pr-2bn7
-3. Coming Soon
+3. https://dev.to/phast184/hacktoberfest-level-3-3cpn
 4. Coming Soon
 ***
 
