@@ -1211,13 +1211,13 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 1. https://github.com/ahampriyanshu/algo_ds_101/issues/842
 2. https://github.com/mdolr/survol/issues/116
-3. Coming Soon
-4. Coming Soon
+3. https://github.com/trybick/issue-collab/issues/74
+4. https://github.com/aditya109/git-osp-for-beginners/issues/340
 ##### Pull Requests
 1. https://github.com/ahampriyanshu/algo_ds_101/pull/1202
 2. https://github.com/mdolr/survol/pull/148#event-3915821866
-3. Coming Soon
-4. Coming Soon
+3. https://github.com/trybick/issue-collab/pull/75#event-3935750838
+4. https://github.com/aditya109/git-osp-for-beginners/pull/348
 ##### Blog Posts
 1. https://dev.to/phast184/hacktoberfest-the-first-pr-30hc
 2. https://dev.to/phast184/hacktoberfest-my-second-pr-2bn7
