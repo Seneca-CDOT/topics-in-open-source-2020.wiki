@@ -1283,7 +1283,7 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-* [Blog Post](https://badalsarkar.ca/blog-opensource/opensource/Hactoberfest-week1/)
-* [Coming soon]
+* https://badalsarkar.ca/blog-opensource/opensource/Hactoberfest-week1/
+* https://badalsarkar.ca/blog-opensource/opensource/Release.0-secondPR/
 * [Coming soon]
 * [Coming soon]
