@@ -1288,5 +1288,5 @@ When you have completed all the requirements above, please add a section below f
 
 * https://badalsarkar.ca/blog-opensource/opensource/Hactoberfest-week1/
 * https://badalsarkar.ca/blog-opensource/opensource/Release.0-secondPR/
-* [Coming soon]
+* https://badalsarkar.ca/blog-opensource/opensource/Release02-Fixing-Bug/
 * [Coming soon]
