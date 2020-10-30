@@ -296,21 +296,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/claramiranda/PrevisaoDoTempo/issues/2
 2. https://github.com/mazipan/buku-saku-pramuka/issues/14
 3. https://github.com/mazipan/buku-saku-pramuka/issues/15
-4. Coming soon
+4. https://github.com/Seneca-CDOT/telescope/issues/1221
 
 ##### Pull Requests
 
 1. https://github.com/claramiranda/PrevisaoDoTempo/pull/5
 2. https://github.com/mazipan/buku-saku-pramuka/pull/17
 3. https://github.com/mazipan/buku-saku-pramuka/pull/17
-4. Coming soon
+4. https://github.com/Seneca-CDOT/telescope/pull/1253
 
 ##### Blog Posts
 
 0. https://sostellajung.blogspot.com/2020/10/exploring-to-open-source-world.html
 1. https://sostellajung.blogspot.com/2020/10/hactoberfest-is-very-competitive.html
 2. https://sostellajung.blogspot.com/2020/10/setting-coding-standard-for-javascript.html
-4. coming soon
+4. https://sostellajung.blogspot.com/2020/10/getting-more-difficult.html
 
 ***
 
