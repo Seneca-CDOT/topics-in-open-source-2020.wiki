@@ -617,7 +617,7 @@ When you have completed all the requirements above, please add a section below f
 1. https://mintaedotblog.wordpress.com/2020/10/11/release-0-2-first-hacktoberfest/
 2. https://wordpress.com/block-editor/post/mintaedotblog.wordpress.com/133
 3. https://mintaedotblog.wordpress.com/2020/10/24/release-0-2-third-hectoberfest/
-4. to be updated soon
+4. https://mintaedotblog.wordpress.com/2020/10/30/release-0-2-last-hectoberfest/
 
 *** 
 
