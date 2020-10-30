@@ -1093,7 +1093,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 
 1. https://muskanshinh.wordpress.com/2020/10/13/hacktoberfest-0-2-1-baby-step/
-2. coming soon
+2. https://muskanshinh.wordpress.com/2020/10/30/hacktoberfest-0-2-2-covid/
 3. coming soon
 4. coming soon
 
