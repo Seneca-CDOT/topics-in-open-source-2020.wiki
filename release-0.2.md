@@ -498,7 +498,7 @@ When you have completed all the requirements above, please add a section below f
 2. [Hacktoberfest 2: Dart - Adding a FloatingActionButton](https://nesabyte.wordpress.com/2020/10/14/hacktoberfest-2-0-dart-adding-camera-switch-button/)
 3. [Hacktoberfest 3: Dart - Adding a ThemeData](https://nesabyte.wordpress.com/2020/10/27/hacktoberfest-3-0-dart-adding-a-themedata/)
 4. [Hacktoberfest 4: Dart – Created a theme and improved the look of the app](https://nesabyte.wordpress.com/2020/10/31/hacktoberfest-4-dart-created-a-theme-and-improved-the-look-of-the-app/)
-5. Coming Soon
+5. [Hactoberfest2020 – RECAP](https://nesabyte.wordpress.com/2020/10/31/hactoberfest2020-recap/)
 
 ***
 
