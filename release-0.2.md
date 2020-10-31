@@ -1194,21 +1194,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/FOSS-UCSC/FOSSALGO/issues/432
 2. https://github.com/kelumsampath/health_assistant_client/issues/12
 3. https://github.com/Seneca-CDOT/telescope/issues/1220
-4. coming soon
+4. https://github.com/callbacc/Artistify/issues/64
 
 ##### Pull Requests
 
 1. https://github.com/FOSS-UCSC/FOSSALGO/pull/583
 2. https://github.com/kelumsampath/health_assistant_client/pull/24
 3. https://github.com/Seneca-CDOT/telescope/pull/1251
-4. coming soon
+4. https://github.com/callbacc/Artistify/pull/113
 
 ##### Blog Posts
 
 1. https://zjjiang2.blogspot.com/2020/10/hacktoberfest-pr-1.html
-2. coming soon
-3. coming soon
-4. coming soon
+2. https://zjjiang2.blogspot.com/2020/10/hacktoberfest-pr-2.html
+3. https://zjjiang2.blogspot.com/2020/10/hacktoberfest-pr-3.html
+4. https://zjjiang2.blogspot.com/2020/10/hacktoberfest-pr-4.html
 
 ***
 
