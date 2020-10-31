@@ -110,4 +110,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Gist URL                                                           |
 |---------------|-------------------------|--------------------------------------------------------------------|
-|Example Name   | https://example.com/blog/1 | https://gist.github.com/humphd/f146e96581269a9002cc4b9a52ec3f4b |
+|Example Name   | https://example.com/blog/1 | https://gist.github.com/username/f146e96581269a9002cc4b9a52ec3f4b |
