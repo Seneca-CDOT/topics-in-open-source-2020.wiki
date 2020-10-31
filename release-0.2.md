@@ -1337,3 +1337,13 @@ When you have completed all the requirements above, please add a section below f
 * https://dev.to/henryzerocool/most-challenging-attempt-so-far-hacktoberfest-23p7
 
 ***
+#### [bpan2](https://github.com/bpan2) - Bing Pan
+
+##### Issues
+*https://github.com/Shopify/shopify_transporter/issues/11
+
+##### Pull Requests
+*PR for issues 11 is abandoned. Please refer to the blog post 1 
+
+##### Blog Posts
+*https://dev.to/bpan2/how-a-good-for-first-programming-issue-becomes-a-design-issue-1b2c
