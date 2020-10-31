@@ -667,7 +667,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://matthew-k-stewardson.blogspot.com/2020/10/week-5-pr2.html
 3. https://matthew-k-stewardson.blogspot.com/2020/10/week-6-pr3.html
 4. https://matthew-k-stewardson.blogspot.com/2020/10/week-6-pr-4.html
-5. (Working on it)
+5. https://matthew-k-stewardson.blogspot.com/2020/10/release-02-end-of-line.html
 
 ***
 #### [Niaz-Ul-Haque](https://github.com/Niaz-Ul-Haque) - Mohammed Niaz Ul Haque
