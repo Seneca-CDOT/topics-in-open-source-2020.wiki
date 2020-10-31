@@ -705,6 +705,7 @@ When you have completed all the requirements above, please add a section below f
 * https://github.com/Seneca-CDOT/telescope/issues/606
 * https://github.com/Seneca-CDOT/telescope/issues/1195
 * https://github.com/the-pat/spooky/issues/5
+* https://github.com/the-pat/spooky/issues/7
 
 ##### Pull Requests
 
@@ -712,14 +713,16 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/Seneca-CDOT/telescope/pull/1186
 1. https://github.com/Seneca-CDOT/telescope/pull/1198
 1. https://github.com/the-pat/spooky/pull/18
+1. https://github.com/the-pat/spooky/pull/19
 
 ##### Blog Posts
 
 1. https://jyangblogs.wordpress.com/2020/10/12/hacktoberfest-2020-week-1/
 1. https://jyangblogs.wordpress.com/2020/10/17/hacktoberfest-2020-week-2/
 1. https://jyangblogs.wordpress.com/2020/10/25/hacktoberfest-2020-week-3/
+1. https://jyangblogs.wordpress.com/2020/10/31/hacktoberfest-2020-week-4/
 1. Coming Soon
-1. Coming Soon
+
 
 ***
 #### [Paul Sin](https://github.com/jiyoungsin) - Paul Sin
