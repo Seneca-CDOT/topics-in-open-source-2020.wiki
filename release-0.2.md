@@ -1293,7 +1293,7 @@ When you have completed all the requirements above, please add a section below f
 
 ***
 
-#### [Henry](https://github.com/HenryZerocool) - Henry Nguyen
+#### [HenryZerocool](https://github.com/HenryZerocool) - Henry Nguyen
 
 ##### Issues
 
