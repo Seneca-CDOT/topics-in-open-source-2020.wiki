@@ -635,18 +635,22 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/o2sh/onefetch/issues/250
 2. https://github.com/trybick/issue-collab/issues/57
 3. https://github.com/trybick/issue-collab/issues/71
+4. https://github.com/mattermost/mattermost-server/issues/16167
 
 ##### Pull Requests
 
 1. https://github.com/o2sh/onefetch/pull/254
 2. https://github.com/trybick/issue-collab/pull/65
 3. https://github.com/trybick/issue-collab/pull/72
+4. https://github.com/mattermost/mattermost-webapp/pull/6976
 
 ##### Blog Posts
 
 1. https://jliu396.blogspot.com/2020/10/my-first-pr-for-hacktoberfest.html
 2. https://jliu396.blogspot.com/2020/10/second-pr-for-hacktoberfest.html
 3. https://jliu396.blogspot.com/2020/10/my-third-pull-request-for-hacktoberfest.html
+4. https://jliu396.blogspot.com/2020/10/my-fouth-pr-request-for-hacktoberfest.html
+5. https://jliu396.blogspot.com/2020/10/release-02-hacktoberfest-recap.html
 *** 
 
 #### [MSTEWARDSON](https://github.com/MSTEWARDSON?tab=repositories) - Matthew Stewardson
