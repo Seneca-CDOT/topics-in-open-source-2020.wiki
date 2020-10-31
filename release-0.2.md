@@ -910,7 +910,7 @@ When you have completed all the requirements above, please add a section below f
 2. [https://dev.to/fluentinstroll/week-2-and-making-it-up-to-myself-1lfa](https://dev.to/fluentinstroll/week-2-and-making-it-up-to-myself-1lfa)
 3. [https://dev.to/fluentinstroll/release-0-2-week-3-29gm](https://dev.to/fluentinstroll/release-0-2-week-3-29gm)
 4. [https://dev.to/fluentinstroll/as-a-real-gamer-256b](https://dev.to/fluentinstroll/as-a-real-gamer-256b)
-5. Wrap-up Coming Soon
+5. [Wrap-up](https://dev.to/fluentinstroll/release-0-2-and-hacktoberfest-lessons-5fe0)
 
 ***
 ***
