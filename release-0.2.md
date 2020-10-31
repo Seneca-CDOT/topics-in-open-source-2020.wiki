@@ -1290,3 +1290,25 @@ When you have completed all the requirements above, please add a section below f
 * https://badalsarkar.ca/blog-opensource/opensource/Release.0-secondPR/
 * https://badalsarkar.ca/blog-opensource/opensource/Release02-Fixing-Bug/
 * [Coming soon]
+
+***
+
+#### [Henry](https://github.com/HenryZerocool) - Henry Nguyen
+
+##### Issues
+
+* https://github.com/ritwik12/Celestial-bodies-detection/issues/73
+* https://github.com/inspirezonetech/TeachMePythonLikeIm5/issues/26
+* https://github.com/SuperFola/DoNotSend/issues/9
+* https://github.com/Hacksbr/resume/issues/4
+
+##### Pull Requests
+
+* https://github.com/ritwik12/Celestial-bodies-detection/pull/74
+* https://github.com/inspirezonetech/TeachMePythonLikeIm5/pull/33
+* https://github.com/SuperFola/DoNotSend/pull/11
+* https://github.com/Hacksbr/resume/pull/7
+
+##### Blog Posts
+
+* [Coming soon]
