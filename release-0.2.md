@@ -1194,13 +1194,13 @@ When you have completed all the requirements above, please add a section below f
 
 #### [rjayroso](https://github.com/rjayroso) - Royce Ayroso-Ong
 ##### Issues
-1. https://github.com/Xx-Ashutosh-xX/SongBird/issues/3)
-2. https://github.com/shrpereira/coviewer_flutter/issues/14)
+1. https://github.com/Xx-Ashutosh-xX/SongBird/issues/3
+2. https://github.com/shrpereira/coviewer_flutter/issues/14
 3. Coming Soon
 4. Coming Soon
 ##### Pull Requests
-1. https://github.com/Xx-Ashutosh-xX/SongBird/pull/6)
-2. https://github.com/shrpereira/coviewer_flutter/pull/15)
+1. https://github.com/Xx-Ashutosh-xX/SongBird/pull/6
+2. https://github.com/shrpereira/coviewer_flutter/pull/15
 3. Coming Soon
 4. Coming Soon
 ##### Blog Posts
