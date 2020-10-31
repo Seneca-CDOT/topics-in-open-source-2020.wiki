@@ -1311,4 +1311,9 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 
-* [Coming soon]
+* https://dev.to/henryzerocool/real-world-opensource-collaboration-1l9e
+* https://dev.to/henryzerocool/hacktoberfest-second-attempt-i6p
+* https://dev.to/henryzerocool/hacktoberfest-third-attempt-1m0a
+* https://dev.to/henryzerocool/most-challenging-attempt-so-far-hacktoberfest-23p7
+
+***
