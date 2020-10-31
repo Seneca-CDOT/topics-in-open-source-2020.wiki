@@ -652,18 +652,22 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/AlexanderLapygin/dags/issues/6
 2. https://github.com/ryzbaka/PyLot/issues/7
 3. https://github.com/AggRag/UMusic/issues/1
+4. https://github.com/sButtons/sbuttons/issues/1013
 
 ##### Pull Requests
 
 1. https://github.com/AlexanderLapygin/dags/pull/22
 2. https://github.com/ryzbaka/PyLot/pull/10
 3. https://github.com/AggRag/UMusic/pull/2
+4. https://github.com/sButtons/sbuttons/pull/1031
 
 ##### Blog Posts
 
 1. https://matthew-k-stewardson.blogspot.com/2020/10/week-4-pr1.html
 2. https://matthew-k-stewardson.blogspot.com/2020/10/week-5-pr2.html
 3. https://matthew-k-stewardson.blogspot.com/2020/10/week-6-pr3.html
+4. https://matthew-k-stewardson.blogspot.com/2020/10/week-6-pr-4.html
+5. (Working on it)
 
 ***
 #### [Niaz-Ul-Haque](https://github.com/Niaz-Ul-Haque) - Mohammed Niaz Ul Haque
