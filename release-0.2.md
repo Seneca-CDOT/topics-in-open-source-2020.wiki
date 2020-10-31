@@ -477,14 +477,15 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/BetaPundit/Yoga-Guru/issues/8
 2. https://github.com/BetaPundit/Yoga-Guru/issues/10
 3. https://github.com/akshansh2000/learn_ar_flutter/issues/3
-4. Coming Soon
+4. https://github.com/MARCOSM-MARTINS/NASA_PICTURE_OF_THE_DAY/issues/1
 
 ##### Pull Requests
 
 1. https://github.com/BetaPundit/Yoga-Guru/pull/9
 2. https://github.com/BetaPundit/Yoga-Guru/pull/13
 3. https://github.com/akshansh2000/learn_ar_flutter/pull/16
-4. Coming Soon
+4. https://github.com/MARCOSM-MARTINS/NASA_PICTURE_OF_THE_DAY/pull/5
+
 
 ##### Blog Posts
 
