@@ -1,0 +1,66 @@
+# Release 0.3
+
+## Due Date
+
+Wednesday November 18 by midnight
+
+## Overview
+
+In Release 0.1 and the initial Labs, you were asked to become familiar working on an open source project on GitHub. This included working with git, filling issues, creating pull requests, receiving and conducting code reviews, etc.
+
+In Release 0.2, you were asked to take what you'd learned in 0.1, and start to expand your abilities, working on 4 pull requests in various open source projects. These pull requests were due weekly, which didn't give much time to work on larger tasks.
+
+For your 0.3 release, you are asked to continue your progression.
+
+## Requirements
+
+For 0.3 you will work on two new PRs:
+
+First, you are asked to work on a larger issue in an existing open source project (i.e., a project external to the course).
+
+Second, you are asked to contribute to an open source project run by your peers (i.e., the Telescope project, internal to the course).
+
+### External Project Contribution
+
+Create 1 PR in an external open source project on GitHub. This PR must be a bit larger than anything you did for 0.2 (i.e., continue your progression).  As a result, this can't be a 1-line fix or typo correction. If you are unsure about the scope of your PR, speak to your professor.
+
+For your external project PR, I suggest you consider working on a repository/project that you've already worked on in the past and have setup on your machine. If you want to work on something new, that's fine too. Just leave yourself enough time to get it setup and learn the code.
+
+The external PR does not need to be merged by the deadline to be counted.
+
+### Internal Project Contribution
+
+Create 1 PR to fix an Issue in the [Telescope project](https://github.com/Seneca-CDOT/telescope).  You are not limited to the existing Issues, and can file new ones, or have someone in the Telescope community suggest/file one for you.  Discuss your ideas in the [#telescope Slack channel](https://seneca-open-source.slack.com/archives/CS5DGCAE5).
+
+With 50+ other students all working in the same project, you'll have to work together to break things down into small enough pieces, so everyone can collaborate on the same code. Make sure you work with other people, and don't try to do things alone.
+
+Your internal project PR must be merged to count, so if you don't work with the community, you'll be unlikely to get your work merged. Communication is key, in Issues and on Slack.
+
+### Blog Posts
+
+Write blog posts about these two PRs (i.e., 1-per PR) discussing what you did, the process by which you did it, and what you learned as you went.  Try to show how you are measuring your progress from 0.2 with these PRs, and how successful you were.
+
+## Submission
+
+Add your information and links below:
+
+***
+
+#### [GitHubUserName](https://github.com/GitHubUserName) - Student Name
+
+##### Issues
+
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/hacktoberfest-week-one
+1. https://student.blog.com/hacktoberfest-week-two
+
+***
