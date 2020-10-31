@@ -451,7 +451,7 @@ When you have completed all the requirements above, please add a section below f
 3. https://github.com/Tithibots/tithif/issues/1
    and
    https://github.com/Tithibots/tithiwa/issues/51
-4. Coming Soon
+4. https://github.com/Tithibots/tithiwa/issues/60
 
 ##### Pull Requests
 
@@ -460,7 +460,7 @@ When you have completed all the requirements above, please add a section below f
 3. https://github.com/Tithibots/tithif/pull/3
    and
    https://github.com/Tithibots/tithiwa/pull/65
-4. Coming Soon
+4. https://github.com/Tithibots/tithiwa/pull/69
 
 ##### Blog Posts
 
