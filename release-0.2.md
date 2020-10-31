@@ -1207,7 +1207,7 @@ When you have completed all the requirements above, please add a section below f
 ##### Blog Posts
 1. https://roycedev.medium.com/my-first-hacktoberfest-entry-af193531d470
 2. https://roycedev.medium.com/designing-with-flutter-717da699d6fb
-3. Coming Soon
+3. https://roycedev.medium.com/coding-with-style-3f4334b46db3
 4. Coming Soon
 ***
 
