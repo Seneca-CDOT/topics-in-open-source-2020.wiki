@@ -827,7 +827,8 @@ When you have completed all the requirements above, please add a section below f
 1. https://x7z.net/release0-2
 1. https://x7z.net/release0-2-2
 1. https://x7z.net/release0-2-3
-1. Updating
+1. https://x7z.net/release0-2-4
+1. https://x7z.net/release0-2-final
 
 
 ***
