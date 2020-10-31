@@ -492,7 +492,8 @@ When you have completed all the requirements above, please add a section below f
 1. [Hacktoberfest 1: Baby Steps - Adding a command on a README.md](https://nesabyte.wordpress.com/2020/10/10/hacktoberfest-1-0-baby-steps-adding-a-command-on-a-readme-md/)
 2. [Hacktoberfest 2: Dart - Adding a FloatingActionButton](https://nesabyte.wordpress.com/2020/10/14/hacktoberfest-2-0-dart-adding-camera-switch-button/)
 3. [Hacktoberfest 3: Dart - Adding a ThemeData](https://nesabyte.wordpress.com/2020/10/27/hacktoberfest-3-0-dart-adding-a-themedata/)
-4. Coming Soon
+4. [Hacktoberfest 4: Dart – Created a theme and improved the look of the app](https://nesabyte.wordpress.com/2020/10/31/hacktoberfest-4-dart-created-a-theme-and-improved-the-look-of-the-app/)
+5. Coming Soon
 
 ***
 
