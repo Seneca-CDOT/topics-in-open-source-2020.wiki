@@ -17,7 +17,7 @@ This lab will help you practice the following:
 
 ## Step 1: Fork, Clone, and Set Up Telescope
 
-Begin by forking and cloning the [Telescope](https://github.com/Seneca-CDOT/telescope) repo.  Next, read the [CONTRIBUTING guide](https://github.com/Seneca-CDOT/telescope/blob/master/docs/CONTRIBUTING.md] and the [Environment Setup guide](https://github.com/Seneca-CDOT/telescope/blob/master/docs/environment-setup.md).
+Begin by forking and cloning the [Telescope repo](https://github.com/Seneca-CDOT/telescope).  Next, read the [CONTRIBUTING guide](https://github.com/Seneca-CDOT/telescope/blob/master/docs/CONTRIBUTING.md) and the [Environment Setup guide](https://github.com/Seneca-CDOT/telescope/blob/master/docs/environment-setup.md).
 
 Follow these instructions carefully to get Telescope running on your local computer.  Getting everything setup may take some time, but don't give up!  You will likely have questions, and can use the [#telescope Slack channel](https://seneca-open-source.slack.com/archives/CS5DGCAE5) to ask for help or discuss the project.  Remember, real-world software isn't necessarily easy to develop and deploy, and you need to build some experience *not* giving up when it seems hard.  You can do this!  Every line of code in Telescope was written by a former Seneca student.
 
