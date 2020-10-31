@@ -1261,7 +1261,7 @@ When you have completed all the requirements above, please add a section below f
 4. https://github.com/EvgenyKashin/stylegan2-distillation/pull/8
 ##### Blog Posts
 1. https://moho472.medium.com/release-0-2-my-first-big-contribution-867578a0b5a4
-2. [Coming Real Soon]
+2. https://moho472.medium.com/release-0-2-fixing-my-own-mistake-799f53447b0e
 3. [Coming Real Soon]
 4. https://moho472.medium.com/release-0-2-depreciation-for-days-66b7f0527534
 
