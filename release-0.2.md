@@ -1196,12 +1196,12 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 1. https://github.com/Xx-Ashutosh-xX/SongBird/issues/3
 2. https://github.com/shrpereira/coviewer_flutter/issues/14
-3. Coming Soon
+3. https://github.com/dnajs/dna.js/issues/107
 4. Coming Soon
 ##### Pull Requests
 1. https://github.com/Xx-Ashutosh-xX/SongBird/pull/6
 2. https://github.com/shrpereira/coviewer_flutter/pull/15
-3. Coming Soon
+3. https://github.com/dnajs/dna.js/pull/108
 4. Coming Soon
 ##### Blog Posts
 1. https://roycedev.medium.com/my-first-hacktoberfest-entry-af193531d470
