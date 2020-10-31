@@ -467,7 +467,8 @@ When you have completed all the requirements above, please add a section below f
 1. https://plamenvelkovtech.blogspot.com/2020/10/release-021-entry-into-open-source.html
 2. https://plamenvelkovtech.blogspot.com/2020/10/release-022-entering-anothervirtual.html
 3. https://plamenvelkovtech.blogspot.com/2020/10/release-023-avoiding-boring-people-with.html
-4. Coming Soon
+4. https://plamenvelkovtech.blogspot.com/2020/10/release-024-more-pythonic-automation.html
+5. In Progress
 
 ***
 
