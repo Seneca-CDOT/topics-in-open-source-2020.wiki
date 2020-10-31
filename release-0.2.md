@@ -502,14 +502,14 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/dpkp/kafka-python/issues/2125
 2. https://github.com/sanijalal/random-dessert-generator/issues/24
 3. https://github.com/tripathi-abhishek/screen-recorder/issues/1
-4. 
+4. https://github.com/houseofgeeks/hg/issues/197
 
 ##### Pull Requests
 
 1. https://github.com/dpkp/kafka-python/pull/2138
 2. https://github.com/sanijalal/random-dessert-generator/pull/25
 3. https://github.com/tripathi-abhishek/screen-recorder/pull/2
-4. 
+4. https://github.com/houseofgeeks/hg/pull/201
 
 ##### Blog Posts
 
