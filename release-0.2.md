@@ -309,7 +309,7 @@ When you have completed all the requirements above, please add a section below f
 
 0. https://sostellajung.blogspot.com/2020/10/exploring-to-open-source-world.html
 1. https://sostellajung.blogspot.com/2020/10/hactoberfest-is-very-competitive.html
-2. https://sostellajung.blogspot.com/2020/10/setting-coding-standard-for-javascript.html
+2~3. https://sostellajung.blogspot.com/2020/10/setting-coding-standard-for-javascript.html
 4. https://sostellajung.blogspot.com/2020/10/getting-more-difficult.html
 
 ***
