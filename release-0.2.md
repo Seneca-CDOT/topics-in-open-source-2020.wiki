@@ -468,7 +468,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://plamenvelkovtech.blogspot.com/2020/10/release-022-entering-anothervirtual.html
 3. https://plamenvelkovtech.blogspot.com/2020/10/release-023-avoiding-boring-people-with.html
 4. https://plamenvelkovtech.blogspot.com/2020/10/release-024-more-pythonic-automation.html
-5. In Progress
+5. https://plamenvelkovtech.blogspot.com/2020/10/season-1-hacktoberfest-recap.html
 
 ***
 
