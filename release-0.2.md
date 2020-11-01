@@ -1135,7 +1135,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://muskanshinh.wordpress.com/2020/10/30/hacktoberfest-0-2-2-covid/
 3. https://muskanshinh.wordpress.com/2020/10/30/hacktoberfest-0-2-3-dsa/
 4. https://muskanshinh.wordpress.com/2020/11/01/hacktoberfest-0-2-4-read-a-book/
-5. ...
+5. https://muskanshinh.wordpress.com/2020/11/01/hacktoberfest-0-2-recap/
 
 ***
 
