@@ -1219,17 +1219,17 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/Xx-Ashutosh-xX/SongBird/issues/3
 2. https://github.com/shrpereira/coviewer_flutter/issues/14
 3. https://github.com/dnajs/dna.js/issues/107
-4. Coming Soon
+4. https://github.com/flashreads/blogs/issues/87
 ##### Pull Requests
 1. https://github.com/Xx-Ashutosh-xX/SongBird/pull/6
 2. https://github.com/shrpereira/coviewer_flutter/pull/15
 3. https://github.com/dnajs/dna.js/pull/108
-4. Coming Soon
+4. https://github.com/flashreads/blogs/pull/92
 ##### Blog Posts
 1. https://roycedev.medium.com/my-first-hacktoberfest-entry-af193531d470
 2. https://roycedev.medium.com/designing-with-flutter-717da699d6fb
 3. https://roycedev.medium.com/coding-with-style-3f4334b46db3
-4. Coming Soon
+4. https://roycedev.medium.com/a-return-to-argparse-6ec0a7a0259c
 ***
 
 #### [phast184](https://github.com/phast184) - Thanh Tien Phat Nguyen
