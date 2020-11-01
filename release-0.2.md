@@ -1008,21 +1008,22 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/abhishekpatel946/PassManager-pyScript/issues/3
 2. https://github.com/interledger-rs/interledger-rs/issues/158
 3. https://github.com/EricTurf/hacktober-new-tab/issues/9
-4. Coming Soon
+4. https://github.com/EricTurf/hacktober-new-tab/issues/6
 
 ##### Pull Requests
 
 1. https://github.com/abhishekpatel946/PassManager-pyScript/pull/4
 2. https://github.com/interledger-rs/interledger-rs/pull/655
 3. https://github.com/EricTurf/hacktober-new-tab/pull/10
-4. Coming Soon
+4. https://github.com/EricTurf/hacktober-new-tab/pull/11
 
 ##### Blog Posts
 
 1. https://palak-chawla.blogspot.com/2020/10/release-02-pr-1.html
 2. https://palak-chawla.blogspot.com/2020/10/release-02-pr-2.html
 3. https://palak-chawla.blogspot.com/2020/10/release-02-pr-3.html
-4. Coming Soon
+4. https://palak-chawla.blogspot.com/2020/10/release-02-pr-4.html
+5. https://palak-chawla.blogspot.com/2020/10/release-02-journey-final-stone.html
 
 ***
 
