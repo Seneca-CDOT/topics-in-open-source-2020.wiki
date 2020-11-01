@@ -684,16 +684,23 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://github.com/kelumsampath/health_assistant_client/issues/2
 2. https://github.com/shkaushal/Manage-Expenses/issues/1
+3. https://github.com/aloks98/unisys-backend/issues/1
+4. https://github.com/Tisn/tisn.app/issues/232
 
 ##### Pull Requests
 
 1. https://github.com/kelumsampath/health_assistant_client/pull/3
 2. https://github.com/shkaushal/Manage-Expenses/pull/3
+3. https://github.com/aloks98/unisys-backend/pull/5
+4. https://github.com/Tisn/tisn.app/pull/368
 
 ##### Blog Posts
 
 1. https://dev.to/niazulhaque/late-start-to-hacktober-life-updates-kdramas-new-fun-2gp8
-2. TBD
+2. https://dev.to/niazulhaque/delayed-post-2nd-pr-new-stuff-hacktober-fun-doctors-not-fun-cce
+3. https://dev.to/niazulhaque/3rd-pr-study-week-but-late-posting-2nd-last-work-of-hacktober-exam-week-is-done-3b2g
+4. https://dev.to/niazulhaque/the-last-pr-the-fourth-pr-study-week-done-studying-restarts-heavy-weeks-incoming-3m3a
+5. TBD in few hrs
 
 ***
 
