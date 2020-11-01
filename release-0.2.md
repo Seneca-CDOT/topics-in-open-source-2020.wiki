@@ -559,21 +559,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/rico-projects/rico/issues/169
 2. https://github.com/Harvesthru-Inc/Harvesthru-Web/issues/30
 3. https://github.com/emberjs/ember.js/issues/18060
-4. Coming Soon
+4. https://github.com/grommet/grommet/issues/4651
 
 ##### Pull Requests
 
 1. https://github.com/rico-projects/rico/pull/171
 2. https://github.com/Harvesthru-Inc/Harvesthru-Web/pull/42
 3. https://github.com/emberjs/ember.js/pull/19229
-4. Coming Soon
+4. [PR-1](https://github.com/grommet/grommet/pull/4685), [PR-2](https://github.com/grommet/grommet/pull/4687), [PR-3](https://github.com/grommet/grommet/pull/4688), [PR-4](https://github.com/grommet/grommet/pull/4689)
 
 ##### Blog Posts
 
 1. https://medium.com/@safrin2/first-pr-to-real-world-c8663e6ec2fa
 2. https://medium.com/@safrin2/first-time-fixing-bug-in-others-repo-a228fcebd17a
 3. https://medium.com/@safrin2/contribution-in-ember-60f3766f3970
-4. Coming Soon
+4. https://safrin2.medium.com/thank-you-hactoberfest-92506b798193
 
 ***
 #### [PedroFonsecaDEV](https://github.com/PedroFonsecaDEV) - Pedro Antonio Fonseca Ferreira
