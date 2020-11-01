@@ -201,21 +201,21 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/sabesansathananthan/React-GitHub-Resume/issues/1
 2. https://github.com/avinashkranjan/Amazing-Python-Scripts/issues/126
 3. https://github.com/dmodena/polyglot-registration/issues/13
-4. To be updated
+4. https://github.com/ayaqdop/frontend/issues/10
 
 #### Pull Requests
 
 1. https://github.com/sabesansathananthan/React-GitHub-Resume/pull/12
 2. https://github.com/avinashkranjan/Amazing-Python-Scripts/pull/127
 3. https://github.com/dmodena/polyglot-registration/pull/28
-4. To be updated
+4. https://github.com/ayaqdop/frontend/pull/18
 
 #### Blog Posts
 
 1. https://dev.to/hyperthd/hacktoberfest-pr-1-a-pr-almost-as-simple-as-typing-hello-world-1ijc
 2. https://dev.to/hyperthd/release-0-2-part-2-just-a-little-bit-more-1531
 3. https://dev.to/hyperthd/release-0-2-part-3-when-asking-to-work-on-an-issue-is-not-enough-1m8o
-4. To be updated
+4. https://dev.to/hyperthd/release-0-2-part-4-a-disappointing-end-to-an-otherwise-interesting-month-3lh9
 
 
 ***
