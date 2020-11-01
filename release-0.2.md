@@ -757,18 +757,22 @@ When you have completed all the requirements above, please add a section below f
 1. https://github.com/Auto-DL/Generator/issues/25
 2. https://github.com/uzair-ashraf/genshin-impact-wish-simulator/issues/8
 3. https://github.com/salyadav/gundoosmean-client/issues/21
+4. https://github.com/Seniru/pewpew/issues/18
 
 ##### Pull Requests
 
 1. https://github.com/Auto-DL/Generator/pull/26
 2. https://github.com/uzair-ashraf/genshin-impact-wish-simulator/pull/9
 3. https://github.com/salyadav/gundoosmean-client/pull/24
+4. https://github.com/Seniru/pewpew/pull/20
 
 ##### Blog Posts
 
 1. https://osdnathanp.wordpress.com/2020/10/12/release-0-2-pull-request-1/
 2. https://osdnathanp.wordpress.com/2020/10/18/release-0-2-pull-request-2/
 3. https://osdnathanp.wordpress.com/2020/10/25/release-0-2-pull-request-3/
+4. https://osdnathanp.wordpress.com/2020/10/31/release-0-2-pull-request-4/
+5. https://osdnathanp.wordpress.com/2020/10/31/release-0-2-recap/
 
 ***
 ***
