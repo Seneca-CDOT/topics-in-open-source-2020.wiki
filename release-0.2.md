@@ -1354,3 +1354,28 @@ When you have completed all the requirements above, please add a section below f
 
 ##### Blog Posts
 *https://dev.to/bpan2/how-a-good-for-first-programming-issue-becomes-a-design-issue-1b2c
+
+***
+##### [rubyAnneB](https://github.com/rubyAnneB) **- Ruby Anne Bautista**
+
+##### **Issues**
+
+- [https://github.com/rico-projects/rico/issues/84](https://github.com/rico-projects/rico/issues/84)
+- [https://github.com/OpenRefine/OpenRefine/issues/3291](https://github.com/OpenRefine/OpenRefine/issues/3291)
+- [https://github.com/anshulhub/Car-Game/issues/3](https://github.com/anshulhub/Car-Game/issues/3)
+- [https://github.com/MitchellTFord/Fitness-Tracker/issues/30](https://github.com/MitchellTFord/Fitness-Tracker/issues/30)
+
+##### **Pull Requests**
+
+1. [https://github.com/rico-projects/rico/pull/172](https://github.com/rico-projects/rico/pull/172)
+2. [https://github.com/OpenRefine/OpenRefine/pull/3294](https://github.com/OpenRefine/OpenRefine/pull/3294)
+3. [https://github.com/anshulhub/Car-Game/pull/7](https://github.com/anshulhub/Car-Game/pull/7)
+4. [https://github.com/MitchellTFord/Fitness-Tracker/pull/32](https://github.com/MitchellTFord/Fitness-Tracker/pull/32)
+
+##### **Blog Posts**
+
+1. [https://rabautista.medium.com/first-foray-into-contributing-2eaca7cd47c7](https://rabautista.medium.com/first-foray-into-contributing-2eaca7cd47c7)
+2. [https://rabautista.medium.com/the-bullet-i-bit-7078fc10b29d](https://rabautista.medium.com/the-bullet-i-bit-7078fc10b29d)
+3. [https://rabautista.medium.com/back-to-android-4819403e0704](https://rabautista.medium.com/back-to-android-4819403e0704)
+4. [https://medium.com/@rabautista/cars-and-python-940fbb433651](https://medium.com/@rabautista/cars-and-python-940fbb433651)
+5. [https://medium.com/@rabautista/reflecting-on-the-month-a352afc23aae](https://medium.com/@rabautista/reflecting-on-the-month-a352afc23aae)
