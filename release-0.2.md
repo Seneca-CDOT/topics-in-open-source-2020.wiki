@@ -1304,6 +1304,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. https://dev.to/slaterslater/contributing-to-a-rpg-with-csv-1moj
 2. https://dev.to/slaterslater/adding-form-validation-to-eztrackr-435
+3. https://dev.to/slaterslater/using-numpy-to-build-wav-files-1ga6
 
 ***
 #### [badalsarkar](https://github.com/badalsarkar) - Badal Sarkar
