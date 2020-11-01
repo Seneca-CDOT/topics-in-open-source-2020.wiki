@@ -1059,22 +1059,21 @@ When you have completed all the requirements above, please add a section below f
 * https://github.com/FOSS-UCSC/FOSSALGO/issues/486
 * https://github.com/OwenGranot/svelte-calender/issues/12
 * https://github.com/redxzeta/Awesome-Adoption/issues/10
-* To be added
+* https://github.com/callbacc/Artistify/issues/110 and https://github.com/callbacc/Artistify/issues/105
 
 ##### Pull Requests
 
 1. https://github.com/FOSS-UCSC/FOSSALGO/pull/512
 2. https://github.com/OwenGranot/svelte-calender/pull/15
 3. https://github.com/redxzeta/Awesome-Adoption/pull/14
-4. To be added
+4. https://github.com/callbacc/Artistify/pull/112 and https://github.com/callbacc/Artistify/pull/114
 
 ##### Blog Posts
 
 1. https://weihuangosd.blogspot.com/2020/10/hacktoberfest-1.html
 2. https://weihuangosd.blogspot.com/2020/10/hacktoberfest-2.html
 3. https://weihuangosd.blogspot.com/2020/10/hacktoberfest-3.html
-4. To be added
-
+4. https://weihuangosd.blogspot.com/2020/10/hacktoberfest-final.html
 ***
 
 #### [Jasper-Mui](https://github.com/Jasper-Mui) - Jasper Mui
