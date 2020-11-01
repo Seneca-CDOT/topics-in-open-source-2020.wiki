@@ -1230,6 +1230,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://roycedev.medium.com/designing-with-flutter-717da699d6fb
 3. https://roycedev.medium.com/coding-with-style-3f4334b46db3
 4. https://roycedev.medium.com/a-return-to-argparse-6ec0a7a0259c
+5. https://roycedev.medium.com/hacktoberfest-2020-recap-34dadebb0a16
 ***
 
 #### [phast184](https://github.com/phast184) - Thanh Tien Phat Nguyen
