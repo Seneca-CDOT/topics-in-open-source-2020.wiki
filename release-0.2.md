@@ -1007,7 +1007,7 @@ When you have completed all the requirements above, please add a section below f
 1. https://dev.to/isabellaliu77/release-0-2-1-first-pr-for-hacktoberfest-4ac6
 1. https://dev.to/isabellaliu77/2nd-pr-for-hacktoberfest-regexp-in-golang-4jip
 1. https://dev.to/isabellaliu77/release-0-2-3-3f6m
-1. To be updated
+1. https://dev.to/isabellaliu77/i-did-not-make-a-good-end-for-release-0-2-5fme
 
 ***
 
