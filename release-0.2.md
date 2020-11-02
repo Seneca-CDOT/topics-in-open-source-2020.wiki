@@ -945,21 +945,21 @@ When you have completed all the requirements above, please add a section below f
 1. [https://github.com/LukasJoswiak/etch/issues/10](https://github.com/LukasJoswiak/etch/issues/10)
 2. [https://github.com/jamesmawm/golang-user-microservice/issues/17](https://github.com/jamesmawm/golang-user-microservice/issues/17)
 3. [https://github.com/photoprism/photoprism/issues/514](https://github.com/photoprism/photoprism/issues/514)
-4. Coming soon
+4. [https://github.com/JIITODC/jiitodc.github.io/issues/86#event-3923513143](https://github.com/JIITODC/jiitodc.github.io/issues/86#event-3923513143)
 
 ##### Pull Requests
 
 1. [https://github.com/LukasJoswiak/etch/pull/11](https://github.com/LukasJoswiak/etch/pull/11)
 2. [https://github.com/jamesmawm/golang-user-microservice/pull/18](https://github.com/jamesmawm/golang-user-microservice/pull/18)
 3. [https://github.com/photoprism/photoprism/pull/569](https://github.com/photoprism/photoprism/pull/569)
-4. Coming soon
+4. [https://github.com/JIITODC/jiitodc.github.io/pull/88](https://github.com/JIITODC/jiitodc.github.io/pull/88)
 
 ##### Blog Posts
 
 1. https://dev.to/yzwdroid/hacktoberfest-week-1-2j43
 2. https://dev.to/yzwdroid/release-0-2-hn9
 3. https://dev.to/yzwdroid/release-2-0-translation-38cb
-4. Coming soon
+4. https://dev.to/yzwdroid/release-2-0-pr4-16e7
 
 ***
 #### [zg3d](https://github.com/zg3d) - Devansh Shah
