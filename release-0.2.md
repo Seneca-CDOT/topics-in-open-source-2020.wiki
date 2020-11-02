@@ -993,15 +993,14 @@ When you have completed all the requirements above, please add a section below f
 1. [https://github.com/codethesaurus/codethesaur.us/issues/60](https://github.com/codethesaurus/codethesaur.us/issues/60)
 1. [https://github.com/konveyor/move2kube-api/issues/27](https://github.com/konveyor/move2kube-api/issues/27)
 1. [https://github.com/consolelancer/portfolio-shala/issues/3](https://github.com/consolelancer/portfolio-shala/issues/3)
-1. To be updated
+1. [https://github.com/inlets/inletsctl/issues/81](https://github.com/inlets/inletsctl/issues/81)
 
 ##### Pull Requests
 
 1. [https://github.com/codethesaurus/codethesaur.us/pull/63](https://github.com/codethesaurus/codethesaur.us/pull/63)
 1. [https://github.com/konveyor/move2kube-api/pull/30](https://github.com/konveyor/move2kube-api/pull/30)
 1. [https://github.com/consolelancer/portfolio-shala/pull/11](https://github.com/consolelancer/portfolio-shala/pull/11)
-1. To be updated
-
+1. [https://github.com/inlets/inletsctl/pull/82](https://github.com/inlets/inletsctl/pull/82)
 ##### Blog Posts
 
 1. https://dev.to/isabellaliu77/release-0-2-1-first-pr-for-hacktoberfest-4ac6
