@@ -701,7 +701,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://dev.to/niazulhaque/delayed-post-2nd-pr-new-stuff-hacktober-fun-doctors-not-fun-cce
 3. https://dev.to/niazulhaque/3rd-pr-study-week-but-late-posting-2nd-last-work-of-hacktober-exam-week-is-done-3b2g
 4. https://dev.to/niazulhaque/the-last-pr-the-fourth-pr-study-week-done-studying-restarts-heavy-weeks-incoming-3m3a
-5. TBD in few hrs
+5. https://dev.to/niazulhaque/officially-done-with-hacktober-looking-forward-to-what-future-has-hyped-af-52dd
 
 ***
 
