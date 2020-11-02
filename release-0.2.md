@@ -967,23 +967,21 @@ When you have completed all the requirements above, please add a section below f
 ##### Issues
 
 1. [https://github.com/utkarshpant/telemetry/issues/6](https://github.com/utkarshpant/telemetry/issues/6)
-1. [https://github.com/crimson-med/react-prisma2-graphql-boilerplate/issues/2](https://github.com/crimson-med/react-prisma2-graphql-boilerplate/issues/2)
-1. To be updated
-1. To be updated
+2. [https://github.com/Seneca-CDOT/telescope/issues/489)](https://github.com/Seneca-CDOT/telescope/issues/489))
+
 
 ##### Pull Requests
 
 1. [https://github.com/utkarshpant/telemetry/pull/7](https://github.com/utkarshpant/telemetry/pull/7)
-1. To be updated
-1. To be updated
-1. To be updated
+2. [https://github.com/Seneca-CDOT/telescope/pull/1254](https://github.com/Seneca-CDOT/telescope/pull/1254)
+
 
 ##### Blog Posts
 
 1. [https://dev.to/zg3d/first-week-of-hacktoberfest-596e](https://dev.to/zg3d/first-week-of-hacktoberfest-596e)
-1. To be updated
-1. To be updated
-1. To be updated
+2. [https://dev.to/zg3d/telescope-my-first-contribution-19en](https://dev.to/zg3d/telescope-my-first-contribution-19en)
+3. To be updated
+
 
 ***
 
