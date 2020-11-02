@@ -64,3 +64,21 @@ Add your information and links below:
 1. https://student.blog.com/hacktoberfest-week-two
 
 ***
+#### [chawlapalak](https://github.com/chawlapalak) - Palak Chawla
+
+##### Issues
+
+1. Coming soon
+2. Coming soon
+
+##### Pull Requests
+
+1. Coming soon
+2. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
