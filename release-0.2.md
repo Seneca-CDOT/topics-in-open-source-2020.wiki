@@ -418,6 +418,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://1jz.tech.blog/2020/10/16/another-contribution-to-my-favourite-project/
 3. https://1jz.tech.blog/2020/10/30/contributing-to-big-projects/
 4. https://1jz.tech.blog/2020/10/30/back-to-comfy-small-projects/
+5. [Wrap Up](https://1jz.tech.blog/2020/11/01/wrapping-up-hacktoberfest/)
 
 ***
 
