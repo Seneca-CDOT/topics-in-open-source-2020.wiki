@@ -980,7 +980,7 @@ When you have completed all the requirements above, please add a section below f
 
 1. [https://dev.to/zg3d/first-week-of-hacktoberfest-596e](https://dev.to/zg3d/first-week-of-hacktoberfest-596e)
 2. [https://dev.to/zg3d/telescope-my-first-contribution-19en](https://dev.to/zg3d/telescope-my-first-contribution-19en)
-3. To be updated
+3. [https://dev.to/zg3d/the-month-of-october-2020-2j99](https://dev.to/zg3d/the-month-of-october-2020-2j99)
 
 
 ***
