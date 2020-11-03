@@ -1191,14 +1191,14 @@ When you have completed all the requirements above, please add a section below f
 1. [PR1.1](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/pull/2095) & [PR1.2](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/pull/2098)
 2. https://github.com/aherd2985/UtilityBelt/pull/69
 3. [PR3.1](https://github.com/dragonfruitnetwork/Dragon6-API/pull/121), [PR3.2](https://github.com/dragonfruitnetwork/Dragon6-API/pull/123), [PR3.3](https://github.com/dragonfruitnetwork/Dragon6-API/pull/125)
-4. https://github.com/bjorno43/NMS-Advanced-Modding-Station/pull/6 (ongoing)
+4. https://github.com/bjorno43/NMS-Advanced-Modding-Station/pull/6
 
 ##### Blog Posts
 
 1. https://www.abuzayed.ca/my-blog/osd600/2020/10/13/my-first-prs-for-hactoberfest/
 2. https://www.abuzayed.ca/my-blog/osd600/2020/10/20/utilitybelt-console-api/
 3. https://www.abuzayed.ca/my-blog/osd600/2020/10/24/dragonfruit-six-rainbow-6-seige-api/
-4. Coming Soon
+4. https://www.abuzayed.ca/my-blog/osd600/2020/11/03/no-man-sky-api-final-pr-for-hacktoberfest/
 
 ***
 
