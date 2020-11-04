@@ -793,18 +793,21 @@ When you have completed all the requirements above, please add a section below f
 * https://github.com/kelumsampath/health_assistant_client/issues/7
 * https://github.com/mdolr/survol/issues/108
 * https://github.com/Seneca-CDOT/telescope/issues/1224
+* https://github.com/papercups-io/papercups/issues/327
 
 ##### Pull Requests
 
 1. https://github.com/kelumsampath/health_assistant_client/pull/8
 2. https://github.com/mdolr/survol/pull/145
 3. https://github.com/Seneca-CDOT/telescope/pull/1256
+4. https://github.com/papercups-io/papercups/pull/372
 
 ##### Blog Posts
 
 1. https://joelazwaros.blogspot.com/2020/10/i-fixed-typo.html
 2. https://joelazwaros.blogspot.com/2020/10/hacktoberfest-entry-no2.html
 3. https://joelazwaros.blogspot.com/2020/11/hack-vemberfest-pr-no-3.html
+4. https://joelazwaros.blogspot.com/2020/11/hackvember-fest-pr4-days-late-conclusion.html
 
 ***
 #### [klee214](https://github.com/klee214) - Kimin Lee
