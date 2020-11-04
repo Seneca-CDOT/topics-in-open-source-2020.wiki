@@ -113,7 +113,7 @@ When you have completed all the requirements above, please add your details to t
 |Example Name   | https://example.com/blog/1 | https://gist.github.com/username/f146e96581269a9002cc4b9a52ec3f4b |
 |Chris Pinkney | https://dev.to/chrispinkney/project-setup-madness-with-a-dash-of-pythonic-fun-5eeg | https://gist.github.com/chrispinkney/4bceb8483c34ad6d4c771201b5defe01 |
 |Khoi Nguyen Vu (Tony)   | https://tonyknvu.medium.com/i-feel-lucky-to-have-already-been-a-telescope-contributor-53fef46e1863 | https://gist.github.com/tonyvugithub/76b378d813867d18d7f8508892342b80 |
-|Michael Brackett | To be added | https://gist.github.com/MLJBrackett/93f7351d4778557197c420d80abe10c0 |
+|Michael Brackett | https://dev.to/mljbrackett/lab6-osd600-212d | https://gist.github.com/MLJBrackett/93f7351d4778557197c420d80abe10c0 |
 |Eunbee Kim | https://ekim105.wordpress.com/2020/11/03/docker-gist/| https://gist.github.com/eunbeek/2b94f6b8feb5c705f4613cfbd4c0f8ba |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/03/lab-6-getting-the-gist-of-telescope/ | https://gist.github.com/IcemanEtika/ac253f9588d639da42413a9408b5ec16 | 
 |Tim Roberts | https://dps909tddr.tech.blog/lab-6-setting-up-telescope/ | https://gist.github.com/TDDR/a23c4a71c70cc1aca7d4ca93d689b1bf |
