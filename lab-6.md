@@ -120,3 +120,4 @@ When you have completed all the requirements above, please add your details to t
 |Roger Yu | https://ryudeveloper.wordpress.com/2020/11/04/lab-6-gist/ | https://gist.github.com/rogercyyu/f27693b6fb71128adc8001374e4e105b |
 |Junyong Liu | https://jliu396.blogspot.com/2020/11/osd-600-lab-6.html | https://gist.github.com/tianlangwu/b5bc815ec97d0b979ab417b153bfa0cf |
 |Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/prepare-for-telescope-project-in-lab6.html | https://gist.github.com/lixiaoqity/512c0170962a3a4750c465c5594c3f93 |
+|Plamen Velkov | In Progress | https://gist.github.com/pyvelkov/f00868ae30f5e4d60799f1b530d247ea |
