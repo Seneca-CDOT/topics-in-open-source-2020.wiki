@@ -112,4 +112,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|--------------------------------------------------------------------|
 |Example Name   | https://example.com/blog/1 | https://gist.github.com/username/f146e96581269a9002cc4b9a52ec3f4b |
 |Chris Pinkney | https://dev.to/chrispinkney/project-setup-madness-with-a-dash-of-pythonic-fun-5eeg | https://gist.github.com/chrispinkney/4bceb8483c34ad6d4c771201b5defe01 |
-|Khoi Nguyen Vu (Tony)   | to be updated | https://gist.github.com/tonyvugithub/76b378d813867d18d7f8508892342b80 |
+|Khoi Nguyen Vu (Tony)   | https://tonyknvu.medium.com/i-feel-lucky-to-have-already-been-a-telescope-contributor-53fef46e1863 | https://gist.github.com/tonyvugithub/76b378d813867d18d7f8508892342b80 |
