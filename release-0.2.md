@@ -1391,3 +1391,22 @@ When you have completed all the requirements above, please add a section below f
 3. [https://rabautista.medium.com/back-to-android-4819403e0704](https://rabautista.medium.com/back-to-android-4819403e0704)
 4. [https://medium.com/@rabautista/cars-and-python-940fbb433651](https://medium.com/@rabautista/cars-and-python-940fbb433651)
 5. [https://medium.com/@rabautista/reflecting-on-the-month-a352afc23aae](https://medium.com/@rabautista/reflecting-on-the-month-a352afc23aae)
+
+##### [AbdulMAbdi](https://github.com/AbdulMAbdi) **- Abdul Abdi**
+
+##### **Issues**
+
+- [https://github.com/Py-Contributors/awesomeScripts/issues/285](https://github.com/Py-Contributors/awesomeScripts/issues/285)
+- [https://github.com/Py-Contributors/awesomeScripts/issues/328](https://github.com/Py-Contributors/awesomeScripts/issues/328)
+
+##### **Pull Requests**
+
+1. [https://github.com/Py-Contributors/awesomeScripts/pull/310](https://github.com/Py-Contributors/awesomeScripts/pull/310)
+2. [https://github.com/Py-Contributors/awesomeScripts/pull/340](https://github.com/Py-Contributors/awesomeScripts/pull/340)
+
+##### **Blog Posts**
+
+1. [https://abdulosd.blogspot.com/2020/10/hacktoberfest-pt1.html](https://abdulosd.blogspot.com/2020/10/hacktoberfest-pt1.html)
+2. [https://abdulosd.blogspot.com/2020/10/second-hacktoberfest-pr-making-some.html](https://abdulosd.blogspot.com/2020/10/second-hacktoberfest-pr-making-some.html)
+
+
