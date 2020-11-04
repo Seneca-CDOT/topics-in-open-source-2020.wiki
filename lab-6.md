@@ -119,4 +119,4 @@ When you have completed all the requirements above, please add your details to t
 |Tim Roberts | https://dps909tddr.tech.blog/lab-6-setting-up-telescope/ | https://gist.github.com/TDDR/a23c4a71c70cc1aca7d4ca93d689b1bf |
 |Roger Yu | https://ryudeveloper.wordpress.com/2020/11/04/lab-6-gist/ | https://gist.github.com/rogercyyu/f27693b6fb71128adc8001374e4e105b |
 |Junyong Liu | https://jliu396.blogspot.com/2020/11/osd-600-lab-6.html | https://gist.github.com/tianlangwu/b5bc815ec97d0b979ab417b153bfa0cf |
-|Leon Li | coming | https://gist.github.com/lixiaoqity/512c0170962a3a4750c465c5594c3f93 |
+|Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/prepare-for-telescope-project-in-lab6.html | https://gist.github.com/lixiaoqity/512c0170962a3a4750c465c5594c3f93 |
