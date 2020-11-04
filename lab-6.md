@@ -116,4 +116,4 @@ When you have completed all the requirements above, please add your details to t
 |Michael Brackett | To be added | https://gist.github.com/MLJBrackett/93f7351d4778557197c420d80abe10c0 |
 |Eunbee Kim | https://ekim105.wordpress.com/2020/11/03/docker-gist/| https://gist.github.com/eunbeek/2b94f6b8feb5c705f4613cfbd4c0f8ba |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/03/lab-6-getting-the-gist-of-telescope/ | https://gist.github.com/IcemanEtika/ac253f9588d639da42413a9408b5ec16 | 
-|Tim Roberts | https://dps909tddr.tech.blog/lab-6-setting-up-telescope/ | https://gist.github.com/TDDR/a23c4a71c70cc1aca7d4ca93d689b1bf#file-lab6-diff-L68 |
+|Tim Roberts | https://dps909tddr.tech.blog/lab-6-setting-up-telescope/ | https://gist.github.com/TDDR/a23c4a71c70cc1aca7d4ca93d689b1bf |
