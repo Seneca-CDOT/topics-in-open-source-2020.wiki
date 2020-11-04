@@ -1392,6 +1392,7 @@ When you have completed all the requirements above, please add a section below f
 4. [https://medium.com/@rabautista/cars-and-python-940fbb433651](https://medium.com/@rabautista/cars-and-python-940fbb433651)
 5. [https://medium.com/@rabautista/reflecting-on-the-month-a352afc23aae](https://medium.com/@rabautista/reflecting-on-the-month-a352afc23aae)
 
+***
 ##### [AbdulMAbdi](https://github.com/AbdulMAbdi) **- Abdul Abdi**
 
 ##### **Issues**
@@ -1408,5 +1409,6 @@ When you have completed all the requirements above, please add a section below f
 
 1. [https://abdulosd.blogspot.com/2020/10/hacktoberfest-pt1.html](https://abdulosd.blogspot.com/2020/10/hacktoberfest-pt1.html)
 2. [https://abdulosd.blogspot.com/2020/10/second-hacktoberfest-pr-making-some.html](https://abdulosd.blogspot.com/2020/10/second-hacktoberfest-pr-making-some.html)
+***
 
 
