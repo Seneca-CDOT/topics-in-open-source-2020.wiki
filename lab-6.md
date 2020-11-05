@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/05/telescope-setup-gist/ | https://gist.github.com/jossiey/a72111ede8abe3f1d3c7ba84ab1c4935 |
 | Nesa Bertanico | https://nesabyte.wordpress.com/2020/11/05/the-gist-of-it-all/| https://gist.github.com/NesaByte/2934437fe39ac65a8d25130679f2ec8c |
 | Mintae Kim | https://mintaedotblog.wordpress.com/2020/11/05/lab6-set-up-telescope-and-check-links-in-telescope-posts/ | https://gist.github.com/sonechca/8d7472a4047d57185500c53c5303e584 |
+| Joseph (Joey) Assal | TODO | https://gist.github.com/joey2031/b93ea732827f6caaf24cb78e4a9318be
