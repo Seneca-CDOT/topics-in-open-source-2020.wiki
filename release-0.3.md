@@ -82,7 +82,7 @@ Add your information and links below:
 2. Coming soon
 
 ***
-#### Jasper-Mui (https://github.com/Jasper-Mui) - Jasper Mui
+#### [Jasper-Mui](https://github.com/Jasper-Mui) - Jasper Mui
 
 ##### Issues
 
