@@ -122,3 +122,4 @@ When you have completed all the requirements above, please add your details to t
 |Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/prepare-for-telescope-project-in-lab6.html | https://gist.github.com/lixiaoqity/512c0170962a3a4750c465c5594c3f93 |
 |Plamen Velkov | In Progress | https://gist.github.com/pyvelkov/f00868ae30f5e4d60799f1b530d247ea |
 | Hyunji Lee | In Progress | https://gist.github.com/hyunjiLeeTech/89f4f8b97bdd66c1e814b0fb7dc3d9c0 |
+| Jie Yang | https://jyangblogs.wordpress.com/2020/11/05/telescope-setup-gist/ | https://gist.github.com/jossiey/a72111ede8abe3f1d3c7ba84ab1c4935 |
