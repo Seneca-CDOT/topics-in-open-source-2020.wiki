@@ -123,4 +123,4 @@ When you have completed all the requirements above, please add your details to t
 |Plamen Velkov | In Progress | https://gist.github.com/pyvelkov/f00868ae30f5e4d60799f1b530d247ea |
 | Hyunji Lee | In Progress | https://gist.github.com/hyunjiLeeTech/89f4f8b97bdd66c1e814b0fb7dc3d9c0 |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/05/telescope-setup-gist/ | https://gist.github.com/jossiey/a72111ede8abe3f1d3c7ba84ab1c4935 |
-| Nesa Bertanico | Incoming | https://gist.github.com/NesaByte/2934437fe39ac65a8d25130679f2ec8c |
+| Nesa Bertanico | https://nesabyte.wordpress.com/2020/11/05/the-gist-of-it-all/| https://gist.github.com/NesaByte/2934437fe39ac65a8d25130679f2ec8c |
