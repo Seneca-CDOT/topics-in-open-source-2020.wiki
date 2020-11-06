@@ -128,4 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/11/osd600-lab-6.html | https://gist.github.com/joey2031/b93ea732827f6caaf24cb78e4a9318be |
 | Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/11/week-7-lab-6-starting-with-telescope.html | https://gist.github.com/MSTEWARDSON/48d262110ee305f4772eabe3fea367b9|
 | Ekaterina Grinberg | https://egrinberg.medium.com/lab-6-dps909-11767c605e33 | https://gist.github.com/egrinberg/9869b73fb9afdf07c4abb92f0b41769a | 
-| Minh Huy Nguyen | Updating | https://gist.github.com/VietnameZe/67bacebe83c8972fb4b15adda785c7d3 | 
+| Minh Huy Nguyen | https://x7z.net/lab06 | https://gist.github.com/VietnameZe/67bacebe83c8972fb4b15adda785c7d3 | 
