@@ -121,7 +121,7 @@ When you have completed all the requirements above, please add your details to t
 |Junyong Liu | https://jliu396.blogspot.com/2020/11/osd-600-lab-6.html | https://gist.github.com/tianlangwu/b5bc815ec97d0b979ab417b153bfa0cf |
 |Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/prepare-for-telescope-project-in-lab6.html | https://gist.github.com/lixiaoqity/512c0170962a3a4750c465c5594c3f93 |
 |Plamen Velkov | In Progress | https://gist.github.com/pyvelkov/f00868ae30f5e4d60799f1b530d247ea |
-| Hyunji Lee | In Progress | https://gist.github.com/hyunjiLeeTech/89f4f8b97bdd66c1e814b0fb7dc3d9c0 |
+| Hyunji Lee | https://hyunjijanelee.blogspot.com/2020/11/lab6-add-argument-to-check-links-in.html | https://gist.github.com/hyunjiLeeTech/89f4f8b97bdd66c1e814b0fb7dc3d9c0 |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/05/telescope-setup-gist/ | https://gist.github.com/jossiey/a72111ede8abe3f1d3c7ba84ab1c4935 |
 | Nesa Bertanico | https://nesabyte.wordpress.com/2020/11/05/the-gist-of-it-all/| https://gist.github.com/NesaByte/2934437fe39ac65a8d25130679f2ec8c |
 | Mintae Kim | https://mintaedotblog.wordpress.com/2020/11/05/lab6-set-up-telescope-and-check-links-in-telescope-posts/ | https://gist.github.com/sonechca/8d7472a4047d57185500c53c5303e584 |
