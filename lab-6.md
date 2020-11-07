@@ -134,3 +134,4 @@ When you have completed all the requirements above, please add your details to t
 |Raymond Rambo | https://dev.to/fluentinstroll/lab-6-after-a-break-5dla | https://gist.github.com/fluentinstroll/5d0e4e40f614bae68a9ebff40e01c210 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps909-lab-6-no-gifs-just-here-to-post-diffs-2m2k | https://gist.github.com/HyperTHD/544b2900e612b5fbcd674931a4266f6a |
 | Abu Zayed Kazi| tbu | https://gist.github.com/abuZayed15/4fce7cba8f90b37a0279f3e41beffab4|
+| Zongwei Yang | https://dev.to/yzwdroid/hello-telescope-1i5m | https://gist.github.com/yzwdroid/26b6cb71f75f3799dfccd5fb0ed9ec79 |
