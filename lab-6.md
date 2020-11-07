@@ -142,3 +142,4 @@ When you have completed all the requirements above, please add your details to t
 | Kimin Lee |https://dev.to/klee214/update-take-a-api-from-telescope-api-for-findbrokenurl-3h05 |https://gist.github.com/klee214/81c3906a0b1fa138902bfdbd0e035efa |
 | Jennifer Croft | https://dev.to/strawberries73/osd600-lab-6-setting-up-telescope-and-creating-a-gist-3630 | https://gist.github.com/strawberries73/73d0a875ee54506c2309470deb7698e1 |
 | Stella Jung | https://sostellajung.blogspot.com/2020/11/working-with-telescope.html | https://gist.github.com/StellaJung-Student/d9850b90a9453f3eb6293202bf2f68b2 |
+| Philip Golovin | in progress | https://gist.github.com/1jz/2ee981a6f83a006a3a1923a643689a9f |
