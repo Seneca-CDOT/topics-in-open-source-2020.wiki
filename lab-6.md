@@ -133,3 +133,4 @@ When you have completed all the requirements above, please add your details to t
 | Yuan-Hsi Lee | tbu | https://gist.github.com/yuanLeeMidori/51805f2f95822117bc3adfb04b607358 |
 |Raymond Rambo | https://dev.to/fluentinstroll/lab-6-after-a-break-5dla | https://gist.github.com/fluentinstroll/5d0e4e40f614bae68a9ebff40e01c210 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps909-lab-6-no-gifs-just-here-to-post-diffs-2m2k | https://gist.github.com/HyperTHD/544b2900e612b5fbcd674931a4266f6a |
+| Abu Zayed Kazi| tbu | https://gist.github.com/abuZayed15/4fce7cba8f90b37a0279f3e41beffab4|
