@@ -131,3 +131,4 @@ When you have completed all the requirements above, please add your details to t
 | Minh Huy Nguyen | https://x7z.net/lab06 | https://gist.github.com/VietnameZe/67bacebe83c8972fb4b15adda785c7d3 | 
 | Badal Sarkar | https://badalsarkar.ca/blog-opensource/opensource/Working-with-telescope/ | https://gist.github.com/badalsarkar/31bdb05c37254a052aed0049538a34e3|
 | Yuan-Hsi Lee | tbu | https://gist.github.com/yuanLeeMidori/51805f2f95822117bc3adfb04b607358 |
+|Raymond Rambo | https://dev.to/fluentinstroll/lab-6-after-a-break-5dla | https://gist.github.com/fluentinstroll/5d0e4e40f614bae68a9ebff40e01c210 |
