@@ -135,7 +135,7 @@ Add your information and links below:
 
 1. https://dev.to/chrispinkney/release-0-3-1-or-why-would-a-telescope-restrict-what-i-can-see-3ia9
 1. https://dev.to/chrispinkney/release-0-3-2-or-recipes-old-and-new-53i7
-
+***
 ### [joey2031](https://github.com/joey2031) -Joseph (Joey) Assal
 
 #### Issues
@@ -148,3 +148,4 @@ Add your information and links below:
 ##### Blog Posts
 1. Comming Soon
 2. Comming Soon
+***
