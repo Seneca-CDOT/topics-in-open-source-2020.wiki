@@ -136,3 +136,4 @@ When you have completed all the requirements above, please add your details to t
 | Abu Zayed Kazi| tbu | https://gist.github.com/abuZayed15/4fce7cba8f90b37a0279f3e41beffab4|
 | Zongwei Yang | https://dev.to/yzwdroid/hello-telescope-1i5m | https://gist.github.com/yzwdroid/26b6cb71f75f3799dfccd5fb0ed9ec79 |
 | Wei Huang | https://weihuangosd.blogspot.com/2020/11/working-with-telescope-api.html | https://gist.github.com/Wei-J-Huang/c61af88878dac98e3a65cfaa8e7ed036 |
+| Paul Sin | https://osd600.blogspot.com/2020/11/lab-6.html | https://gist.github.com/jiyoungsin/90008a6da2cca7260c74b3f2f68ab785 |
