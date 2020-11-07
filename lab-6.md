@@ -139,3 +139,4 @@ When you have completed all the requirements above, please add your details to t
 | Paul Sin | https://osd600.blogspot.com/2020/11/lab-6.html | https://gist.github.com/jiyoungsin/90008a6da2cca7260c74b3f2f68ab785 |
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-6-blog.html | https://gist.github.com/zjjiang2/b0f74fe04419ac6f0e08bbd97490582c |
 | Bing Pan |https://dev.to/bpan2/configuring-telescope-locally-p90 |https://gist.github.com/bpan2/686a8e5109f75c1781b5f50441205c5f |
+| Kimin Lee |https://dev.to/klee214/update-take-a-api-from-telescope-api-for-findbrokenurl-3h05 |https://gist.github.com/klee214/81c3906a0b1fa138902bfdbd0e035efa |
