@@ -145,3 +145,4 @@ When you have completed all the requirements above, please add your details to t
 | Philip Golovin | in progress | https://gist.github.com/1jz/2ee981a6f83a006a3a1923a643689a9f |
 | Devansh Shah | https://dev.to/zg3d/firelinker-telescope-3aji | https://gist.github.com/zg3d/698d5ad9c2de8e2fe52db0f4ae17ef26 |
 | Royce Ayroso-Ong | https://roycedev.medium.com/working-on-telescope-46c8ad470600 | https://gist.github.com/rjayroso/07e9e504d8737afac69212067df83e93 |
+|Pedro Fonseca | TODO | https://gist.github.com/PedroFonsecaDEV/84e869355a90d44d2904b25bddfdc101 |
