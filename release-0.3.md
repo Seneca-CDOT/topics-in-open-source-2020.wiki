@@ -117,3 +117,21 @@ Add your information and links below:
 1. 
 2. 
 
+***
+
+#### [chrispinkney](https://github.com/chrispinkney) - Chris Pinkney
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1266
+* https://github.com/poundifdef/plainoldrecipe/issues/17
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1282
+1. https://github.com/poundifdef/plainoldrecipe/pull/46
+
+##### Blog Posts
+
+1. https://dev.to/chrispinkney/release-0-3-1-or-why-would-a-telescope-restrict-what-i-can-see-3ia9
+1. https://dev.to/chrispinkney/release-0-3-2-or-recipes-old-and-new-53i7
