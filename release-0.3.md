@@ -146,7 +146,7 @@ Add your information and links below:
 2. Comming Soon!
 
 ##### Blog Posts
-1. Comming Soon
+1. https://osd600-joey-assal.blogspot.com/2020/11/release-03-pr1.html
 2. Comming Soon
 ***
 
