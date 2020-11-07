@@ -141,4 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Bing Pan |https://dev.to/bpan2/configuring-telescope-locally-p90 |https://gist.github.com/bpan2/686a8e5109f75c1781b5f50441205c5f |
 | Kimin Lee |https://dev.to/klee214/update-take-a-api-from-telescope-api-for-findbrokenurl-3h05 |https://gist.github.com/klee214/81c3906a0b1fa138902bfdbd0e035efa |
 | Jennifer Croft | https://dev.to/strawberries73/osd600-lab-6-setting-up-telescope-and-creating-a-gist-3630 | https://gist.github.com/strawberries73/73d0a875ee54506c2309470deb7698e1 |
-| Stella Jung | to be continue | https://gist.github.com/StellaJung-Student/35a7b7aaf2bb15143f593211af70ff1b |
+| Stella Jung | https://sostellajung.blogspot.com/2020/11/working-with-telescope.html | https://gist.github.com/StellaJung-Student/d9850b90a9453f3eb6293202bf2f68b2 |
