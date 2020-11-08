@@ -127,4 +127,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
 |---------------|-------------------------|--------------------------------------------------------------------|
-||||
+| Plamen Velkov | In progress | https://github.com/pyvelkov/DeadLinkage/commit/718e916a27153db57bb194f59dfae7a462a6a4af |
