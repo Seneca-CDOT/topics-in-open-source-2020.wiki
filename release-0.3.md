@@ -163,3 +163,22 @@ Add your information and links below:
 1. Comming Soon
 2. Comming Soon
 ***
+
+#### [Shinh18](https://github.com/Shinh18) - Muskan Shinh
+
+##### Issues
+
+1. Coming soon
+2. Coming soon
+
+##### Pull Requests
+
+1. Coming soon
+2. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
