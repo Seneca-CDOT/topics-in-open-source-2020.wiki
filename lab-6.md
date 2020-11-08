@@ -151,4 +151,4 @@ When you have completed all the requirements above, please add your details to t
 |Joel Azwar| https://joelazwaros.blogspot.com/2020/11/lab-6-link-checking-telescope.html | https://gist.github.com/joelazwar/0e14425eb3f6fc6e01e9ea9c8bdb34b3|
 | Mohammed Ahmed (Mo) | https://moho472.medium.com/lab-6-telescope-i-had-to-tele-cope-with-docker-4ca59ca6fe06 | https://gist.github.com/Metropass/f39c165a0b8d7ddba0c6b114b368c628 |
 |Sanjida Afrin | https://safrin2.medium.com/talking-to-telescope-d40557f54604| https://gist.github.com/sanji11/724bc5b24010ad9597ea9bb42dd27ca0 |
-| Palak Chawla |https://gist.github.com/chawlapalak/15d026b30c8dd4801e714669f6566183 |https://palak-chawla.blogspot.com/2020/11/lab-6.html|
+| Palak Chawla | https://palak-chawla.blogspot.com/2020/11/lab-6.html|https://gist.github.com/chawlapalak/15d026b30c8dd4801e714669f6566183|
