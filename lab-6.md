@@ -147,3 +147,4 @@ When you have completed all the requirements above, please add your details to t
 | Royce Ayroso-Ong | https://roycedev.medium.com/working-on-telescope-46c8ad470600 | https://gist.github.com/rjayroso/07e9e504d8737afac69212067df83e93 |
 |Pedro Fonseca | TODO | https://gist.github.com/PedroFonsecaDEV/84e869355a90d44d2904b25bddfdc101 |
 |Jasper Mui | https://muioverflow.wordpress.com/2020/11/07/setting-up-telescope-and-modifying-me-check-link/ | https://gist.github.com/Jasper-Mui/6060a504b8640c94638ba67c13d50b97|
+|Ruby Anne Bautista| todo |https://gist.github.com/rubyAnneB/9f8255a4ec920de4a3cb7770865d5ac6
