@@ -153,4 +153,4 @@ When you have completed all the requirements above, please add your details to t
 |Sanjida Afrin | https://safrin2.medium.com/talking-to-telescope-d40557f54604| https://gist.github.com/sanji11/724bc5b24010ad9597ea9bb42dd27ca0 |
 | Palak Chawla | https://palak-chawla.blogspot.com/2020/11/lab-6.html|https://gist.github.com/chawlapalak/15d026b30c8dd4801e714669f6566183|
 | Xiaolu Liu | https://dev.to/isabellaliu77/telescope-1oia | https://gist.github.com/isabellaliu77/56e9ddccabecd9250d0428d141ec0210 |
-| Muskan Shinh | tbd | https://gist.github.com/Shinh18/34973a38fdb9f23dca4867bf7f6365f6
+| Muskan Shinh | https://muskanshinh.wordpress.com/2020/11/08/lab-6/ | https://gist.github.com/Shinh18/34973a38fdb9f23dca4867bf7f6365f6
