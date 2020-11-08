@@ -150,20 +150,6 @@ Add your information and links below:
 2. Comming Soon
 ***
 
-***
-#### [tianlangwu](https://github.com/tianlangwu) -Junyong Liu
-
-#### Issues
-* https://github.com/Seneca-CDOT/telescope/issues/1264
-* https://github.com/trybick/issue-collab/issues/76
-##### Pull Requests
-1. https://github.com/Seneca-CDOT/telescope/pull/1287
-2. https://github.com/trybick/issue-collab/pull/77
-##### Blog Posts
-1. Comming Soon
-2. Comming Soon
-***
-
 #### [Shinh18](https://github.com/Shinh18) - Muskan Shinh
 
 ##### Issues
