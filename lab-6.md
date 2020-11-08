@@ -133,7 +133,7 @@ When you have completed all the requirements above, please add your details to t
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/start-with-telescope-5d43 | https://gist.github.com/yuanLeeMidori/51805f2f95822117bc3adfb04b607358 |
 |Raymond Rambo | https://dev.to/fluentinstroll/lab-6-after-a-break-5dla | https://gist.github.com/fluentinstroll/5d0e4e40f614bae68a9ebff40e01c210 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps909-lab-6-no-gifs-just-here-to-post-diffs-2m2k | https://gist.github.com/HyperTHD/544b2900e612b5fbcd674931a4266f6a |
-| Abu Zayed Kazi| tbu | https://gist.github.com/abuZayed15/4fce7cba8f90b37a0279f3e41beffab4|
+| Abu Zayed Kazi| tbu | https://gist.github.com/abuZayed15/4fce7cba8f90b37a0279f3e41beffab4 & https://gist.github.com/abuZayed15/8f2991795658f3ef196ad030c29c1241|
 | Zongwei Yang | https://dev.to/yzwdroid/hello-telescope-1i5m | https://gist.github.com/yzwdroid/26b6cb71f75f3799dfccd5fb0ed9ec79 |
 | Wei Huang | https://weihuangosd.blogspot.com/2020/11/working-with-telescope-api.html | https://gist.github.com/Wei-J-Huang/c61af88878dac98e3a65cfaa8e7ed036 |
 | Paul Sin | https://osd600.blogspot.com/2020/11/lab-6.html | https://gist.github.com/jiyoungsin/90008a6da2cca7260c74b3f2f68ab785 |
