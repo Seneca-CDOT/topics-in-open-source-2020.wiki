@@ -59,7 +59,7 @@ How much did the formatter change your code?  Were there are lot of indentation 
 
 Commit all the changes you've made to git.
 
-## Step 3: Add a Linter
+## Step 4: Add a Linter
 
 Linters help us spot "silly" mistakes that all programmers make, or help us avoid certain code patterns that often lead to bugs.  We want to make it easy for ourselves and new developers joining our project to not introduce bugs or bad code.  
 
@@ -86,7 +86,7 @@ How many errors or warnings did the linter produce for your code?  How hard was 
 
 Commit all the changes you've made to git.
 
-## Step 4: Editor/IDE Integration
+## Step 5: Editor/IDE Integration
 
 Running static analysis tools at build time (i.e., using our scripts) is great because we can automate it.  However, it's also nice to provide a way to integrate them into our editor or IDE so that we get the benefits while we are writing code.  An automatic source code formatter can be run whenever we save the a file.  Similarly, we can have a linter running continuously and underlining errors or warnings as we type.  This lets us fix issues as soon as make them, and helps us produce better code.
 
@@ -100,17 +100,17 @@ Once you have this working on your own computer, document how to get it working 
 
 Commit all the changes you've made to git.
 
-## Step 5: (Optional) Add a Git Pre-Commit Hook
+## Step 6: (Optional) Add a Git Pre-Commit Hook
 
 If you're still up for a challenge, try to setup a git pre-commit hook to run your source code formatter on any changes that are being committed.  This will help developers not forget to run the formatter before they submit any changes or make a pull request.  The process for creating a git hook will be slightly different for each language or platform, so do some research.
 
-## Step 6: Squash, Commit, Merge, Push
+## Step 7: Squash, Commit, Merge, Push
 
 When you are done making code changes, rebase and squash your commits to a single commit.  Merge this with your `master` branch and push it to your `origin`.
 
 Make note of the git commit URL for the work you did on this lab.
 
-## Step 7: Write a Blog Post
+## Step 8: Write a Blog Post
 
 When you have completed the required steps above, please write a detailed blog post.  In your post, discuss the following:
 
