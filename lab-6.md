@@ -145,7 +145,7 @@ When you have completed all the requirements above, please add your details to t
 | Philip Golovin | https://1jz.tech.blog/2020/11/07/working-with-git-diffs/ | https://gist.github.com/1jz/2ee981a6f83a006a3a1923a643689a9f |
 | Devansh Shah | https://dev.to/zg3d/firelinker-telescope-3aji | https://gist.github.com/zg3d/698d5ad9c2de8e2fe52db0f4ae17ef26 |
 | Royce Ayroso-Ong | https://roycedev.medium.com/working-on-telescope-46c8ad470600 | https://gist.github.com/rjayroso/07e9e504d8737afac69212067df83e93 |
-|Pedro Fonseca | TODO | https://gist.github.com/PedroFonsecaDEV/84e869355a90d44d2904b25bddfdc101 |
+|Pedro Fonseca | https://medium.com/@pedrofonsecadev/welcome-to-telescope-4190de949b55 | https://gist.github.com/PedroFonsecaDEV/84e869355a90d44d2904b25bddfdc101 |
 |Jasper Mui | https://muioverflow.wordpress.com/2020/11/07/setting-up-telescope-and-modifying-me-check-link/ | https://gist.github.com/Jasper-Mui/6060a504b8640c94638ba67c13d50b97|
 |Ruby Anne Bautista| https://rabautista.medium.com/telescope-and-json-9239d77d3628 |https://gist.github.com/rubyAnneB/9f8255a4ec920de4a3cb7770865d5ac6
 |Joel Azwar| https://joelazwaros.blogspot.com/2020/11/lab-6-link-checking-telescope.html | https://gist.github.com/joelazwar/0e14425eb3f6fc6e01e9ea9c8bdb34b3|
