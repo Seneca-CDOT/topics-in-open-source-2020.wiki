@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
 |---------------|-------------------------|--------------------------------------------------------------------|
 | Plamen Velkov | In progress | https://github.com/pyvelkov/DeadLinkage/commit/718e916a27153db57bb194f59dfae7a462a6a4af |
+| Chris Pinkney | https://dev.to/chrispinkney/static-analysis-tooling-how-three-fancy-words-are-my-new-best-friends-4cgp | https://github.com/chrispinkney/He-s-Dead-Jim/commit/45a17d9db3354068396e11123650f817333d1045 |
