@@ -168,3 +168,21 @@ Add your information and links below:
 2. Coming soon
 
 ***
+
+#### [GitHubUserName](https://github.com/GitHubUserName) - Student Name
+
+##### Issues
+
+1. 
+2. 
+
+##### Pull Requests
+
+1. 
+2. 
+
+##### Blog Posts
+
+1. 
+2.
+***
