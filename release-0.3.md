@@ -252,4 +252,4 @@ Add your information and links below:
 
 ##### Blog Posts
 1. https://dev.to/mljbrackett/release-3-0-p-1-3b1j
-2.
+2. https://dev.to/mljbrackett/release-3-0-p-2-5239
