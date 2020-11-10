@@ -234,7 +234,22 @@ Add your information and links below:
 
 ##### Blog Posts
 
+
 1. 
 2.
 ***
+#### [MLJBrackett](https://github.com/MLJBrackett) - Michael Brackett
 
+##### Issues
+
+1. https://github.com/redxzeta/Awesome-Adoption/issues/26
+2. https://github.com/Seneca-CDOT/telescope/issues/1276
+
+##### Pull Requests
+
+1. https://github.com/redxzeta/Awesome-Adoption/pull/38
+2. https://github.com/Seneca-CDOT/telescope/pull/1306
+
+##### Blog Posts
+1. https://dev.to/mljbrackett/release-3-0-p-1-3b1j
+2.
