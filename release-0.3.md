@@ -186,3 +186,22 @@ Add your information and links below:
 1. 
 2.
 ***
+***
+#### [phast184](https://github.com/phast184) - Thanh Tien Phat Nguyen
+
+##### Issues
+
+1. Coming soon
+2. Coming soon
+
+##### Pull Requests
+
+1. Coming soon
+2. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
