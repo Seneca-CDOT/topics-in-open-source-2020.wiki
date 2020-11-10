@@ -168,7 +168,6 @@ Add your information and links below:
 2. Coming soon
 
 ***
-***
 #### [phast184](https://github.com/phast184) - Thanh Tien Phat Nguyen
 
 ##### Issues
