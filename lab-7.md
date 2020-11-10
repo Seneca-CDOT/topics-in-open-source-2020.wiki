@@ -133,3 +133,4 @@ When you have completed all the requirements above, please add your details to t
 | Devansh Shah | In Progress | https://github.com/zg3d/fireLinker/commit/592a3d0321344856574a31904095f770ac9b776a|
 | Thanh Tien Phat Nguyen | Updating| https://github.com/phast184/link-checker-tool/commit/3a0617a6cb73828e879428b1724d1944385c338d|
 | Joseph (Joey) Assal | Comming Soon | https://github.com/joey2031/OSD600-Release0.1/commit/f0d7c3112a03ac1f55a1567c2d4d68c476da7e11 |
+| Ekaterina Grinberg | To be updated | https://github.com/egrinberg/Utest/commit/f8a7b6fca6b91e2355448279dae94e3210b6718b |
