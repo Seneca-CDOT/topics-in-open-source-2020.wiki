@@ -132,3 +132,4 @@ When you have completed all the requirements above, please add your details to t
 | Michael Brackett | https://dev.to/mljbrackett/osd-lab-7-gck | https://github.com/MLJBrackett/link-check/commit/afa6799292f1d9b2ffa6f48a10f5539358230b6e | 
 | Devansh Shah | In Progress | https://github.com/zg3d/fireLinker/commit/592a3d0321344856574a31904095f770ac9b776a|
 | Thanh Tien Phat Nguyen | Updating| https://github.com/phast184/link-checker-tool/commit/3a0617a6cb73828e879428b1724d1944385c338d|
+| Joseph (Joey) Assal | Comming Soon | https://github.com/joey2031/OSD600-Release0.1/commit/f0d7c3112a03ac1f55a1567c2d4d68c476da7e11 |
