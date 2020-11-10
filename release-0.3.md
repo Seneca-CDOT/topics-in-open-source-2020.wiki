@@ -220,4 +220,21 @@ Add your information and links below:
 1. 
 2.
 ***
+#### [1jz](https://github.com/1jz) - Philip Golovin
+
+##### Issues
+
+1. https://github.com/jesseduffield/lazygit/issues/771
+2. 
+
+##### Pull Requests
+
+1. https://github.com/jesseduffield/lazygit/pull/1074
+2. 
+
+##### Blog Posts
+
+1. 
+2.
+***
 
