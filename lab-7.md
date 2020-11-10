@@ -131,3 +131,4 @@ When you have completed all the requirements above, please add your details to t
 | Chris Pinkney | https://dev.to/chrispinkney/static-analysis-tooling-how-three-fancy-words-are-my-new-best-friends-4cgp | https://github.com/chrispinkney/He-s-Dead-Jim/commit/45a17d9db3354068396e11123650f817333d1045 |
 | Michael Brackett | https://dev.to/mljbrackett/osd-lab-7-gck | https://github.com/MLJBrackett/link-check/commit/afa6799292f1d9b2ffa6f48a10f5539358230b6e | 
 | Devansh Shah | In Progress | https://github.com/zg3d/fireLinker/commit/592a3d0321344856574a31904095f770ac9b776a|
+| Thanh Tien Phat Nguyen | Updating| https://github.com/phast184/link-checker-tool/commit/3a0617a6cb73828e879428b1724d1944385c338d|
