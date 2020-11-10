@@ -134,4 +134,4 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Tien Phat Nguyen | Updating| https://github.com/phast184/link-checker-tool/commit/3a0617a6cb73828e879428b1724d1944385c338d|
 | Joseph (Joey) Assal | Comming Soon | https://github.com/joey2031/OSD600-Release0.1/commit/f0d7c3112a03ac1f55a1567c2d4d68c476da7e11 |
 | Ekaterina Grinberg | To be updated | https://github.com/egrinberg/Utest/commit/f8a7b6fca6b91e2355448279dae94e3210b6718b |
-| Roger Yu | To be updated | https://github.com/rogercyyu/cligon-url-checker/commit/1a61d1ad917246a22b06948c0f5e65e2a0adacbf |
+| Roger Yu | To be updated | https://github.com/rogercyyu/cligon-url-checker/commit/c52b15f9af7b783c8032202fafbccecdf4be49ba |
