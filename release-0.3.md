@@ -208,12 +208,13 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/mattermost/mattermost-server/issues/16144
-2. 
+2. https://github.com/Seneca-CDOT/telescope/issues/1239
+3. https://github.com/Seneca-CDOT/telescope/issues/1258
 
 ##### Pull Requests
 
 1. https://github.com/mattermost/mattermost-webapp/pull/7043
-2. 
+2. https://github.com/Seneca-CDOT/telescope/pull/1318
 
 ##### Blog Posts
 
