@@ -186,17 +186,17 @@ Add your information and links below:
 2. Coming soon
 
 ***
-#### [GitHubUserName](https://github.com/GitHubUserName) - Student Name
+#### [pyvelkov](https://github.com/pyvelkov) - Plamen Velkov
 
 ##### Issues
 
-1. 
-2. 
+1. https://github.com/JackD83/ALVR/issues/281
+2. https://github.com/Seneca-CDOT/telescope/issues/1180
 
 ##### Pull Requests
 
-1. 
-2. 
+1. https://github.com/JackD83/ALVR/pull/350
+2. https://github.com/Seneca-CDOT/telescope/pull/1292
 
 ##### Blog Posts
 
