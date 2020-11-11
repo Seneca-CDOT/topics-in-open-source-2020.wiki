@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/11/10/lab-7-static-analysis-tools/ | https://github.com/rogercyyu/cligon-url-checker/commit/c52b15f9af7b783c8032202fafbccecdf4be49ba |
 | Hyunji Lee | To be updated | https://github.com/hyunjiLeeTech/URL-FI/commit/1dab1f094e3e9248ab1d4739723c1b3a58155899 |
 | Eunbee Kim | https://ekim105.wordpress.com/2020/11/11/google-java-format-spotbugs/ | https://github.com/eunbeek/findBrokenGlass/commit/f816d8978879f326e29ab276d348ed50e24abeee |
+| Jennifer Croft| To be updated | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/c287f4d21d9d8945f32bf4182e5ad1ed4c878221 |
