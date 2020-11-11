@@ -254,3 +254,24 @@ Add your information and links below:
 ##### Blog Posts
 1. https://dev.to/mljbrackett/release-3-0-p-1-3b1j
 2. https://dev.to/mljbrackett/release-3-0-p-2-5239
+
+***
+
+#### [tonyvugithub](https://github.com/tonyvugithub) - Khoi Nguyen Vu (Tony)
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1277
+* to be updated 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1300
+1. to be updated
+
+##### Blog Posts
+
+1. to be updated
+1. to be updated
+
+***
