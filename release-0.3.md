@@ -276,3 +276,22 @@ Add your information and links below:
 1. to be updated
 
 ***
+
+#### [TDDR](https://github.com/TDDR) - Tim Roberts
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1232
+* https://github.com/FreeTubeApp/FreeTube/issues/694
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1330
+1. to be updated
+
+##### Blog Posts
+
+1. to be updated
+1. to be updated
+
+***
