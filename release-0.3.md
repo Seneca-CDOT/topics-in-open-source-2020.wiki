@@ -192,6 +192,7 @@ Add your information and links below:
 
 1. https://github.com/JackD83/ALVR/issues/281
 2. https://github.com/Seneca-CDOT/telescope/issues/1180
+&  https://github.com/Seneca-CDOT/telescope/issues/1226
 
 ##### Pull Requests
 
