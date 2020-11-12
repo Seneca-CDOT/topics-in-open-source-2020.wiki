@@ -142,3 +142,4 @@ When you have completed all the requirements above, please add your details to t
 | Kimin Lee | https://dev.to/klee214/installing-and-setting-up-eslint-and-prettier-configuration-18hb | https://github.com/klee214/findBreakURL/commit/f45fa896826240a0051ee653a6ae9cf49dc31aab |
 | Sanjida Afrin | To be updated | https://github.com/sanji11/find-broken-link/commit/281cefff8e7fc44027f8ce5f36620ce745c7d9b5 |
 | Paul Sin | https://osd600.blogspot.com/2020/11/lab-7.html | https://github.com/jiyoungsin/Command-line-tool/commit/22841b45a6b5bd25502155f532fd9aefa9ae9e9b |
+| Khoi Nguyen Vu (Tony) | To be updated | https://github.com/tonyvugithub/GoURLsCheckerCLI/commit/e89c1418441f375cf9cc4eee4d0074f2d93bb965 |
