@@ -104,12 +104,12 @@ Add your information and links below:
 
 ##### Issues
 
-* 
+* https://github.com/Seneca-CDOT/telescope/issues/1173
 * 
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1324
 2. 
 
 ##### Blog Posts
