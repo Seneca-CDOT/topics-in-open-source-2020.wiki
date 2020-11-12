@@ -105,7 +105,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/1173
-* 
+* https://github.com/hasura/graphql-engine/issues/6187
 
 ##### Pull Requests
 
