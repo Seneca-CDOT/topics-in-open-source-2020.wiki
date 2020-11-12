@@ -141,3 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Mintae Kim | To be updated | https://github.com/sonechca/Dead_Link_Checker/commit/98e625243e6906034242bdd5fc0aa5416ddd8d50 |
 | Kimin Lee | https://dev.to/klee214/installing-and-setting-up-eslint-and-prettier-configuration-18hb | https://github.com/klee214/findBreakURL/commit/f45fa896826240a0051ee653a6ae9cf49dc31aab |
 | Sanjida Afrin | To be updated | https://github.com/sanji11/find-broken-link/commit/281cefff8e7fc44027f8ce5f36620ce745c7d9b5 |
+| Paul Sin | https://osd600.blogspot.com/2020/11/lab-7.html | https://github.com/jiyoungsin/Command-line-tool/commit/22841b45a6b5bd25502155f532fd9aefa9ae9e9b |
