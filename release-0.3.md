@@ -110,7 +110,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1324
-2. 
+2. https://github.com/hasura/graphql-engine/pull/6189
 
 ##### Blog Posts
 
