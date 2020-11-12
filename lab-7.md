@@ -135,7 +135,7 @@ When you have completed all the requirements above, please add your details to t
 | Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/11/osd600-lab-7.html | https://github.com/joey2031/OSD600-Release0.1/commit/f0d7c3112a03ac1f55a1567c2d4d68c476da7e11 |
 | Ekaterina Grinberg | To be updated | https://github.com/egrinberg/Utest/commit/f8a7b6fca6b91e2355448279dae94e3210b6718b |
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/11/10/lab-7-static-analysis-tools/ | https://github.com/rogercyyu/cligon-url-checker/commit/c52b15f9af7b783c8032202fafbccecdf4be49ba |
-| Hyunji Lee | To be updated | https://github.com/hyunjiLeeTech/URL-FI/commit/1dab1f094e3e9248ab1d4739723c1b3a58155899 |
+| Hyunji Lee | https://hyunjijanelee.blogspot.com/2020/11/lab7-add-static-analysis-tools.html | https://github.com/hyunjiLeeTech/URL-FI/commit/1dab1f094e3e9248ab1d4739723c1b3a58155899 |
 | Eunbee Kim | https://ekim105.wordpress.com/2020/11/11/google-java-format-spotbugs/ | https://github.com/eunbeek/findBrokenGlass/commit/f816d8978879f326e29ab276d348ed50e24abeee |
 | Jennifer Croft| To be updated | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/c287f4d21d9d8945f32bf4182e5ad1ed4c878221 |
 | Mintae Kim | To be updated | https://github.com/sonechca/Dead_Link_Checker/commit/98e625243e6906034242bdd5fc0aa5416ddd8d50 |
