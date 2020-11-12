@@ -227,18 +227,18 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/jesseduffield/lazygit/issues/771
-2. 
+2. https://github.com/Seneca-CDOT/telescope/issues/1249
 
 ##### Pull Requests
 
 1. https://github.com/jesseduffield/lazygit/pull/1074
-2. 
+2. https://github.com/Seneca-CDOT/telescope/pull/1337
 
 ##### Blog Posts
 
-
 1. 
 2.
+
 ***
 #### [MLJBrackett](https://github.com/MLJBrackett) - Michael Brackett
 
