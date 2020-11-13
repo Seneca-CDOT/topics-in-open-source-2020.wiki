@@ -114,7 +114,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://hyunjijanelee.blogspot.com/2020/11/release-03-internal-project-telescope.html
 2. 
 
 ***
