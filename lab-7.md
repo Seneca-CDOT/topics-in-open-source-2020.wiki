@@ -145,3 +145,4 @@ When you have completed all the requirements above, please add your details to t
 | Khoi Nguyen Vu (Tony) | https://tonyknvu.medium.com/good-developers-need-good-tools-b906905705e0 | https://github.com/tonyvugithub/GoURLsCheckerCLI/commit/e89c1418441f375cf9cc4eee4d0074f2d93bb965 |
 | Tim Roberts | https://dps909tddr.tech.blog/lab-7-adding-a-few-helpers/| https://github.com/TDDR/checkThatLink/commit/7d87ae3d6c27be887649c0c6c1a9e8e6bd3be717 |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/13/static-analysis-how-to-use-google-java-format-and-spotbugs/ | https://github.com/jossiey/LinkChecker-CmdLC/commit/91505f0025c28128d048018c23d4acce56bac802 |
+| Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/13/lab-7-static-analysis-tools/ | https://github.com/IcemanEtika/deadlinkz/commit/e954f66de004101946a731b1745348a68c7f412f |
