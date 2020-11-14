@@ -147,4 +147,5 @@ When you have completed all the requirements above, please add your details to t
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/13/static-analysis-how-to-use-google-java-format-and-spotbugs/ | https://github.com/jossiey/LinkChecker-CmdLC/commit/91505f0025c28128d048018c23d4acce56bac802 |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/13/lab-7-static-analysis-tools/ | https://github.com/IcemanEtika/deadlinkz/commit/e954f66de004101946a731b1745348a68c7f412f |
 | Junyong Liu | https://jliu396.blogspot.com/2020/11/osd600-lab-7.html | https://github.com/tianlangwu/urlStatusChecker/commit/9583b6f4b638140ceab0d5065cd09f8dffb11db8 |
-|Jasper Mui | https://muioverflow.wordpress.com/2020/11/14/adding-linter-and-source-code-formatter-to-me-check-link/ | https://github.com/Jasper-Mui/me-check-links/commit/da59b7a03768aa8df7695686c106d5c4d9dbfdbc|
+| Jasper Mui | https://muioverflow.wordpress.com/2020/11/14/adding-linter-and-source-code-formatter-to-me-check-link/ | https://github.com/Jasper-Mui/me-check-links/commit/da59b7a03768aa8df7695686c106d5c4d9dbfdbc|
+| Minh Huy Nguyen | Updating | https://github.com/VietnameZe/insane-cli/commit/3eee3d5ab11be174b2ff879028f22fe7234e2db9 |
