@@ -295,3 +295,17 @@ Add your information and links below:
 1. to be updated
 
 ***
+
+***
+#### [tianlangwu](https://github.com/tianlangwu) -Junyong Liu
+
+#### Issues
+* https://github.com/Seneca-CDOT/telescope/issues/1264
+* https://github.com/trybick/issue-collab/issues/76
+##### Pull Requests
+1. https://github.com/Seneca-CDOT/telescope/pull/1287
+2. https://github.com/trybick/issue-collab/pull/77
+##### Blog Posts
+1. https://jliu396.blogspot.com/2020/11/the-first-pr-to-lovely-telescope.html
+2. https://jliu396.blogspot.com/2020/11/my-pr-for-release-03-external-project.html
+***
