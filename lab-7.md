@@ -146,3 +146,4 @@ When you have completed all the requirements above, please add your details to t
 | Tim Roberts | https://dps909tddr.tech.blog/lab-7-adding-a-few-helpers/| https://github.com/TDDR/checkThatLink/commit/7d87ae3d6c27be887649c0c6c1a9e8e6bd3be717 |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/13/static-analysis-how-to-use-google-java-format-and-spotbugs/ | https://github.com/jossiey/LinkChecker-CmdLC/commit/91505f0025c28128d048018c23d4acce56bac802 |
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/13/lab-7-static-analysis-tools/ | https://github.com/IcemanEtika/deadlinkz/commit/e954f66de004101946a731b1745348a68c7f412f |
+| Junyong Liu | https://jliu396.blogspot.com/2020/11/osd600-lab-7.html | https://github.com/tianlangwu/urlStatusChecker/commit/9583b6f4b638140ceab0d5065cd09f8dffb11db8 |
