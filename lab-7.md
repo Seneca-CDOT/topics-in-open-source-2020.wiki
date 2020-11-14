@@ -140,7 +140,7 @@ When you have completed all the requirements above, please add your details to t
 | Jennifer Croft| To be updated | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/c287f4d21d9d8945f32bf4182e5ad1ed4c878221 |
 | Mintae Kim | To be updated | https://github.com/sonechca/Dead_Link_Checker/commit/98e625243e6906034242bdd5fc0aa5416ddd8d50 |
 | Kimin Lee | https://dev.to/klee214/installing-and-setting-up-eslint-and-prettier-configuration-18hb | https://github.com/klee214/findBreakURL/commit/f45fa896826240a0051ee653a6ae9cf49dc31aab |
-| Sanjida Afrin | To be updated | https://github.com/sanji11/find-broken-link/commit/281cefff8e7fc44027f8ce5f36620ce745c7d9b5 |
+| Sanjida Afrin | https://safrin2.medium.com/automate-different-aspects-of-development-cd60f3e3b86b | https://github.com/sanji11/find-broken-link/commit/281cefff8e7fc44027f8ce5f36620ce745c7d9b5 |
 | Paul Sin | https://osd600.blogspot.com/2020/11/lab-7.html | https://github.com/jiyoungsin/Command-line-tool/commit/22841b45a6b5bd25502155f532fd9aefa9ae9e9b |
 | Khoi Nguyen Vu (Tony) | https://tonyknvu.medium.com/good-developers-need-good-tools-b906905705e0 | https://github.com/tonyvugithub/GoURLsCheckerCLI/commit/e89c1418441f375cf9cc4eee4d0074f2d93bb965 |
 | Tim Roberts | https://dps909tddr.tech.blog/lab-7-adding-a-few-helpers/| https://github.com/TDDR/checkThatLink/commit/7d87ae3d6c27be887649c0c6c1a9e8e6bd3be717 |
