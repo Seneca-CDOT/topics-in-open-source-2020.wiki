@@ -137,7 +137,7 @@ When you have completed all the requirements above, please add your details to t
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/11/10/lab-7-static-analysis-tools/ | https://github.com/rogercyyu/cligon-url-checker/commit/c52b15f9af7b783c8032202fafbccecdf4be49ba |
 | Hyunji Lee | https://hyunjijanelee.blogspot.com/2020/11/lab7-add-static-analysis-tools.html | https://github.com/hyunjiLeeTech/URL-FI/commit/1dab1f094e3e9248ab1d4739723c1b3a58155899 |
 | Eunbee Kim | https://ekim105.wordpress.com/2020/11/11/google-java-format-spotbugs/ | https://github.com/eunbeek/findBrokenGlass/commit/f816d8978879f326e29ab276d348ed50e24abeee |
-| Jennifer Croft| To be updated | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/c287f4d21d9d8945f32bf4182e5ad1ed4c878221 |
+| Jennifer Croft| https://dev.to/strawberries73/osd600-lab-7-static-analysis-tools-287o | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/commit/c287f4d21d9d8945f32bf4182e5ad1ed4c878221 |
 | Mintae Kim | To be updated | https://github.com/sonechca/Dead_Link_Checker/commit/98e625243e6906034242bdd5fc0aa5416ddd8d50 |
 | Kimin Lee | https://dev.to/klee214/installing-and-setting-up-eslint-and-prettier-configuration-18hb | https://github.com/klee214/findBreakURL/commit/f45fa896826240a0051ee653a6ae9cf49dc31aab |
 | Sanjida Afrin | https://safrin2.medium.com/automate-different-aspects-of-development-cd60f3e3b86b | https://github.com/sanji11/find-broken-link/commit/281cefff8e7fc44027f8ce5f36620ce745c7d9b5 |
