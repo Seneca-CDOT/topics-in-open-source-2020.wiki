@@ -201,7 +201,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://plamenvelkovtech.blogspot.com/2020/11/release-032-dont-sit-too-close-to-vr-tv.html
 2. https://plamenvelkovtech.blogspot.com/2020/11/release-031-seneca-hubble-telescope.html
 ***
 #### [egrinberg](https://github.com/egrinberg) - Ekaterina Grinberg
