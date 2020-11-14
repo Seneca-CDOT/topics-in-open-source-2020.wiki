@@ -296,7 +296,6 @@ Add your information and links below:
 
 ***
 
-***
 #### [tianlangwu](https://github.com/tianlangwu) -Junyong Liu
 
 #### Issues
@@ -308,4 +307,5 @@ Add your information and links below:
 ##### Blog Posts
 1. https://jliu396.blogspot.com/2020/11/the-first-pr-to-lovely-telescope.html
 2. https://jliu396.blogspot.com/2020/11/my-pr-for-release-03-external-project.html
+
 ***
