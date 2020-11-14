@@ -153,4 +153,4 @@ When you have completed all the requirements above, please add your details to t
 |Raymond Rambo| https://dev.to/fluentinstroll/lob-7-the-tools-i-ll-never-do-without-5aln | https://github.com/fluentinstroll/Link-Checker/commit/3db63318f2725f36ca462c74c6a66f91be9a8c26|
 | Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/11/week-8-lab-7-static-analysis-tooling.html | https://github.com/MSTEWARDSON/LinkStatus/commit/08e02a7b4f3e97f13b659997fc8185f7896eee08 |
 | Pedro Fonseca | TODO | [commit-b823f178](https://github.com/PedroFonsecaDEV/URLpilgrim/commit/b823f17890d809b2876770e8031791c50db0ee84) | 
-| Stella Jung | https://sostellajung.blogspot.com/2020/11/coding-standard.html | [commit-423fd02](https://github.com/StellaJung-Student/http-parser/commit/423fd029a4384c3f5177fd0f5be6767217a20885) |
+| Stella Jung | https://sostellajung.blogspot.com/2020/11/coding-standard.html | https://github.com/StellaJung-Student/http-parser/commit/423fd029a4384c3f5177fd0f5be6767217a20885 |
