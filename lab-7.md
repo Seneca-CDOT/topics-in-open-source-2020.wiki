@@ -150,3 +150,4 @@ When you have completed all the requirements above, please add your details to t
 | Jasper Mui | https://muioverflow.wordpress.com/2020/11/14/adding-linter-and-source-code-formatter-to-me-check-link/ | https://github.com/Jasper-Mui/me-check-links/commit/da59b7a03768aa8df7695686c106d5c4d9dbfdbc|
 | Minh Huy Nguyen | Updating | https://github.com/VietnameZe/insane-cli/commit/3eee3d5ab11be174b2ff879028f22fe7234e2db9 |
 | Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/use-static-analysis-tools-in-lab7.html | https://github.com/lixiaoqity/testLink/commit/57243259e52ae23948381559609facf37c9b4758 |
+|Raymond Rambo| https://dev.to/fluentinstroll/lob-7-the-tools-i-ll-never-do-without-5aln | https://github.com/fluentinstroll/Link-Checker/commit/3db63318f2725f36ca462c74c6a66f91be9a8c26|
