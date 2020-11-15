@@ -148,7 +148,7 @@ When you have completed all the requirements above, please add your details to t
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/13/lab-7-static-analysis-tools/ | https://github.com/IcemanEtika/deadlinkz/commit/e954f66de004101946a731b1745348a68c7f412f |
 | Junyong Liu | https://jliu396.blogspot.com/2020/11/osd600-lab-7.html | https://github.com/tianlangwu/urlStatusChecker/commit/9583b6f4b638140ceab0d5065cd09f8dffb11db8 |
 | Jasper Mui | https://muioverflow.wordpress.com/2020/11/14/adding-linter-and-source-code-formatter-to-me-check-link/ | https://github.com/Jasper-Mui/me-check-links/commit/da59b7a03768aa8df7695686c106d5c4d9dbfdbc|
-| Minh Huy Nguyen | Updating | https://github.com/VietnameZe/insane-cli/commit/3eee3d5ab11be174b2ff879028f22fe7234e2db9 |
+| Minh Huy Nguyen | https://x7z.net/lab07 | https://github.com/VietnameZe/insane-cli/commit/3eee3d5ab11be174b2ff879028f22fe7234e2db9 |
 | Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/use-static-analysis-tools-in-lab7.html | https://github.com/lixiaoqity/testLink/commit/57243259e52ae23948381559609facf37c9b4758 |
 |Raymond Rambo| https://dev.to/fluentinstroll/lob-7-the-tools-i-ll-never-do-without-5aln | https://github.com/fluentinstroll/Link-Checker/commit/3db63318f2725f36ca462c74c6a66f91be9a8c26|
 | Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/11/week-8-lab-7-static-analysis-tooling.html | https://github.com/MSTEWARDSON/LinkStatus/commit/08e02a7b4f3e97f13b659997fc8185f7896eee08 |
