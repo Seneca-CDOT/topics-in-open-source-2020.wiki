@@ -157,5 +157,5 @@ When you have completed all the requirements above, please add your details to t
 | Philip Golovin | https://1jz.tech.blog/2020/11/14/static-analysis-tooling/ | https://github.com/1jz/WISA/commit/4f606bde89c43dc40dc95895d0788576c998cb8f |
 | Muskan Shinh | tbd | https://github.com/Shinh18/urltester/commit/95bf6a08f2021c0329ab9e0d25b71e7a4882b44c |
 | Bing Pan | https://dev.to/bpan2/setting-up-eclipse-with-plugins-on-ubuntu-41pl | 
-| Wei Huang | to be added | https://github.com/bpan2/httplinkchecker/commit/c8859b3e42bc3aad475816eb44743db9e20f7b15 |
+| Wei Huang | to be added | https://github.com/Wei-J-Huang/dlcheck/commit/5d9b304c4a86947bc182af07c077510756b60ee3 |
 | Joel Azwar | to be updated | https://github.com/joelazwar/linkChek/commit/8a6346392a13858402d4cbf65f00dd78d1fffacb
