@@ -321,3 +321,23 @@ Add your information and links below:
 1. https://ryudeveloper.wordpress.com/2020/11/15/release-0-3-external-pr/
 2. To be added
 ***
+
+***
+#### [lixiaoqity](https://github.com/lixiaoqity) - Leon Li
+
+##### Issues
+
+1. https://github.com/Chensokheng/react-course-theme/issues/1
+2. Coming soon
+
+##### Pull Requests
+
+1. https://github.com/Chensokheng/react-course-theme/pull/3/commits/7a69fb91375a3cee4b7c68520eafaed4baa0078a
+2. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
