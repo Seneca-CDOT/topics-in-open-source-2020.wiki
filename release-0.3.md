@@ -287,12 +287,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1330
-1. to be updated
+2. https://github.com/FreeTubeApp/FreeTube/pull/789
 
 ##### Blog Posts
 
 1. to be updated
-1. to be updated
+2. to be updated
 
 ***
 
