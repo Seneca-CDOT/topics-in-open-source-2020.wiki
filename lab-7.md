@@ -158,4 +158,4 @@ When you have completed all the requirements above, please add your details to t
 | Muskan Shinh | tbd | https://github.com/Shinh18/urltester/commit/95bf6a08f2021c0329ab9e0d25b71e7a4882b44c |
 | Bing Pan | https://dev.to/bpan2/setting-up-eclipse-with-plugins-on-ubuntu-41pl | 
 | Wei Huang | to be added | https://github.com/Wei-J-Huang/dlcheck/commit/5d9b304c4a86947bc182af07c077510756b60ee3 |
-| Joel Azwar | to be updated | https://github.com/joelazwar/linkChek/commit/8a6346392a13858402d4cbf65f00dd78d1fffacb
+| Joel Azwar | https://joelazwaros.blogspot.com/2020/11/static-analysis-tooling.html | https://github.com/joelazwar/linkChek/commit/8a6346392a13858402d4cbf65f00dd78d1fffacb
