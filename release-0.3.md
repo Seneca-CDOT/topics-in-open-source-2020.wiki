@@ -337,7 +337,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Coming soon
+1. https://gonewiththewind1982.blogspot.com/2020/11/the-first-pull-request-for-release03.html
 2. Coming soon
 
 ***
