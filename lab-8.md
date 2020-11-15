@@ -101,7 +101,7 @@ $ git push origin master
 
 Once you have confirmed that all of your testing code and tests have been included on your project's `master` branch on GitHub, you can proceed to the next step.
 
-## Step 6: Add a Continuous Integration
+## Step 6: Add Continuous Integration
 
 ### What is CI?
 
