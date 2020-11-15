@@ -147,7 +147,7 @@ Add your information and links below:
 
 ##### Blog Posts
 1. https://osd600-joey-assal.blogspot.com/2020/11/release-03-pr1.html
-2. Comming Soon
+2. https://osd600-joey-assal.blogspot.com/2020/11/release-03-pr2.html
 ***
 
 #### [Shinh18](https://github.com/Shinh18) - Muskan Shinh
