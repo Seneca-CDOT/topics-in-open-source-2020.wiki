@@ -2,9 +2,9 @@
 
 ## Due Date
 
-NOTE: This lab is long and will count for two labs (i.e., labs 8 and 9). Therefore, the deadline is extended beyond one week.  The latter part of the lab needs to be done with a partner. 
-
 Friday November 27 by Midnight.
+
+NOTE: This lab is long and will count for two labs (i.e., labs 8 and 9). Therefore, the deadline is extended beyond one week.  The latter part of the lab needs to be done with a partner. 
 
 ## Overview
 
