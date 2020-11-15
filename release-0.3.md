@@ -140,7 +140,7 @@ Add your information and links below:
 
 #### Issues
 * https://github.com/aniketsharma00411/algorithmsUse/issues/11
-*
+* https://github.com/Seneca-CDOT/telescope/issues/1323
 ##### Pull Requests
 1. https://github.com/aniketsharma00411/algorithmsUse/pull/180
 2. https://github.com/Seneca-CDOT/telescope/pull/1360
