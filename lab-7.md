@@ -167,3 +167,4 @@ When you have completed all the requirements above, please add your details to t
 | Abdulbasid Guled | https://dev.to/hyperthd/lab-7-linters-and-code-formatters-are-really-powerful-tools-1gk2 | https://github.com/HyperTHD/URLAutomationMachine/commit/adb36e5b1d73ed390d44d4f9ba7689cb74aa9a6f|
 | Palak Chawla |https://palak-chawla.blogspot.com/2020/11/lab-7.html |https://github.com/chawlapalak/Url-Inspector/commit/36177c641000c41b297490a89d348bc13c4de2d2|
 | Nathan Pang | https://osdnathanp.wordpress.com/2020/11/15/lab-7/ | https://github.com/NathanPang001/PYLinkChecker/commit/2f8d3efd870acd7eb47f2920d86f6c02fe2478dc |
+| Nesa Bertanico | [Cleaning the Cleaner](https://nesabyte.wordpress.com/2020/11/15/cleaning-the-cleaner/) | https://github.com/NesaByte/Bapples/commit/79fa7b80febe7adc83ae414f8c436decaa4d3b01 |
