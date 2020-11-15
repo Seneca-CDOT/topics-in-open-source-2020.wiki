@@ -169,3 +169,4 @@ When you have completed all the requirements above, please add your details to t
 | Nathan Pang | https://osdnathanp.wordpress.com/2020/11/15/lab-7/ | https://github.com/NathanPang001/PYLinkChecker/commit/2f8d3efd870acd7eb47f2920d86f6c02fe2478dc |
 | Nesa Bertanico | [Cleaning the Cleaner](https://nesabyte.wordpress.com/2020/11/15/cleaning-the-cleaner/) | https://github.com/NesaByte/Bapples/commit/79fa7b80febe7adc83ae414f8c436decaa4d3b01 |
 |Ruby Anne Bautista |https://rabautista.medium.com/of-linters-and-formatter-8d5a6f8dc15b|https://github.com/rubyAnneB/linkReaper-cli/commit/84f157551788adaf7b85c8dca7abea05421bd743|
+|Mamadou Diallo |https://www.blogger.com/blog/posts/1529811473235504321|https://github.com/mamadou-diallo/HTML-Link-Reviewer-/pull/12/commits/60d7a7e3efc7a92a8454fce59f20547903264bf1|
