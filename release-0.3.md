@@ -143,7 +143,7 @@ Add your information and links below:
 *
 ##### Pull Requests
 1. https://github.com/aniketsharma00411/algorithmsUse/pull/180
-2. Comming Soon!
+2. https://github.com/Seneca-CDOT/telescope/pull/1360
 
 ##### Blog Posts
 1. https://osd600-joey-assal.blogspot.com/2020/11/release-03-pr1.html
