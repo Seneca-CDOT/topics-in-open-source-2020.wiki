@@ -99,7 +99,7 @@ $ git merge --ff-only testing
 $ git push origin master
 ```
 
-Once you have confirmed that your all of your testing code and tests have been included on your project's `master` branch on GitHub, you can proceed to the next step.
+Once you have confirmed that all of your testing code and tests have been included on your project's `master` branch on GitHub, you can proceed to the next step.
 
 ## Step 6: Add a Continuous Integration
 
