@@ -309,3 +309,15 @@ Add your information and links below:
 2. https://jliu396.blogspot.com/2020/11/my-pr-for-release-03-external-project.html
 
 ***
+#### [rogercyyu](https://github.com/rogercyyu) - Roger Yu
+
+#### Issues
+* https://github.com/Ciphey/Ciphey/issues/439
+* 
+##### Pull Requests
+1. https://github.com/Ciphey/Ciphey/pull/462 & https://github.com/Ciphey/CipheyDists/pull/23
+2. 
+##### Blog Posts
+1. https://ryudeveloper.wordpress.com/2020/11/15/release-0-3-external-pr/
+2. 
+***
