@@ -332,7 +332,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/Chensokheng/react-course-theme/pull/3/commits/7a69fb91375a3cee4b7c68520eafaed4baa0078a
+1. https://github.com/Chensokheng/react-course-theme/pull/3
 2. Coming soon
 
 ##### Blog Posts
