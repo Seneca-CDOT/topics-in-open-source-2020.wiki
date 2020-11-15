@@ -313,11 +313,11 @@ Add your information and links below:
 
 #### Issues
 * https://github.com/Ciphey/Ciphey/issues/439
-* 
+* https://github.com/Seneca-CDOT/telescope/issues/971
 ##### Pull Requests
 1. https://github.com/Ciphey/Ciphey/pull/462 & https://github.com/Ciphey/CipheyDists/pull/23
-2. 
+2. https://github.com/Seneca-CDOT/telescope/pull/1305
 ##### Blog Posts
 1. https://ryudeveloper.wordpress.com/2020/11/15/release-0-3-external-pr/
-2. 
+2. To be added
 ***
