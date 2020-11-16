@@ -328,17 +328,17 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Chensokheng/react-course-theme/issues/1
-2. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/issues/1371
 
 ##### Pull Requests
 
 1. https://github.com/Chensokheng/react-course-theme/pull/3
-2. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/pull/1372
 
 ##### Blog Posts
 
 1. https://gonewiththewind1982.blogspot.com/2020/11/the-first-pull-request-for-release03.html
-2. Coming soon
+2. https://gonewiththewind1982.blogspot.com/2020/11/the-second-pull-request-for-release03.html
 
 ***
 
