@@ -158,3 +158,4 @@ When you have completed all the requirements above, please add your details to t
 | Nathan Pang | https://osdnathanp.wordpress.com/2020/11/08/lab-6/ | https://gist.github.com/NathanPang001/f1612d1147a76f81715b8a31b9873d03 |
 | Mamadou Diallo | https://mamadou--diallo.blogspot.com/2020/11/lab-6-working-with-telescope.html | https://gist.github.com/mamadou-diallo/2c9facacea10081406a23302e49dd767 |
 | Thanh Tien Phat Nguyen| https://dev.to/phast184/check-telescope-posts-availability-3fe6| https://gist.github.com/phast184/7115cabd4c82619c7980148f2d88eb50 |
+Anthony Slater | https://dev.to/slaterslater/gustavo-looks-through-a-telescope-27gc | [https://gist.github.com/slaterslater/1403e375f5591150d349972acb31587d](https://gist.github.com/slaterslater/1403e375f5591150d349972acb31587d)
