@@ -172,12 +172,12 @@ Add your information and links below:
 
 ##### Issues
 
-1. Coming soon
+1. https://github.com/Seneca-CDOT/telescope/issues/1370
 2. Coming soon
 
 ##### Pull Requests
 
-1. Coming soon
+1. https://github.com/Seneca-CDOT/telescope/pull/1373
 2. Coming soon
 
 ##### Blog Posts
