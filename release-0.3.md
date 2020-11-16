@@ -341,3 +341,23 @@ Add your information and links below:
 2. Coming soon
 
 ***
+
+***
+#### [eunbeek](https://github.com/eunbeek) - Eunbee Kim
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1311
+2. Coming soon
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1359
+2. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
