@@ -401,8 +401,6 @@ Add your information and links below:
 2. Updating
 
 ***
-
-***
 #### [MSTEWARDSON](https://github.com/sonechca) - Matthew Stewardson
 
 ##### Issues
@@ -419,7 +417,5 @@ Add your information and links below:
 
 1. https://matthew-k-stewardson.blogspot.com/2020/11/week-8-release-03-pr1.html
 2. 
-
-***
 
 ***
