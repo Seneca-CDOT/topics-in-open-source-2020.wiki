@@ -455,6 +455,7 @@ When you have completed all the requirements above, please add your details to t
 | Devansh Shah | https://dev.to/zg3d/refactoring-code-23l6 | [1e72670](https://github.com/zg3d/fireLinker/commit/1e72670e94e29504339a4feb7c4469d309f72d8b)|
 | Mamadou Diallo | https://mamadou--diallo.blogspot.com/2020/10/code-refactoring.html | [62e96dd](https://github.com/mamadou-diallo/HTML-Link-Reviewer-/commit/62e96dd7683c14d63caba4a1a7f6fb28c88c98e8)|
 | Abdul Abdi | https://abdulosd.blogspot.com/2020/11/refactoring.html | [4da229e](https://github.com/AbdulMAbdi/deadOrNot/commit/4da229ec521b7e4046d87c34bd4755816d1e94f7)|
+Anthony Slater | https://dev.to/slaterslater/concurrent-futures-and-showing-progress-56mc | [30ac36d](https://github.com/slaterslater/gustavo/commit/30ac36dc101c0af1edf55cfa81059e7eec42d4d6)
 
 
 
