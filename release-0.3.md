@@ -381,3 +381,23 @@ Add your information and links below:
 2. Coming soon
 
 ***
+
+***
+#### [VietnameZe](https://github.com/VietnameZe) - Minh Huy Nguyen
+
+##### Issues
+
+1. Updating
+2. Updating
+
+##### Pull Requests
+
+1. Updating
+2. Updating
+
+##### Blog Posts
+
+1. Updating
+2. Updating
+
+***
