@@ -319,7 +319,7 @@ Add your information and links below:
 2. https://github.com/Seneca-CDOT/telescope/pull/1305
 ##### Blog Posts
 1. https://ryudeveloper.wordpress.com/2020/11/15/release-0-3-external-pr/
-2. To be added
+2. https://ryudeveloper.wordpress.com/2020/11/16/release-0-3-internal-pr/
 ***
 
 ***
