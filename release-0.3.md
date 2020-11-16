@@ -361,3 +361,23 @@ Add your information and links below:
 2. Coming soon
 
 ***
+
+***
+#### [sonechca](https://github.com/sonechca) - Mintae Kim
+
+##### Issues
+
+1. https://github.com/leblancfg/autocrop/issues/56
+2. https://github.com/Seneca-CDOT/telescope/issues/1310
+
+##### Pull Requests
+
+1. https://github.com/leblancfg/autocrop/pull/117
+2. https://github.com/Seneca-CDOT/telescope/pull/1363
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
