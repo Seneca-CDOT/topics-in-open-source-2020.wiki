@@ -130,7 +130,7 @@ When you have completed all the requirements above, please add your details to t
 | Plamen Velkov | https://plamenvelkovtech.blogspot.com/2020/11/formatting-and-linting-my-life.html | https://github.com/pyvelkov/DeadLinkage/commit/718e916a27153db57bb194f59dfae7a462a6a4af |
 | Chris Pinkney | https://dev.to/chrispinkney/static-analysis-tooling-how-three-fancy-words-are-my-new-best-friends-4cgp | https://github.com/chrispinkney/He-s-Dead-Jim/commit/45a17d9db3354068396e11123650f817333d1045 |
 | Michael Brackett | https://dev.to/mljbrackett/osd-lab-7-gck | https://github.com/MLJBrackett/link-check/commit/afa6799292f1d9b2ffa6f48a10f5539358230b6e | 
-| Devansh Shah | In Progress | https://github.com/zg3d/fireLinker/commit/592a3d0321344856574a31904095f770ac9b776a|
+| Devansh Shah | https://dev.to/zg3d/static-analysis-tools-firelinker-4jii | https://github.com/zg3d/fireLinker/commit/592a3d0321344856574a31904095f770ac9b776a|
 | Thanh Tien Phat Nguyen | https://dev.to/phast184/enhance-your-code-readability-with-prettier-and-2n2g| https://github.com/phast184/link-checker-tool/commit/3a0617a6cb73828e879428b1724d1944385c338d|
 | Joseph (Joey) Assal | https://osd600-joey-assal.blogspot.com/2020/11/osd600-lab-7.html | https://github.com/joey2031/OSD600-Release0.1/commit/f0d7c3112a03ac1f55a1567c2d4d68c476da7e11 |
 | Ekaterina Grinberg | https://egrinberg.medium.com/lab-7-dps909-e17dada4ca6f | https://github.com/egrinberg/Utest/commit/f8a7b6fca6b91e2355448279dae94e3210b6718b |
