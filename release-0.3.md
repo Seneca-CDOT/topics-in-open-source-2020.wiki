@@ -322,7 +322,6 @@ Add your information and links below:
 2. https://ryudeveloper.wordpress.com/2020/11/16/release-0-3-internal-pr/
 ***
 
-***
 #### [lixiaoqity](https://github.com/lixiaoqity) - Leon Li
 
 ##### Issues
@@ -342,7 +341,6 @@ Add your information and links below:
 
 ***
 
-***
 #### [eunbeek](https://github.com/eunbeek) - Eunbee Kim
 
 ##### Issues
@@ -357,7 +355,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Coming soon
+1. https://ekim105.wordpress.com/2020/11/17/release0-3-telescope/
 2. Coming soon
 
 ***
