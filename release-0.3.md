@@ -470,13 +470,13 @@ Add your information and links below:
 #### [Pedro Fonseca](https://github.com/PedroFonsecaDEV) - Pedro Fonseca
 
 ##### Issues
-
-1. 
+Telescope:
+1. https://github.com/Seneca-CDOT/telescope/issues/1223
 2. 
 
 ##### Pull Requests
 
-1. 
+1.https://github.com/Seneca-CDOT/telescope/pull/1274 
 2. 
 
 ##### Blog Posts
