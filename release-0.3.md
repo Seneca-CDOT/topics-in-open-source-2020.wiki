@@ -381,8 +381,8 @@ Add your information and links below:
 
 ##### Issues
 
-1. Updating
-2. Updating
+1. https://github.com/Seneca-CDOT/telescope/issues/1375
+2. https://github.com/Seneca-CDOT/telescope/issues/1376
 
 ##### Pull Requests
 
