@@ -182,7 +182,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Coming soon
+1. https://dev.to/phast184/looking-at-internal-details-of-a-telescope-nac
 2. Coming soon
 
 ***
