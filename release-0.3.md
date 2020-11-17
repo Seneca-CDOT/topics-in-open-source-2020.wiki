@@ -419,3 +419,22 @@ Add your information and links below:
 2. 
 
 ***
+***
+#### [sanji11](https://github.com/sanji11) - Sanjida Afrin
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1326
+2. Coming Soon
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1357
+2. Coming Soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
