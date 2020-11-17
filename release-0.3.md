@@ -436,3 +436,21 @@ Add your information and links below:
 2. Coming soon
 
 ***
+#### [zjjiang2](https://github.com/zjjiang2) - Zong Jin Jiang
+
+##### Issues
+
+1. Coming soon
+2. Coming soon
+
+##### Pull Requests
+
+1. Coming soon
+2. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
