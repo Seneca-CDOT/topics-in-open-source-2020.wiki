@@ -165,6 +165,7 @@ When you have completed all the requirements above, please add your details to t
 | Badal Sarkar | https://badalsarkar.ca/blog-opensource/opensource/Blink-gets-static-analysis-tools/ |[Formatter](https://github.com/badalsarkar/Blink/commit/4f2da5a272c8a75c3f57602e33b39107596bfb38) [Linter](https://github.com/badalsarkar/Blink/commit/3b8040ace5617b36f299bc4dfc241b77e215c267)|
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-7-blog.html | https://github.com/zjjiang2/project-checkurl/commit/9571923033a2c28cf371aed5a2600f8a9257f23d |
 | Abdulbasid Guled | https://dev.to/hyperthd/lab-7-linters-and-code-formatters-are-really-powerful-tools-1gk2 | https://github.com/HyperTHD/URLAutomationMachine/commit/adb36e5b1d73ed390d44d4f9ba7689cb74aa9a6f|
+| Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/linted-and-made-it-prettier-rebased-again-final-weeks-very-near-5d4k | [commit link](https://github.com/Niaz-Ul-Haque/nlinks/commit/381f0a53aaab2117b6583d27c3217d50513ea4d1)
 | Palak Chawla |https://palak-chawla.blogspot.com/2020/11/lab-7.html |https://github.com/chawlapalak/Url-Inspector/commit/36177c641000c41b297490a89d348bc13c4de2d2|
 | Nathan Pang | https://osdnathanp.wordpress.com/2020/11/15/lab-7/ | https://github.com/NathanPang001/PYLinkChecker/commit/2f8d3efd870acd7eb47f2920d86f6c02fe2478dc |
 | Nesa Bertanico | [Cleaning the Cleaner](https://nesabyte.wordpress.com/2020/11/15/cleaning-the-cleaner/) | https://github.com/NesaByte/Bapples/commit/79fa7b80febe7adc83ae414f8c436decaa4d3b01 |
