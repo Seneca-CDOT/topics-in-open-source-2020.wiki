@@ -491,3 +491,21 @@ Add your information and links below:
 2. 
 
 ***
+#### [IcemanEtika](https://github.com/IcemanEtika) - Thomas-Jayrell LeBlanc
+
+##### Issues
+
+1. https://github.com/Vyvy-vi/TearDrops/issues/111
+2. https://github.com/Seneca-CDOT/telescope/issues/1329
+
+##### Pull Requests
+
+1. https://github.com/Vyvy-vi/TearDrops/pull/113
+2. Coming soon
+
+##### Blog Posts
+
+1. https://tjstavern24697521.wordpress.com/2020/11/17/release-0-3-pr1-fixing-the-teardrops-discord-bot/
+2. Coming soon
+
+***
