@@ -449,3 +449,21 @@ Add your information and links below:
 2. Coming soon
 
 ***
+#### [StellaJung-Student](https://github.com/StellaJung-Student) - Stella Jung
+
+##### Issues
+
+1. https://github.com/ZeroDiverse/Newcastle-organizer-server/issues/7
+2. https://github.com/Seneca-CDOT/telescope/issues/1280
+
+##### Pull Requests
+
+1. https://github.com/ZeroDiverse/Newcastle-organizer-server/pull/10
+2. https://github.com/Seneca-CDOT/telescope/pull/1294
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+
+***
