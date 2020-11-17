@@ -467,3 +467,21 @@ Add your information and links below:
 2. Coming soon
 
 ***
+#### [Pedro Fonseca](https://github.com/PedroFonsecaDEV) - Pedro Fonseca
+
+##### Issues
+
+1. 
+2. 
+
+##### Pull Requests
+
+1. 
+2. 
+
+##### Blog Posts
+
+1. 
+2. 
+
+***
