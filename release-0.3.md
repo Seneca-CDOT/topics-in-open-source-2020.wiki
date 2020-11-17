@@ -236,8 +236,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
-2.
+1. https://1jz.tech.blog/2020/11/17/another-external-contribution/
+2. https://1jz.tech.blog/2020/11/17/contributing-to-telescope/
 
 ***
 #### [MLJBrackett](https://github.com/MLJBrackett) - Michael Brackett
