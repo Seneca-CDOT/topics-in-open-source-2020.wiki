@@ -380,13 +380,13 @@ Add your information and links below:
 #### [VietnameZe](https://github.com/VietnameZe) - Minh Huy Nguyen
 
 ##### Issues
-
-1. https://github.com/Seneca-CDOT/telescope/issues/1375
-2. https://github.com/Seneca-CDOT/telescope/issues/1376
+1. https://github.com/hasura/graphql-engine/issues/6211
+2. https://github.com/Seneca-CDOT/telescope/issues/1375
+3. https://github.com/Seneca-CDOT/telescope/issues/1376
 
 ##### Pull Requests
 
-1. Updating
+1. https://github.com/hasura/graphql-engine/pull/6213
 2. Updating
 
 ##### Blog Posts
