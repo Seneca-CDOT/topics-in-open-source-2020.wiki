@@ -346,12 +346,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1311
-2. Coming soon
+2. https://github.com/mrvautin/expressCart/issues/176
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1359
-2. Coming soon
+2. https://github.com/mrvautin/expressCart/pull/177
 
 ##### Blog Posts
 
