@@ -470,17 +470,20 @@ Add your information and links below:
 #### [Pedro Fonseca](https://github.com/PedroFonsecaDEV) - Pedro Fonseca
 
 ##### Issues
-Telescope:
+
 1. https://github.com/Seneca-CDOT/telescope/issues/1223
 2. https://github.com/microsoft/vscode/issues/109132
 
 ##### Pull Requests
 
-1.https://github.com/Seneca-CDOT/telescope/pull/1274 
-2.https://github.com/microsoft/vscode/pull/109440
-PR -> MARKETPLACE: 
-3.https://marketplace.visualstudio.com/items?itemName=PedroFonsecaDEV.dark-plus-colorblind
-[Theme GitHub](https://github.com/PedroFonsecaDEV/dark-theme-color-blind)
+1. https://github.com/Seneca-CDOT/telescope/pull/1274 
+2. https://github.com/microsoft/vscode/pull/109440
+
+###### PR -> MARKETPLACE:
+ 
+3. https://marketplace.visualstudio.com/items?itemName=PedroFonsecaDEV.dark-plus-colorblind
+
+4. [Theme GitHub](https://github.com/PedroFonsecaDEV/dark-theme-color-blind)
 
 ##### Blog Posts
 
