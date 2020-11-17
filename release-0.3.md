@@ -356,9 +356,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://ekim105.wordpress.com/2020/11/17/release0-3-telescope/
-2. Coming soon
-
-***
+2. https://ekim105.wordpress.com/2020/11/17/release0-3-expresscart/
 
 ***
 #### [sonechca](https://github.com/sonechca) - Mintae Kim
@@ -377,8 +375,6 @@ Add your information and links below:
 
 1. Coming soon
 2. Coming soon
-
-***
 
 ***
 #### [VietnameZe](https://github.com/VietnameZe) - Minh Huy Nguyen
@@ -416,7 +412,6 @@ Add your information and links below:
 1. https://matthew-k-stewardson.blogspot.com/2020/11/week-8-release-03-pr1.html
 2. 
 
-***
 ***
 #### [sanji11](https://github.com/sanji11) - Sanjida Afrin
 
