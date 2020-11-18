@@ -220,7 +220,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://egrinberg.medium.com/release-0-3-mattermost-ba1e6a0afba1
-2.
+2. https://egrinberg.medium.com/release-0-3-telescope-c46a201b2206
 ***
 #### [1jz](https://github.com/1jz) - Philip Golovin
 
