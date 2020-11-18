@@ -565,7 +565,7 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/emreerkmen/dota_2_hero_app/pull/2
+1. https://github.com/emreerkmen/dota_2_hero_app/issues/1
 2. 
 
 ##### Pull Requests
