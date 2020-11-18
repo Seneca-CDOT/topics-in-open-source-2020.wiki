@@ -563,8 +563,28 @@ Add your information and links below:
 
 1. TBU
 2. TBU
-***
 
+***
+#### [Mohammed Niaz Ul Haque](https://github.com/Niaz-Ul-Haque) - Mohammed Niaz Ul haque
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1347
+2. TBD
+
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1383
+2. TBD
+
+
+##### Blog Posts
+
+1. TBD
+2. TBD
+
+***
 #### [NesaByte](https://github.com/NesaByte) - Nesa Bertanico
 
 ##### Issues
