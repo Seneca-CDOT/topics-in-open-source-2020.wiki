@@ -526,3 +526,20 @@ Add your information and links below:
 1. https://dev.to/fluentinstroll/release-0-3-part-1-more-discord-5g10
 2. Coming soon
 ***
+#### [Wei-J-Huang](https://github.com/Wei-J-Huang) - Wei Huang
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1355
+2. TBU
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1392
+2. TBU
+
+##### Blog Posts
+
+1. TBU
+2. TBU
+***
