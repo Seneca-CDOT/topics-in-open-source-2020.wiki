@@ -291,7 +291,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. to be updated
+1. https://dps909tddr.tech.blog/release-0-3-looking-through-a-telescope/
 2. to be updated
 
 ***
