@@ -154,7 +154,7 @@ Add your information and links below:
 
 ##### Issues
 
-1. Coming soon
+1. https://github.com/Seneca-CDOT/telescope/issues/1188
 2. Coming soon
 
 ##### Pull Requests
