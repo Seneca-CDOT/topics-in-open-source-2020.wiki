@@ -509,3 +509,20 @@ Add your information and links below:
 2. Coming soon
 
 ***
+#### [fluentinstroll](https://github.com/fluentinstroll) - Raymond Rambo
+
+##### Issues
+
+1. https://github.com/AardWolf/MHTimerBot/issues/210
+2. https://github.com/Seneca-CDOT/telescope/issues/1308
+
+##### Pull Requests
+
+1. https://github.com/AardWolf/MHTimerBot/pull/218
+2. https://github.com/Seneca-CDOT/telescope/pull/1389
+
+##### Blog Posts
+
+1. https://dev.to/fluentinstroll/release-0-3-part-1-more-discord-5g10
+2. Coming soon
+***
