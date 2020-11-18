@@ -159,7 +159,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. Coming soon
+1. https://github.com/Seneca-CDOT/telescope/pull/1402
 2. Coming soon
 
 ##### Blog Posts
