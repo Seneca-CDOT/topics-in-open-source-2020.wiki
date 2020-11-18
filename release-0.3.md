@@ -374,7 +374,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Coming soon
-2. Coming soon
+2. https://mintaedotblog.wordpress.com/2020/11/18/release-0-3-telescope-feeds-id-validation/
 
 ***
 #### [VietnameZe](https://github.com/VietnameZe) - Minh Huy Nguyen
