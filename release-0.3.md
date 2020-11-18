@@ -453,18 +453,20 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/ZeroDiverse/Newcastle-organizer-server/issues/7
-2. https://github.com/Seneca-CDOT/telescope/issues/1280
+1. https://github.com/Seneca-CDOT/telescope/issues/1280
+2. https://github.com/ZeroDiverse/Newcastle-organizer-server/issues/7
+3. https://github.com/naman03malhotra/match-rules/issues/27
 
 ##### Pull Requests
 
-1. https://github.com/ZeroDiverse/Newcastle-organizer-server/pull/10
-2. https://github.com/Seneca-CDOT/telescope/pull/1294
+1. https://github.com/Seneca-CDOT/telescope/pull/1294
+2. https://github.com/ZeroDiverse/Newcastle-organizer-server/pull/10
+2. https://github.com/naman03malhotra/match-rules/pull/33
 
 ##### Blog Posts
 
-1. Coming soon
-2. Coming soon
+1. https://sostellajung.blogspot.com/2020/11/elastic-search-and-more.html
+2. https://sostellajung.blogspot.com/2020/11/local-authentication.html
 
 ***
 #### [Pedro Fonseca](https://github.com/PedroFonsecaDEV) - Pedro Fonseca
