@@ -380,19 +380,21 @@ Add your information and links below:
 #### [VietnameZe](https://github.com/VietnameZe) - Minh Huy Nguyen
 
 ##### Issues
-1. https://github.com/hasura/graphql-engine/issues/6211
-2. https://github.com/Seneca-CDOT/telescope/issues/1375
-3. https://github.com/Seneca-CDOT/telescope/issues/1376
+* https://github.com/hasura/graphql-engine/issues/6211
+* https://github.com/Seneca-CDOT/telescope/issues/1375
+* https://github.com/Seneca-CDOT/telescope/issues/1376
+* https://github.com/Seneca-CDOT/telescope/issues/1403
 
 ##### Pull Requests
 
-1. https://github.com/hasura/graphql-engine/pull/6213
-2. Updating
+* https://github.com/hasura/graphql-engine/pull/6213
+* https://github.com/Seneca-CDOT/telescope/pull/1404
+*  
 
 ##### Blog Posts
 
-1. Updating
-2. Updating
+* Updating
+* Updating
 
 ***
 #### [MSTEWARDSON](https://github.com/sonechca) - Matthew Stewardson
