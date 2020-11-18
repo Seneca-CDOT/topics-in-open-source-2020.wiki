@@ -503,7 +503,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Vyvy-vi/TearDrops/pull/113
-2. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/pull/1388
 
 ##### Blog Posts
 
