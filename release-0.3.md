@@ -219,7 +219,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://egrinberg.medium.com/release-0-3-mattermost-ba1e6a0afba1
 2.
 ***
 #### [1jz](https://github.com/1jz) - Philip Golovin
