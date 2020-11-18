@@ -281,8 +281,8 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/Seneca-CDOT/telescope/issues/1232
-* https://github.com/FreeTubeApp/FreeTube/issues/694
+1. https://github.com/Seneca-CDOT/telescope/issues/1232
+2. https://github.com/FreeTubeApp/FreeTube/issues/694
 
 ##### Pull Requests
 
@@ -292,7 +292,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dps909tddr.tech.blog/release-0-3-looking-through-a-telescope/
-2. to be updated
+2. https://dps909tddr.tech.blog/release-0-3-freetube-gets-a-third-pr/
 
 ***
 
