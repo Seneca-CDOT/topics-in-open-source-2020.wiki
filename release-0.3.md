@@ -560,3 +560,21 @@ Add your information and links below:
 1. TBU
 2. TBU
 ***
+
+#### [NesaByte](https://github.com/NesaByte) - Nesa Bertanico
+
+##### Issues
+
+1. https://github.com/emreerkmen/dota_2_hero_app/pull/2
+2. 
+
+##### Pull Requests
+
+1. https://github.com/emreerkmen/dota_2_hero_app/pull/2
+2. 
+
+##### Blog Posts
+
+1. https://nesabyte.wordpress.com/2020/11/18/for-the-love-of-dota-2/
+2. 
+***
