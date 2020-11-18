@@ -540,7 +540,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBU
+1. https://weihuangosd.blogspot.com/2020/11/working-on-telescope-project.html
 2. TBU
 ***
 #### [Abu Zayed Kazi](https://github.com/abuZayed15?tab=repositories) - Abu Zayed Kazi
