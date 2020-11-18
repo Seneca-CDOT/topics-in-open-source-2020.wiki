@@ -543,3 +543,20 @@ Add your information and links below:
 1. TBU
 2. TBU
 ***
+#### [Abu Zayed Kazi](https://github.com/abuZayed15?tab=repositories) - Abu Zayed Kazi
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1227
+2. TBU
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1391
+2. TBU
+
+##### Blog Posts
+
+1. TBU
+2. TBU
+***
