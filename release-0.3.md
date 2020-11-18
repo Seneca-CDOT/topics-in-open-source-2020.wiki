@@ -418,7 +418,7 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1326
-2. Coming Soon
+2. https://github.com/grommet/grommet/issues/3210
 
 ##### Pull Requests
 
@@ -427,7 +427,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Coming soon
+1. https://safrin2.medium.com/contribution-to-telescope-bd3abe056978
 2. Coming soon
 
 ***
