@@ -691,8 +691,9 @@ Add your information and links below:
 
 1. https://dev.to/zg3d/adding-a-static-analysis-tool-as-a-open-source-contribution-1ki6
 2. https://dev.to/zg3d/telescope-adding-and-testing-validation-middle-ware-1l9a
-***
 
+***
+#### [HyperTHD](https://github.com/HyperTHD) - Abdulbasid Guled
 #### Issues
 
 - https://github.com/Seneca-CDOT/telescope/issues/1279
