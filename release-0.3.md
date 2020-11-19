@@ -675,3 +675,20 @@ Add your information and links below:
 2. 
 
 ***
+#### [zg3d](https://github.com/zg3d) - Devansh Shah
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1313
+2. https://github.com/rwjblue/ember-cli-content-security-policy/issues/157
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1361
+2. https://github.com/rwjblue/ember-cli-content-security-policy/pull/162
+
+##### Blog Posts
+
+1. https://dev.to/zg3d/adding-a-static-analysis-tool-as-a-open-source-contribution-1ki6
+2. https://dev.to/zg3d/telescope-adding-and-testing-validation-middle-ware-1l9a
+***
