@@ -526,7 +526,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/fluentinstroll/release-0-3-part-1-more-discord-5g10
-2. Coming soon
+2. https://dev.to/fluentinstroll/release-0-3-part-2-telescope-12ae
 ***
 #### [Wei-J-Huang](https://github.com/Wei-J-Huang) - Wei Huang
 
