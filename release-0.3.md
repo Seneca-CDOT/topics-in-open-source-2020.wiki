@@ -489,7 +489,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://medium.com/@pedrofonsecadev/headerpost-header-post-bb111a785499
 2. 
 
 ***
