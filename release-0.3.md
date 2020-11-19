@@ -272,8 +272,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. to be updated
-1. to be updated
+1. https://tonyknvu.medium.com/after-testing-the-outputs-lets-test-the-inputs-354a54836863
+1. https://tonyknvu.medium.com/first-time-in-this-course-i-did-not-follow-the-instructions-2453c3721113
 
 ***
 
