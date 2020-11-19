@@ -601,4 +601,24 @@ Add your information and links below:
 
 1. https://nesabyte.wordpress.com/2020/11/18/for-the-love-of-dota-2/
 2. 
+
+***
+#### [joelazwar](https://github.com/joelazwar) - Joel Azwar
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1222
+* https://github.com/Seneca-CDOT/telescope/issues/1349
+* https://github.com/mdolr/survol/issues/141
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1384
+1. https://github.com/mdolr/survol/pull/156
+
+##### Blog Posts
+
+1. TBD
+1. TBD
+
 ***
