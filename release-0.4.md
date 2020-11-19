@@ -68,3 +68,24 @@ Add your information and links below:
 1. https://student.blog.com/0.4-release
 
 ***
+#### [chawlapalak](https://github.com/chawlapalak) - Palak Chawla
+
+##### Issues
+
+1. Coming soon
+2. Coming soon
+3. Coming soon
+
+##### Pull Requests
+
+1. Coming soon
+2. Coming soon
+3. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+3. Coming soon
+
+***
