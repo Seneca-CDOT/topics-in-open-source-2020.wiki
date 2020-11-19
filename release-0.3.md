@@ -437,7 +437,7 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/IanWalston/qasong/issues/130 & https://github.com/IanWalston/qasong/issues/142
-2. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/issues/966
 
 ##### Pull Requests
 
