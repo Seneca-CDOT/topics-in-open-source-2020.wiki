@@ -388,7 +388,7 @@ Add your information and links below:
 
 * https://github.com/hasura/graphql-engine/pull/6213
 * https://github.com/Seneca-CDOT/telescope/pull/1407
-* https://github.com/Seneca-CDOT/telescope/pull/1404
+* [1404](https://github.com/Seneca-CDOT/telescope/pull/1404)
 
 ##### Blog Posts
 
