@@ -68,17 +68,17 @@ Add your information and links below:
 
 ##### Issues
 
-1. Coming soon
+1. https://github.com/Seneca-CDOT/telescope/issues/1312
 2. Coming soon
 
 ##### Pull Requests
 
-1. Coming soon
+1. https://github.com/Seneca-CDOT/telescope/pull/1334
 2. Coming soon
 
 ##### Blog Posts
 
-1. Coming soon
+1. https://palak-chawla.blogspot.com/2020/11/release-03-pr1.html
 2. Coming soon
 
 ***
