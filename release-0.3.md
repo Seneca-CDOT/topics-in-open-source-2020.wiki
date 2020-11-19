@@ -381,13 +381,16 @@ Add your information and links below:
 
 ##### Issues
 * https://github.com/hasura/graphql-engine/issues/6211
-* [1375](https://github.com/Seneca-CDOT/telescope/issues/1375), [1376](https://github.com/Seneca-CDOT/telescope/issues/1376), [1403](https://github.com/Seneca-CDOT/telescope/issues/1403), [1406](https://github.com/Seneca-CDOT/telescope/issues/1406)
+* https://github.com/Seneca-CDOT/telescope/issues/1406
+* https://github.com/Seneca-CDOT/telescope/issues/1375
+* https://github.com/Seneca-CDOT/telescope/issues/1376
+* https://github.com/Seneca-CDOT/telescope/issues/1403
 
 ##### Pull Requests
 
 * https://github.com/hasura/graphql-engine/pull/6213
-* https://github.com/Seneca-CDOT/telescope/pull/1404
 * https://github.com/Seneca-CDOT/telescope/pull/1407
+* https://github.com/Seneca-CDOT/telescope/pull/1404
 
 ##### Blog Posts
 
