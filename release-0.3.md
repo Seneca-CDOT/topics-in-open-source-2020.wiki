@@ -508,7 +508,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://tjstavern24697521.wordpress.com/2020/11/17/release-0-3-pr1-fixing-the-teardrops-discord-bot/
-2. Coming soon
+2. https://tjstavern24697521.wordpress.com/2020/11/18/release-0-3-pr2-telescope/
 
 ***
 #### [fluentinstroll](https://github.com/fluentinstroll) - Raymond Rambo
