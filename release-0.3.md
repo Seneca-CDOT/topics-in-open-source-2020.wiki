@@ -436,7 +436,7 @@ Add your information and links below:
 
 ##### Issues
 
-1. Coming soon
+1. https://github.com/IanWalston/qasong/issues/130 & https://github.com/IanWalston/qasong/issues/142
 2. Coming soon
 
 ##### Pull Requests
