@@ -657,7 +657,7 @@ Add your information and links below:
 2. https://dev.to/klee214/migrating-weather-application-to-react-js-5b1k
 
 ***
-#### [Github Link](https://github.com/klee214) - Kimin Lee
+#### [yuanLeeMidori](https://github.com/yuanLeeMidori) - Yuan-Hsi Lee
 
 ##### Issues
 
