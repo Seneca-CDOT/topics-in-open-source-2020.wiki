@@ -401,17 +401,17 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/vrook-co/oto-helper/issues/2
-2. 
+2. https://github.com/Seneca-CDOT/telescope/issues/1260
 
 ##### Pull Requests
 
 1. https://github.com/vrook-co/oto-helper/pull/4
-2. 
+2. https://github.com/Seneca-CDOT/telescope/pull/1418
 
 ##### Blog Posts
 
 1. https://matthew-k-stewardson.blogspot.com/2020/11/week-8-release-03-pr1.html
-2. 
+2. https://matthew-k-stewardson.blogspot.com/2020/11/week-8-release-03-pr2.html
 
 ***
 #### [sanji11](https://github.com/sanji11) - Sanjida Afrin
