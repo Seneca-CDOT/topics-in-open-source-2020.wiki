@@ -705,3 +705,22 @@ Add your information and links below:
 #### Blog Posts
 
 - https://dev.to/hyperthd/release-0-3-my-inexperience-shows-paying-the-ultimate-price-for-failure-j6n
+
+***
+#### [Isabella](https://github.com/isabellaliu77) - Xiaolu Liu
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1261
+2. 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1320
+2. 
+##### Blog Posts
+
+1. 
+2. 
+
+***
