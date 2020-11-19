@@ -761,7 +761,7 @@ Add your information and links below:
 #### [yzwdroid](https://github.com/yzwdroid) - Zongwei Yang
 #### Issues
 
-1. https://github.com/infinyon/future-aio/pull/44
+1. https://github.com/Seneca-CDOT/telescope/issues/1351
 2. https://github.com/infinyon/future-aio/issues/36
 
 #### Pull Request
