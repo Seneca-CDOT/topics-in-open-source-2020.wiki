@@ -692,3 +692,15 @@ Add your information and links below:
 1. https://dev.to/zg3d/adding-a-static-analysis-tool-as-a-open-source-contribution-1ki6
 2. https://dev.to/zg3d/telescope-adding-and-testing-validation-middle-ware-1l9a
 ***
+
+#### Issues
+
+- https://github.com/Seneca-CDOT/telescope/issues/1279
+
+#### Pull Requests
+
+- https://github.com/Seneca-CDOT/telescope/pull/1328
+
+#### Blog Posts
+
+- https://dev.to/hyperthd/release-0-3-my-inexperience-shows-paying-the-ultimate-price-for-failure-j6n
