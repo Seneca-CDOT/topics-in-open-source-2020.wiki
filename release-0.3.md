@@ -262,13 +262,13 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/Seneca-CDOT/telescope/issues/1277
-* https://github.com/Seneca-CDOT/telescope/issues/1369 
+1. https://github.com/Seneca-CDOT/telescope/issues/1277
+2. https://github.com/Seneca-CDOT/telescope/issues/1390 
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1300
-1. https://github.com/Seneca-CDOT/telescope/pull/1374
+1. https://github.com/Seneca-CDOT/telescope/pull/1397
 
 ##### Blog Posts
 
