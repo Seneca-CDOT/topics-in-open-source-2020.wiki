@@ -754,8 +754,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
-2. 
+1. https://jyangblogs.wordpress.com/2020/11/19/how-to-make-searches-shareable-via-url/
+2. https://jyangblogs.wordpress.com/2020/11/19/blockly/
 
 ***
 #### [yzwdroid](https://github.com/yzwdroid) - Zongwei Yang
