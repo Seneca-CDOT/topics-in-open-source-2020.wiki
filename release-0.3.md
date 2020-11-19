@@ -581,7 +581,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/niazulhaque/late-update-timely-completed-1-of-2-eliminated-officially-a-telescope-contributor-471i
-2. TBD
+2. https://dev.to/niazulhaque/2nd-elimination-open-to-more-fights-week-almost-done-1m33
 
 ***
 #### [NesaByte](https://github.com/NesaByte) - Nesa Bertanico
