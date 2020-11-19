@@ -418,12 +418,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1326
-2. https://github.com/grommet/grommet/issues/3210
+2. https://github.com/grommet/grommet/issues/4651
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1357
-2. Coming Soon
+2. [PR-1](https://github.com/grommet/grommet/pull/4697), [PR-2](https://github.com/grommet/grommet/pull/4702)
 
 ##### Blog Posts
 
