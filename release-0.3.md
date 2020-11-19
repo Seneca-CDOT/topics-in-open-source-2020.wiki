@@ -580,7 +580,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
+1. https://dev.to/niazulhaque/late-update-timely-completed-1-of-2-eliminated-officially-a-telescope-contributor-471i
 2. TBD
 
 ***
