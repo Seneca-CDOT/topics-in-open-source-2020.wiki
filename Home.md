@@ -27,3 +27,4 @@ Our [[community is made up of these amazing people|people]].
 1. [[Release 0.1|release-0.1]]
 1. [[Release 0.2|release-0.2]]
 1. [[Release 0.3|release-0.3]]
+1. [[Release 0.4|release-0.4]]
