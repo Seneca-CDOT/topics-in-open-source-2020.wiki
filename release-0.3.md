@@ -737,8 +737,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
-2. 
+1. https://dev.to/henryzerocool/senecacdot-telescope-dm1
+2. https://dev.to/henryzerocool/jest-config-with-tsx-2l56
 
 ***
 #### [Jossiey](https://github.com/jossiey) - Jie Yang
