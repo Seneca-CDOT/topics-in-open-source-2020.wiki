@@ -569,13 +569,13 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1347
-2. TBD
+2. https://github.com/Hylozoic/hylo-node/issues/558
 
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1383
-2. TBD
+2. https://github.com/Hylozoic/hylo-node/pull/561
 
 
 ##### Blog Posts
