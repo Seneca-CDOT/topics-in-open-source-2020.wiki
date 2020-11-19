@@ -638,3 +638,21 @@ Add your information and links below:
 1. https://osd600.blogspot.com/2020/11/release-v03-part-2.html
 
 ***
+#### [Github Link](https://github.com/klee214) - Kimin Lee
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1229
+* https://github.com/klee214/Weather.app/issues/1
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1332
+2. https://github.com/klee214/Weather.app/pull/2
+
+##### Blog Posts
+
+1. https://dev.to/klee214/add-an-infinite-scroll-function-to-telescope-51f5
+2. https://dev.to/klee214/migrating-weather-application-to-react-js-5b1k
+
+***
