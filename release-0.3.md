@@ -381,7 +381,7 @@ Add your information and links below:
 
 ##### Issues
 * https://github.com/hasura/graphql-engine/issues/6211
-* [1375](https://github.com/Seneca-CDOT/telescope/issues/1375), [1376](https://github.com/Seneca-CDOT/telescope/issues/1376), [1403](https://github.com/Seneca-CDOT/telescope/issues/1403)
+* [1375](https://github.com/Seneca-CDOT/telescope/issues/1375), [1376](https://github.com/Seneca-CDOT/telescope/issues/1376), [1403](https://github.com/Seneca-CDOT/telescope/issues/1403), [1406](https://github.com/Seneca-CDOT/telescope/issues/1406)
 
 ##### Pull Requests
 
