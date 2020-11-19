@@ -724,17 +724,17 @@ Add your information and links below:
 2. 
 
 ***
-#### [HenryNguyen](https://github.com/) -
-
+#### [HenryZ](https://github.com/HenryZerocool) - Phan Hieu Nguyen
 ##### Issues
 
-1. 
-2. 
+1. https://github.com/Seneca-CDOT/telescope/issues/1309
+2. https://github.com/Couchers-org/couchers/issues/293
 
 ##### Pull Requests
 
-1. 
-2. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1400
+2. https://github.com/Couchers-org/couchers/pull/306
+
 ##### Blog Posts
 
 1. 
