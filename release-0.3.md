@@ -533,12 +533,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1355
-2. TBU
+2. https://github.com/IanWalston/qasong/issues/145
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1392
-2. TBU
+2. https://github.com/IanWalston/qasong/pull/146
 
 ##### Blog Posts
 
