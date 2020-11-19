@@ -773,3 +773,17 @@ Add your information and links below:
 
 1.
 2. 
+#### [rubyAnneB](https://github.com/rubyAnneB) - Ruby Anne Bautista
+#### Issues
+
+1. https://github.com/SubhamTyagi/Last-Launcher/issues/75
+
+##### Pull Requests
+
+1. https://github.com/SubhamTyagi/Last-Launcher/pull/100
+
+##### Blog Posts
+
+1. https://rabautista.medium.com/launching-back-into-android-4f740b6c3b3c
+
+
