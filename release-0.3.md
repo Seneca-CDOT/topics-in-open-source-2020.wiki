@@ -428,7 +428,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://safrin2.medium.com/contribution-to-telescope-bd3abe056978
-2. Coming soon
+2. https://safrin2.medium.com/continue-working-with-grommet-d249a0419afd
 
 ***
 #### [zjjiang2](https://github.com/zjjiang2) - Zong Jin Jiang
