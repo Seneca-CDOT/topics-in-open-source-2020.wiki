@@ -620,3 +620,21 @@ Add your information and links below:
 1. TBD
 
 ***
+#### [Github Link](https://github.com/jiyoungsin) - Paul Sin
+
+##### Issues
+
+* https://github.com/realpython/python-scripts/issues/16
+* https://github.com/Seneca-CDOT/telescope/issues/1375
+
+##### Pull Requests
+
+1. https://github.com/realpython/python-scripts/pull/24
+1. https://github.com/Seneca-CDOT/telescope/pull/1377
+
+##### Blog Posts
+
+1. https://osd600.blogspot.com/2020/11/release-v03.html
+1. https://osd600.blogspot.com/2020/11/release-v03-part-2.html
+
+***
