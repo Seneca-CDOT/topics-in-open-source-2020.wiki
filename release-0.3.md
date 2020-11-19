@@ -441,7 +441,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. Coming soon
+1. https://github.com/IanWalston/qasong/pull/147
 2. Coming soon
 
 ##### Blog Posts
