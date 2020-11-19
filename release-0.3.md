@@ -173,17 +173,17 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1370
-2. Coming soon
+2. https://github.com/aniketsharma00411/algorithmsUse/issues/11
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1373
-2. Coming soon
+2. https://github.com/aniketsharma00411/algorithmsUse/pull/181
 
 ##### Blog Posts
 
 1. https://dev.to/phast184/looking-at-internal-details-of-a-telescope-nac
-2. Coming soon
+2. https://dev.to/phast184/a-project-contribution-unit-test-2fm2
 
 ***
 #### [pyvelkov](https://github.com/pyvelkov) - Plamen Velkov
