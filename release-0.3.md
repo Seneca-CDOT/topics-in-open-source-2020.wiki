@@ -394,8 +394,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-* Updating
-* Updating
+* https://x7z.net/release0-3-1
+* https://x7z.net/release0-3-2
 
 ***
 #### [MSTEWARDSON](https://github.com/sonechca) - Matthew Stewardson
