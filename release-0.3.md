@@ -657,3 +657,21 @@ Add your information and links below:
 2. https://dev.to/klee214/migrating-weather-application-to-react-js-5b1k
 
 ***
+#### [Github Link](https://github.com/klee214) - Kimin Lee
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1089
+2. https://github.com/E011011101001/Twitter-Block-With-Love/issues/7
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1380
+2. In progress
+
+##### Blog Posts
+
+1. https://dev.to/yuanleemidori/first-time-working-with-jsx-3op6
+2. 
+
+***
