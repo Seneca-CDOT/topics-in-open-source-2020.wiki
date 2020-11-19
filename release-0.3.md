@@ -155,12 +155,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1188
-2. Coming soon
+2. https://github.com/threedevs/3dev-fullstack/issues/9
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1402
-2. Coming soon
+2. https://github.com/threedevs/3dev-fullstack/pull/49
 
 ##### Blog Posts
 
