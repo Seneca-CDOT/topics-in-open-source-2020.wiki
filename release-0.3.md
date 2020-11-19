@@ -741,3 +741,18 @@ Add your information and links below:
 2. 
 
 ***
+#### [Jossiey](https://github.com/jossiey) - Jie Yang
+#### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1270
+2. https://github.com/google/blockly/issues/3596
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1343
+2. https://github.com/google/blockly/pull/4447
+
+##### Blog Posts
+
+1. 
+2. 
