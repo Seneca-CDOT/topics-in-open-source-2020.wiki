@@ -712,12 +712,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1261
-2. 
+2. https://github.com/kaspanet/kaspad/issues/1120
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1320
-2. 
+2. https://github.com/kaspanet/kaspad/pull/1130
 ##### Blog Posts
 
 1. 
