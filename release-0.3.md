@@ -791,7 +791,7 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/strawberries73/telescope/tree/Issue-1344
+1. https://github.com/Seneca-CDOT/telescope/issues/1344
 2. 
 
 ##### Pull Requests
