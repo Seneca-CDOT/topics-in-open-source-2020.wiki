@@ -165,7 +165,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Coming soon
-2. Coming soon
+2. https://muskanshinh.wordpress.com/2020/11/20/release-0-3-external-project/
 
 ***
 #### [phast184](https://github.com/phast184) - Thanh Tien Phat Nguyen
