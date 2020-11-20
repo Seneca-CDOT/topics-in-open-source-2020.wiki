@@ -86,18 +86,18 @@ Add your information and links below:
 
 ##### Issues
 
-* 
-* 
+* https://github.com/Seneca-CDOT/telescope/issues/1307
+* https://github.com/IanWalston/qasong/issues/131
 
 ##### Pull Requests
 
-1. 
-2. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1421
+2. https://github.com/IanWalston/qasong/pull/155
 
 ##### Blog Posts
 
-1. 
-2. 
+1. https://muioverflow.wordpress.com/2020/11/20/working-on-telescope-put-feeds-route/
+2. https://muioverflow.wordpress.com/2020/11/20/qasong-add-spinner-for-feeds-loading/
 
 ***
 #### [hyunjiLeeTech](https://github.com/hyunjiLeeTech) - Hyunji Lee
