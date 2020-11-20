@@ -720,7 +720,7 @@ Add your information and links below:
 2. https://github.com/kaspanet/kaspad/pull/1130
 ##### Blog Posts
 
-1. 
+1. https://dev.to/isabellaliu77/release-3-1-3n0j
 2. 
 
 ***
