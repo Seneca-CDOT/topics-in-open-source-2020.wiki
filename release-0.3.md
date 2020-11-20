@@ -772,7 +772,7 @@ Add your information and links below:
 #### Blog Posts
 
 1. https://dev.to/yzwdroid/release-3-1-telescope-27d5
-2. 
+2. https://dev.to/yzwdroid/release-3-2-github-action-1bcp
 #### [rubyAnneB](https://github.com/rubyAnneB) - Ruby Anne Bautista
 #### Issues
 
