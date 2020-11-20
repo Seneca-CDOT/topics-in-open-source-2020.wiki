@@ -446,7 +446,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Coming soon
+1. https://zjjiang2.blogspot.com/2020/11/release-03-external-pr.html
 2. Coming soon
 
 ***
