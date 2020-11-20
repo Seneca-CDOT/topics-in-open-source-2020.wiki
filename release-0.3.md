@@ -771,7 +771,7 @@ Add your information and links below:
 
 #### Blog Posts
 
-1.
+1. https://dev.to/yzwdroid/release-3-1-telescope-27d5
 2. 
 #### [rubyAnneB](https://github.com/rubyAnneB) - Ruby Anne Bautista
 #### Issues
