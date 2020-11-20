@@ -491,7 +491,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://medium.com/@pedrofonsecadev/headerpost-header-post-bb111a785499
-2. 
+2. https://medium.com/@pedrofonsecadev/lets-go-to-the-marketplace-8f9a038e7018
 
 ***
 #### [IcemanEtika](https://github.com/IcemanEtika) - Thomas-Jayrell LeBlanc
