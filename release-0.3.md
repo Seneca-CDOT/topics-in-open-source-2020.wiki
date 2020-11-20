@@ -787,3 +787,20 @@ Add your information and links below:
 1. https://rabautista.medium.com/launching-back-into-android-4f740b6c3b3c
 
 
+#### [strawberries73](https://github.com/strawberries73) - Jennifer Croft
+
+##### Issues
+
+1. https://github.com/strawberries73/telescope/tree/Issue-1344
+2. 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1367
+2.
+
+##### Blog Posts
+
+1. In Progress
+2. In Progress
+
