@@ -617,8 +617,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
-1. TBD
+1. https://joelazwaros.blogspot.com/2020/11/release-03-telescope-and-quest-for.html
+1. https://joelazwaros.blogspot.com/2020/11/release-03-part-ii-cache-money.html
 
 ***
 #### [Github Link](https://github.com/jiyoungsin) - Paul Sin
