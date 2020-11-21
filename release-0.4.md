@@ -89,3 +89,20 @@ Add your information and links below:
 3. Coming soon
 
 ***
+#### [fluentinstroll](https://github.com/fluentinstroll) - Raymond Rambo
+
+##### Issues
+
+1. Coming soon
+
+##### Pull Requests
+
+1. Coming soon
+
+##### Blog Posts
+
+1. https://dev.to/fluentinstroll/release-0-4-defined-and-colourblindness-299j
+2. Coming soon
+3. Coming soon
+
+***
