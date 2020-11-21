@@ -792,12 +792,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1344
-2. 
+2. https://github.com/Seneca-CDOT/telescope/issues/1225
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1367
-2.
+2. https://github.com/Seneca-CDOT/telescope/pull/1437
 
 ##### Blog Posts
 
