@@ -804,3 +804,19 @@ Add your information and links below:
 1. In Progress
 2. In Progress
 
+#### [badalsarkar](https://github.com/badalsarkar) - Badal Sarkar
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1267
+2. https://github.com/paypal/butterfly/issues/314
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1317
+2. Ongoing
+
+##### Blog Posts
+
+1. https://badalsarkar.ca/blog-opensource/Fixing-Telescope-Issues/
+2. https://badalsarkar.ca/blog-opensource/new-feature-butterfly/
