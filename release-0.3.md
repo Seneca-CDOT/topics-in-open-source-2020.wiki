@@ -442,7 +442,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/IanWalston/qasong/pull/147
-2. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/pull/1441
 
 ##### Blog Posts
 
