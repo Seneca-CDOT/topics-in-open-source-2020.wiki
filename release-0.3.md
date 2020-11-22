@@ -814,9 +814,10 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1317
-2. Ongoing
+2. https://github.com/paypal/butterfly/pull/367
 
 ##### Blog Posts
 
-1. https://badalsarkar.ca/blog-opensource/Fixing-Telescope-Issues/
-2. https://badalsarkar.ca/blog-opensource/new-feature-butterfly/
+1. https://badalsarkar.ca/blog-opensource/opensource/Fixing-Telescope-Issues/
+2. https://badalsarkar.ca/blog-opensource/opensource/new-feature-butterfly/
+3. https://badalsarkar.ca/blog-opensource/opensource/butterfly-bug-fixed/
