@@ -203,4 +203,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | GitHub Actions URL (showing previous builds) | Pull Requst URL (to your partner) |
 |---------------|-------------------------|----------------------------------------------|-----------------------------------|
-|               |                         |                                              |                                   |
+| Joseph (Joey) Assal              |                         |https://github.com/joey2031/OSD600-Release0.1/pull/22/checks                                            |                                   |
