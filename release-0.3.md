@@ -69,17 +69,17 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1312
-2. Coming soon
+2. https://github.com/aniketsharma00411/algorithmsUse/issues/1
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1334
-2. Coming soon
+2. https://github.com/aniketsharma00411/algorithmsUse/pull/182
 
 ##### Blog Posts
 
 1. https://palak-chawla.blogspot.com/2020/11/release-03-pr1.html
-2. Coming soon
+2. https://palak-chawla.blogspot.com/2020/11/release-03-pr-2.html
 
 ***
 #### [Jasper-Mui](https://github.com/Jasper-Mui) - Jasper Mui
