@@ -797,12 +797,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1367
-2. https://github.com/Seneca-CDOT/telescope/pull/1437
+2. WIP   https://github.com/Seneca-CDOT/telescope/pull/1437  
 
 ##### Blog Posts
 
-1. In Progress
-2. In Progress
+1. https://dev.to/strawberries73/osd600-release0-3-telescope-css-2kf9
+2. https://dev.to/strawberries73/osd600-release-0-3-tenacious-2fmn
 
 #### [badalsarkar](https://github.com/badalsarkar) - Badal Sarkar
 
