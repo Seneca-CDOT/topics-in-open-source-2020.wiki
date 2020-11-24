@@ -821,3 +821,23 @@ Add your information and links below:
 1. https://badalsarkar.ca/blog-opensource/opensource/Fixing-Telescope-Issues/
 2. https://badalsarkar.ca/blog-opensource/opensource/new-feature-butterfly/
 3. https://badalsarkar.ca/blog-opensource/opensource/butterfly-bug-fixed/
+
+***
+
+#### [abhaseen](https://github.com/abhaseen) - Andre Bhaseen
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/77
+2. https://github.com/SparrowOchon/HawkingSays (The repo isn't open to issues probably because of privacy settings by the owner)
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1414
+2. https://github.com/SparrowOchon/HawkingSays/pull/1
+
+##### Blog Posts
+
+1. https://abhaseen.github.io/open%20source/2020/11/24/Release0.3.html
+
+***
