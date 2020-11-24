@@ -106,3 +106,24 @@ Add your information and links below:
 3. Coming soon
 
 ***
+#### [strawberries73](https://github.com/strawberries73) - Jennifer Croft
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1410
+2. Coming soon
+3. Coming soon
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1453
+2. Coming soon
+3. Coming soon
+
+##### Blog Posts
+
+1. Coming soon
+2. Coming soon
+3. Coming soon
+
+***
