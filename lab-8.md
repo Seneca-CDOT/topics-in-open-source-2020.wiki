@@ -201,7 +201,8 @@ When you have completed all of the required steps above, please write a detailed
 
 When you have completed all the requirements above, please add your details to the table below.
 
-| Name          | Blog Post (URL)         | GitHub Actions URL (showing previous builds) | Pull Requst URL (to your partner) |
+| Name          | Blog Post (URL)         | GitHub Actions URL (showing previous builds) | Pull Request URL (to your partner) |
 |---------------|-------------------------|----------------------------------------------|-----------------------------------|
 | Joseph (Joey) Assal              |                         |https://github.com/joey2031/OSD600-Release0.1/pull/22/checks                                            |                                   |
-| Eunbee Kim | Be updated soon |                                             |                                   |
+| Eunbee Kim | Be updated soon |  |  |
+| Chris Pinkney | https://dev.to/chrispinkney/fake-it-till-you-make-it-46j0 | https://github.com/chrispinkney/He-s-Dead-Jim/actions | https://github.com/pyvelkov/DeadLinkage/pull/17 |
