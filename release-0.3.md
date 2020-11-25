@@ -551,12 +551,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1227
-2. TBU
+2. https://github.com/dragonfruitnetwork/Link/issues/26
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1391
-2. TBU
+2. https://github.com/dragonfruitnetwork/Link/pull/30
 
 ##### Blog Posts
 
