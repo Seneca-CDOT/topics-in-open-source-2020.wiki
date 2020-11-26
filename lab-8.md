@@ -217,3 +217,4 @@ When you have completed all the requirements above, please add your details to t
 | Paul Sin | [Blog](https://osd600.blogspot.com/2020/11/lab-8.html) | [Actions](https://github.com/jiyoungsin/Command-line-tool/actions) | https://github.com/zg3d/fireLinker/pull/5 |
 | Sanjida Afrin | TBU | https://github.com/sanji11/find-broken-link/actions | Looking for partner |
 | Khoi Nguyen Vu (Tony) | To be updated | https://github.com/tonyvugithub/GoURLsCheckerCLI/actions | https://github.com/1jz/WISA/pull/18 |
+| Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/the-software-testing-in-lab-8.html | https://github.com/lixiaoqity/testLink/actions | on coming |
