@@ -127,3 +127,15 @@ Add your information and links below:
 3. Coming soon
 
 ***
+#### [TDDR](https://github.com/TDDR) - Tim Roberts
+
+##### Issues
+
+##### Pull Requests
+
+##### Blog Posts
+
+1. [The Plan](https://dps909tddr.tech.blog/release-0-4-the-final-countdown/)
+
+
+***
