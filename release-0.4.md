@@ -130,6 +130,7 @@ Add your information and links below:
 #### [TDDR](https://github.com/TDDR) - Tim Roberts
 
 ##### Issues
+1. https://github.com/FreeTubeApp/FreeTube/issues/637
 
 ##### Pull Requests
 
