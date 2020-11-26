@@ -213,3 +213,4 @@ When you have completed all the requirements above, please add your details to t
 | Roger Yu | to be updated | https://github.com/rogercyyu/cligon-url-checker/actions | https://github.com/TDDR/checkThatLink/pull/15 |
 | Kimin Lee | https://dev.to/klee214/added-unit-test-and-ci-to-the-findbreakurl-program-4034 | https://github.com/klee214/findBreakURL/actions | https://github.com/joey2031/OSD600-Release0.1/pull/24 |
 | Jie Yang | to be updated | https://github.com/jossiey/LinkChecker-CmdLC/actions | to be update|
+| Nesa Bertanico | TBU | [Actions](https://github.com/NesaByte/Bapples/actions) | No partner |
