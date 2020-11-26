@@ -841,3 +841,20 @@ Add your information and links below:
 1. https://abhaseen.github.io/open%20source/2020/11/24/Release0.3.html
 
 ***
+#### [mamadou-diallo](https://github.com/mamadou-diallo) - Mamadou Diallo
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1278
+2. https://github.com/div-bargali/Data-Structures-and-Algorithms/issues/865
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1434
+2. https://github.com/div-bargali/Data-Structures-and-Algorithms/issues/865
+
+##### Blog Posts
+
+1. https://mamadou--diallo.blogspot.com/2020/11/release-03.html
+
+***
