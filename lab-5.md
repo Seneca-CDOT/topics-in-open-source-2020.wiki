@@ -454,8 +454,9 @@ When you have completed all the requirements above, please add your details to t
 | Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/just-refactor-ed-study-week-fun-updates-final-week-of-hacktober-2lhk| [9fd631](https://github.com/Niaz-Ul-Haque/nlinks/commit/9fd631dfbe036b68843b9575afa3582c230191ca)|
 | Devansh Shah | https://dev.to/zg3d/refactoring-code-23l6 | [1e72670](https://github.com/zg3d/fireLinker/commit/1e72670e94e29504339a4feb7c4469d309f72d8b)|
 | Mamadou Diallo | https://mamadou--diallo.blogspot.com/2020/10/code-refactoring.html | [62e96dd](https://github.com/mamadou-diallo/HTML-Link-Reviewer-/commit/62e96dd7683c14d63caba4a1a7f6fb28c88c98e8)|
-| Abdul Abdi | https://abdulosd.blogspot.com/2020/11/refactoring.html | [4da229e](https://github.com/AbdulMAbdi/deadOrNot/commit/4da229ec521b7e4046d87c34bd4755816d1e94f7)|
-Anthony Slater | https://dev.to/slaterslater/concurrent-futures-and-showing-progress-56mc | [30ac36d](https://github.com/slaterslater/gustavo/commit/30ac36dc101c0af1edf55cfa81059e7eec42d4d6)
+| Abdul Abdi | https://abdulosd.blogspot.com/2020/11/refactoring.html | [4da229e](https://github.com/AbdulMAbdi/deadOrNot/commit/4da229ec521b7e4046d87c34bd4755816d1e94f7)
+| Anthony Slater | https://dev.to/slaterslater/concurrent-futures-and-showing-progress-56mc | [30ac36d](https://github.com/slaterslater/gustavo/commit/30ac36dc101c0af1edf55cfa81059e7eec42d4d6)
+| Henry Nguyen | dsa | [bee645](https://github.com/HenryZerocool/henz-cli/commit/bee6450a5f96be95708025b94ab728cc9592e403)
 
 
 
