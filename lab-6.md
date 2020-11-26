@@ -160,3 +160,4 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Tien Phat Nguyen| https://dev.to/phast184/check-telescope-posts-availability-3fe6| https://gist.github.com/phast184/7115cabd4c82619c7980148f2d88eb50 |
 Anthony Slater | https://dev.to/slaterslater/gustavo-looks-through-a-telescope-27gc | [https://gist.github.com/slaterslater/1403e375f5591150d349972acb31587d](https://gist.github.com/slaterslater/1403e375f5591150d349972acb31587d)|
 | Matthew Ross | https://os-discovery.blogspot.com/2020/11/looking-through-the-telescope.html | https://gist.github.com/matt-ross16/668f89bad7ba84cbcdb546a878f56f15 |
+| Henry Nguyen | dsa | https://gist.github.com/HenryZerocool/e015248e5d18218e5beaf3e13755afa8 |
