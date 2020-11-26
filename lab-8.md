@@ -216,4 +216,4 @@ When you have completed all the requirements above, please add your details to t
 | Nesa Bertanico | TBU | [Actions](https://github.com/NesaByte/Bapples/actions) | No partner |
 | Paul Sin | [Blog](https://osd600.blogspot.com/2020/11/lab-8.html) | [Actions](https://github.com/jiyoungsin/Command-line-tool/actions) | https://github.com/zg3d/fireLinker/pull/5 |
 | Sanjida Afrin | TBU | https://github.com/sanji11/find-broken-link/actions | Looking for partner |
-| Khoi Nguyen Vu (Tony) | To be updated | https://github.com/tonyvugithub/GoURLsCheckerCLI/actions | https://github.com/1jz/WISA/pull/18/commits/6af3413be976c42d446f2305f82b776b7e6c1688 |
+| Khoi Nguyen Vu (Tony) | To be updated | https://github.com/tonyvugithub/GoURLsCheckerCLI/actions | https://github.com/1jz/WISA/pull/18 |
