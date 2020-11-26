@@ -211,3 +211,4 @@ When you have completed all the requirements above, please add your details to t
 | Hyunji Lee| Be updated | https://github.com/hyunjiLeeTech/URL-FI/actions | https://github.com/egrinberg/Utest/pull/10 |
 |Ekaterina Grinberg| to be updated | https://github.com/egrinberg/Utest/actions | to be updated |
 | Roger Yu | to be updated | https://github.com/rogercyyu/cligon-url-checker/actions | https://github.com/TDDR/checkThatLink/pull/15 |
+| Kimin Lee | https://dev.to/klee214/added-unit-test-and-ci-to-the-findbreakurl-program-4034 | https://github.com/klee214/findBreakURL/actions | https://github.com/joey2031/OSD600-Release0.1/pull/24 |
