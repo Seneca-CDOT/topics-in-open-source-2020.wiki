@@ -155,3 +155,14 @@ Add your information and links below:
 
 
 ***
+### [joey2031](https://github.com/) - Joseph (Joey) Assal
+
+#### Issues
+1. https://github.com/Seneca-CDOT/telescope/issues/1456
+##### Pull Requests
+1. Comming soon! 
+
+##### Blog Posts
+1. [week 1](https://osd600-joey-assal.blogspot.com/2020/11/osd600-release-04-part-1.html)
+
+***
