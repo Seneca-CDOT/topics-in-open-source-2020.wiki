@@ -141,3 +141,17 @@ Add your information and links below:
 
 
 ***
+#### [egrinberg](https://github.com/egrinberg) - Ekaterina Grinberg
+
+##### Issues
+1. https://github.com/mattermost/mattermost-server/issues/16148
+
+##### Pull Requests
+1. 
+
+##### Blog Posts
+
+1. [week 1](https://egrinberg.medium.com/dps909-release-0-4-week-1-2a80bd842e67)
+
+
+***
