@@ -204,7 +204,7 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | GitHub Actions URL (showing previous builds) | Pull Request URL (to your partner) |
 |---------------|-------------------------|----------------------------------------------|-----------------------------------|
 | Joseph (Joey) Assal|   https://osd600-joey-assal.blogspot.com/2020/11/osd600-lab-8.html      |https://github.com/joey2031/OSD600-Release0.1/actions    | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/pull/12                                        |                                   |
-| Eunbee Kim | Be updated soon |https://github.com/eunbeek/findBrokenGlass/actions  |https://github.com/badalsarkar/Blink/pull/7  |
+| Eunbee Kim |https://ekim105.wordpress.com/2020/11/25/unit-test-and-ci-in-github/ |https://github.com/eunbeek/findBrokenGlass/actions  |https://github.com/badalsarkar/Blink/pull/7  |
 | Chris Pinkney | https://dev.to/chrispinkney/fake-it-till-you-make-it-46j0 | https://github.com/chrispinkney/He-s-Dead-Jim/actions | https://github.com/pyvelkov/DeadLinkage/pull/17 |
 | Plamen Velkov| https://plamenvelkovtech.blogspot.com/2020/11/testing-to-pass-time.html | https://github.com/pyvelkov/DeadLinkage/actions | https://github.com/chrispinkney/He-s-Dead-Jim/pull/32 |
 | Tim Roberts| tbu | https://github.com/TDDR/checkThatLink/actions | tbu |
