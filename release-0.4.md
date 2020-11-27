@@ -177,3 +177,22 @@ Add your information and links below:
 1. https://hyunjijanelee.blogspot.com/2020/11/release-40-part-1.html
 
 ***
+#### [chrispinkney](https://github.com/chrispinkney) - Chris Pinkney
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1436
+2. https://github.com/Seneca-CDOT/telescope/issues/1463
+
+##### Pull Requests
+
+1. 
+2. 
+
+##### Blog Posts
+
+1. https://dev.to/chrispinkney/dawn-of-the-final-day-3-releases-remain-i1n
+2. 
+3. 
+
+***
