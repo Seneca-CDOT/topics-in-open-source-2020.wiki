@@ -820,8 +820,6 @@ Add your information and links below:
 
 1. https://badalsarkar.ca/blog-opensource/opensource/Fixing-Telescope-Issues/
 2. https://badalsarkar.ca/blog-opensource/opensource/new-feature-butterfly/
-3. https://badalsarkar.ca/blog-opensource/opensource/butterfly-bug-fixed/
-
 ***
 
 #### [abhaseen](https://github.com/abhaseen) - Andre Bhaseen
