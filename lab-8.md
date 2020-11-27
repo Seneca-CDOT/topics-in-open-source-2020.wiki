@@ -216,7 +216,7 @@ When you have completed all the requirements above, please add your details to t
 | Nesa Bertanico | TBU | [Actions](https://github.com/NesaByte/Bapples/actions) | No partner |
 | Paul Sin | [Blog](https://osd600.blogspot.com/2020/11/lab-8.html) | [Actions](https://github.com/jiyoungsin/Command-line-tool/actions) | https://github.com/zg3d/fireLinker/pull/5 |
 | Junyong Liu | https://jliu396.blogspot.com/2020/11/osd600-lab8.html | https://github.com/tianlangwu/urlStatusChecker/actions | https://github.com/lixiaoqity/testLink/pull/15|
-| Sanjida Afrin | TBU | https://github.com/sanji11/find-broken-link/actions | https://github.com/lixiaoqity/testLink/pull/16 |
+| Sanjida Afrin | https://safrin2.medium.com/a-tale-of-automated-testing-98c5b3aad5f3 | https://github.com/sanji11/find-broken-link/actions | https://github.com/lixiaoqity/testLink/pull/16 |
 | Khoi Nguyen Vu (Tony) | https://tonyknvu.medium.com/what-could-not-kill-you-would-make-you-stronger-i-survived-the-week-f1235d6e39f9 | https://github.com/tonyvugithub/GoURLsCheckerCLI/actions | https://github.com/1jz/WISA/pull/18 |
 | Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/the-software-testing-in-lab-8.html | https://github.com/lixiaoqity/testLink/actions | https://github.com/tianlangwu/urlStatusChecker/pull/10 |
 | Philip Golovin | https://1jz.tech.blog/2020/11/27/i-underestimated-the-importance-of-testing/ | https://github.com/1jz/WISA/actions | https://github.com/tonyvugithub/GoURLsCheckerCLI/pull/13 |
