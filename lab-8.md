@@ -218,4 +218,4 @@ When you have completed all the requirements above, please add your details to t
 | Junyong Liu | https://jliu396.blogspot.com/2020/11/osd600-lab8.html | https://github.com/tianlangwu/urlStatusChecker/actions | https://github.com/lixiaoqity/testLink/pull/15|
 | Sanjida Afrin | TBU | https://github.com/sanji11/find-broken-link/actions | https://github.com/lixiaoqity/testLink/pull/16 |
 | Khoi Nguyen Vu (Tony) | https://tonyknvu.medium.com/what-could-not-kill-you-would-make-you-stronger-i-survived-the-week-f1235d6e39f9 | https://github.com/tonyvugithub/GoURLsCheckerCLI/actions | https://github.com/1jz/WISA/pull/18 |
-| Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/the-software-testing-in-lab-8.html | https://github.com/lixiaoqity/testLink/actions | on coming |
+| Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/the-software-testing-in-lab-8.html | https://github.com/lixiaoqity/testLink/actions | https://github.com/tianlangwu/urlStatusChecker/pull/10 |
