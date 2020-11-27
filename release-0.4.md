@@ -166,3 +166,14 @@ Add your information and links below:
 1. [week 1](https://osd600-joey-assal.blogspot.com/2020/11/osd600-release-04-part-1.html)
 
 ***
+### [hyunjiLeeTech](https://github.com/hyunjiLeeTech) - Hyunji Lee
+
+#### Issues
+1. https://github.com/Seneca-CDOT/telescope/issues/1468
+##### Pull Requests
+1. To be updated 
+
+##### Blog Posts
+1. To be updated
+
+***
