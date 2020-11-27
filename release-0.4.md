@@ -174,6 +174,6 @@ Add your information and links below:
 1. To be updated 
 
 ##### Blog Posts
-1. Thttps://hyunjijanelee.blogspot.com/2020/11/release-40-part-1.html
+1. https://hyunjijanelee.blogspot.com/2020/11/release-40-part-1.html
 
 ***
