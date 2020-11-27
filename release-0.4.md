@@ -196,3 +196,22 @@ Add your information and links below:
 3. 
 
 ***
+#### [pyvelkov](https://github.com/pyvelkov) - Plamen Velkov
+
+##### Issues
+
+1. https://github.com/Tithibots/tithiwa/issues/23
+2. https://github.com/Tithibots/tithiwa/issues/25
+
+##### Pull Requests
+
+1. 
+2. 
+
+##### Blog Posts
+
+1. https://plamenvelkovtech.blogspot.com/2020/11/release-041-planning-my-life-for-next-2.html
+2. 
+3. 
+
+***
