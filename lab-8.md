@@ -221,3 +221,4 @@ When you have completed all the requirements above, please add your details to t
 | Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/the-software-testing-in-lab-8.html | https://github.com/lixiaoqity/testLink/actions | https://github.com/tianlangwu/urlStatusChecker/pull/10 |
 | Philip Golovin | https://1jz.tech.blog/2020/11/27/i-underestimated-the-importance-of-testing/ | https://github.com/1jz/WISA/actions | https://github.com/tonyvugithub/GoURLsCheckerCLI/pull/13 |
 | Minh Huy Nguyen | Updating | https://github.com/VietnameZe/insane-cli/actions | Updating |
+| Stella Jung | Updating | https://github.com/StellaJung-Student/http-parser/actions | Updating |
