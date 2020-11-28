@@ -251,3 +251,26 @@ Add your information and links below:
 1. https://student.blog.com/0.4-release
 
 ***
+
+#### [eunbeek](https://github.com/eunbeek) - Eunbee Kim
+
+##### Issues
+
+1. https://github.com/FreeTubeApp/FreeTube/issues/782
+2. 
+3. 
+
+
+##### Pull Requests
+
+1. https://github.com/FreeTubeApp/FreeTube/pull/815
+2. 
+3. 
+
+##### Blog Posts
+
+1. 
+2. 
+3. 
+
+***
