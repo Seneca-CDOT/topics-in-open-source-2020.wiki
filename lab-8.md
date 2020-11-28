@@ -224,7 +224,7 @@ When you have completed all the requirements above, please add your details to t
 | Stella Jung | https://sostellajung.blogspot.com/2020/11/unit-test-and-ci.html | https://github.com/StellaJung-Student/http-parser/actions | https://github.com/PedroFonsecaDEV/URLpilgrim/pull/8 |
 | Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/11/week-10-lab-8-automated-testing-and.html |[Actions](https://github.com/MSTEWARDSON/LinkStatus/actions) | [Link-check Unit Test](https://github.com/MLJBrackett/link-check/pull/9) |
 | Micheal Brackett | https://dev.to/mljbrackett/lab8-osd-33c | https://github.com/MLJBrackett/link-check/actions | https://github.com/MSTEWARDSON/LinkStatus/pull/20 |
-| Muskan Shinh| TBU | https://github.com/Shinh18/urltester/actions | TBU
+| Muskan Shinh| TBU | https://github.com/Shinh18/urltester/actions | https://github.com/chawlapalak/Url-Inspector/pull/14
 | Mintae Kim | https://mintaedotblog.wordpress.com/2020/11/27/lab-8-test-framework-and-continuous-integration/ | https://github.com/sonechca/Dead_Link_Checker/actions | https://github.com/eunbeek/findBrokenGlass/pull/19
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/27/lab-8-automated-testing-and-continuous-integration/ | https://github.com/IcemanEtika/deadlinkz/actions/ | https://github.com/sonechca/Dead_Link_Checker/pull/12
 | Raymond Rambo | https://dev.to/fluentinstroll/lab-8-and-testing-apps-2gci | https://github.com/fluentinstroll/Link-Checker/actions | https://github.com/StellaJung-Student/http-parser/pull/16
