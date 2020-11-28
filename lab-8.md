@@ -210,7 +210,7 @@ When you have completed all the requirements above, please add your details to t
 | Tim Roberts| https://dps909tddr.tech.blog/labs-8-9-testing-can-anyone-hear-me/| https://github.com/TDDR/checkThatLink/actions | https://github.com/rogercyyu/cligon-url-checker/pull/14|
 | Hyunji Lee| https://hyunjijanelee.blogspot.com/2020/11/lab-8-automated-testing-and-continuous.html | https://github.com/hyunjiLeeTech/URL-FI/actions | https://github.com/egrinberg/Utest/pull/10 |
 |Ekaterina Grinberg| https://egrinberg.medium.com/dps909-lab-8-44abea1ddda4 | https://github.com/egrinberg/Utest/actions | https://github.com/hyunjiLeeTech/URL-FI/pull/26 |
-| Roger Yu | to be updated | https://github.com/rogercyyu/cligon-url-checker/actions | https://github.com/TDDR/checkThatLink/pull/15 |
+| Roger Yu | https://ryudeveloper.wordpress.com/2020/11/27/lab-8-tests-continuous-integration/ | https://github.com/rogercyyu/cligon-url-checker/actions | https://github.com/TDDR/checkThatLink/pull/15 |
 | Kimin Lee | https://dev.to/klee214/added-unit-test-and-ci-to-the-findbreakurl-program-4034 | https://github.com/klee214/findBreakURL/actions | https://github.com/joey2031/OSD600-Release0.1/pull/24 |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/27/unit-test-continuous-integration/ | https://github.com/jossiey/LinkChecker-CmdLC/actions | https://github.com/sanji11/find-broken-link/pull/32 |
 | Nesa Bertanico | TBU | [Actions](https://github.com/NesaByte/Bapples/actions) | No partner |
