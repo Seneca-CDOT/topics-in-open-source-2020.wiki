@@ -227,3 +227,4 @@ When you have completed all the requirements above, please add your details to t
 | Muskan Shinh| TBU | https://github.com/Shinh18/urltester/actions | TBU
 | Mintae Kim | TBU | https://github.com/sonechca/Dead_Link_Checker/actions | https://github.com/eunbeek/findBrokenGlass/pull/19
 | Thomas-Jayrell LeBlanc | TBU | https://github.com/IcemanEtika/deadlinkz/actions/ | TBU
+| Raymond Rambo | TBD | https://github.com/fluentinstroll/Link-Checker/actions | https://github.com/StellaJung-Student/http-parser/pull/16
