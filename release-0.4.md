@@ -232,3 +232,22 @@ Add your information and links below:
 3. Coming soon
 
 ***
+
+#### [jossiey](https://github.com/jossiey) - Jie Yang
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1446
+
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. https://jyangblogs.wordpress.com/2020/11/28/plan-on-release0-4/
+1. https://student.blog.com/0.4-progress
+1. https://student.blog.com/0.4-release
+
+***
