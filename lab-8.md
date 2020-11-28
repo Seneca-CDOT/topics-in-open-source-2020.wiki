@@ -220,7 +220,7 @@ When you have completed all the requirements above, please add your details to t
 | Khoi Nguyen Vu (Tony) | https://tonyknvu.medium.com/what-could-not-kill-you-would-make-you-stronger-i-survived-the-week-f1235d6e39f9 | https://github.com/tonyvugithub/GoURLsCheckerCLI/actions | https://github.com/1jz/WISA/pull/18 |
 | Leon Li | https://gonewiththewind1982.blogspot.com/2020/11/the-software-testing-in-lab-8.html | https://github.com/lixiaoqity/testLink/actions | https://github.com/tianlangwu/urlStatusChecker/pull/10 |
 | Philip Golovin | https://1jz.tech.blog/2020/11/27/i-underestimated-the-importance-of-testing/ | https://github.com/1jz/WISA/actions | https://github.com/tonyvugithub/GoURLsCheckerCLI/pull/13 |
-| Minh Huy Nguyen | Updating | https://github.com/VietnameZe/insane-cli/actions | Updating |
+| Minh Huy Nguyen | https://x7z.net/lab08 | https://github.com/VietnameZe/insane-cli/actions | Updating |
 | Stella Jung | https://sostellajung.blogspot.com/2020/11/unit-test-and-ci.html | https://github.com/StellaJung-Student/http-parser/actions | https://github.com/PedroFonsecaDEV/URLpilgrim/pull/8 |
 | Matthew Stewardson | https://matthew-k-stewardson.blogspot.com/2020/11/week-10-lab-8-automated-testing-and.html |[Actions](https://github.com/MSTEWARDSON/LinkStatus/actions) | [Link-check Unit Test](https://github.com/MLJBrackett/link-check/pull/9) |
 | Micheal Brackett | https://dev.to/mljbrackett/lab8-osd-33c | https://github.com/MLJBrackett/link-check/actions | https://github.com/MSTEWARDSON/LinkStatus/pull/20 |
