@@ -274,3 +274,26 @@ Add your information and links below:
 3. 
 
 ***
+
+#### [tianlangwu](https://github.com/tianlangwu) - Junyong Liu
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1469
+2. 
+3. 
+
+
+##### Pull Requests
+
+1. 
+2. 
+3. 
+
+##### Blog Posts
+
+1. https://jliu396.blogspot.com/2020/11/osd600-release-041-choose-project-and.html
+2. 
+3. 
+
+***
