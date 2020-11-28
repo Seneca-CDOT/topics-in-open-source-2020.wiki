@@ -793,16 +793,19 @@ Add your information and links below:
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1344
 2. https://github.com/Seneca-CDOT/telescope/issues/1225
+3. https://github.com/Seneca-CDOT/telescope/issues/1409
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1367
-2. WIP   https://github.com/Seneca-CDOT/telescope/pull/1437  
+2. WIP   https://github.com/Seneca-CDOT/telescope/pull/1437 
+3. https://github.com/Seneca-CDOT/telescope/pull/1451 
 
 ##### Blog Posts
 
 1. https://dev.to/strawberries73/osd600-release0-3-telescope-css-2kf9
 2. https://dev.to/strawberries73/osd600-release-0-3-tenacious-2fmn
+3. https://dev.to/strawberries73/osd600-release0-3-last-pr-postponed-5g22
 
 #### [badalsarkar](https://github.com/badalsarkar) - Badal Sarkar
 
