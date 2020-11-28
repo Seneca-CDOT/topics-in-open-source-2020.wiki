@@ -235,3 +235,4 @@ When you have completed all the requirements above, please add your details to t
 | Zongwei Yang| https://dev.to/yzwdroid/lab8-unit-test-and-ci-15n0 | https://github.com/yzwdroid/goURL/actions | updating |
 | Wei Huang | https://weihuangosd.blogspot.com/2020/11/code-testing.html | https://github.com/Wei-J-Huang/dlcheck/actions | https://github.com/Jasper-Mui/me-check-links/pull/13 |
 |Pedro Fonseca | TODO | https://github.com/PedroFonsecaDEV/URLpilgrim/actions | https://github.com/StellaJung-Student/http-parser/pull/17|
+|Palak Chawla | Coming soon |https://github.com/chawlapalak/Url-Inspector/actions| Coming soon |
