@@ -215,3 +215,17 @@ Add your information and links below:
 3. 
 
 ***
+
+#### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1454
+
+#### Pull Requests
+
+1. Coming soon 
+
+#### Blog Posts
+
+1. https://dev.to/hyperthd/release-0-4-determined-not-to-let-everyone-down-once-more-2kc4
+2. Coming soon
+3. Coming soon
