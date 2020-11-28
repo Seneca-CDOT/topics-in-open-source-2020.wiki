@@ -212,7 +212,7 @@ When you have completed all the requirements above, please add your details to t
 |Ekaterina Grinberg| https://egrinberg.medium.com/dps909-lab-8-44abea1ddda4 | https://github.com/egrinberg/Utest/actions | https://github.com/hyunjiLeeTech/URL-FI/pull/26 |
 | Roger Yu | to be updated | https://github.com/rogercyyu/cligon-url-checker/actions | https://github.com/TDDR/checkThatLink/pull/15 |
 | Kimin Lee | https://dev.to/klee214/added-unit-test-and-ci-to-the-findbreakurl-program-4034 | https://github.com/klee214/findBreakURL/actions | https://github.com/joey2031/OSD600-Release0.1/pull/24 |
-| Jie Yang | to be updated | https://github.com/jossiey/LinkChecker-CmdLC/actions | https://github.com/sanji11/find-broken-link/pull/32 |
+| Jie Yang | https://jyangblogs.wordpress.com/2020/11/28/unit-test-continuous-integration/ | https://github.com/jossiey/LinkChecker-CmdLC/actions | https://github.com/sanji11/find-broken-link/pull/32 |
 | Nesa Bertanico | TBU | [Actions](https://github.com/NesaByte/Bapples/actions) | No partner |
 | Paul Sin | [Blog](https://osd600.blogspot.com/2020/11/lab-8.html) | [Actions](https://github.com/jiyoungsin/Command-line-tool/actions) | https://github.com/zg3d/fireLinker/pull/5 |
 | Junyong Liu | https://jliu396.blogspot.com/2020/11/osd600-lab8.html | https://github.com/tianlangwu/urlStatusChecker/actions | https://github.com/lixiaoqity/testLink/pull/15|
