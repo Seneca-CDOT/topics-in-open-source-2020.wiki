@@ -231,7 +231,7 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Tien Phat Nguyen | https://dev.to/phast184/unit-testing-your-code-2b0| https://github.com/phast184/link-checker-tool/actions | Updating
 | Badal Sarkar| TBU | https://github.com/badalsarkar/Blink/actions|https://github.com/eunbeek/findBrokenGlass/pull/20|
 | Devansh Shah | https://dev.to/zg3d/firelinker-testing-2fhh | https://github.com/zg3d/fireLinker/actions | https://github.com/jiyoungsin/Command-line-tool/pull/5|
-| Jasper Mui | Soon | https://github.com/Jasper-Mui/me-check-links/actions| https://github.com/zjjiang2/project-checkurl/pull/15|
+| Jasper Mui | https://muioverflow.wordpress.com/2020/11/28/troublesome-testing/| https://github.com/Jasper-Mui/me-check-links/actions| https://github.com/zjjiang2/project-checkurl/pull/15|
 | Zongwei Yang| https://dev.to/yzwdroid/lab8-unit-test-and-ci-15n0 | https://github.com/yzwdroid/goURL/actions | updating |
 | Wei Huang | https://weihuangosd.blogspot.com/2020/11/code-testing.html | https://github.com/Wei-J-Huang/dlcheck/actions | https://github.com/Jasper-Mui/me-check-links/pull/13 |
 |Pedro Fonseca | TODO | https://github.com/PedroFonsecaDEV/URLpilgrim/actions | https://github.com/StellaJung-Student/http-parser/pull/17|
