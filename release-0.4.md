@@ -297,3 +297,25 @@ Add your information and links below:
 3. 
 
 ***
+
+#### [rogercyyu](https://github.com/rogercyyu) - Roger Yu
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1459 
+2.
+3.
+
+##### Pull Requests
+
+1. 
+2. 
+3. 
+
+##### Blog Posts
+
+1. 
+2. 
+3. 
+
+***
