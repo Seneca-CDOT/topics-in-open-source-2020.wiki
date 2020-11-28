@@ -302,9 +302,7 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/issues/1459 
-2.
-3.
+- https://github.com/Seneca-CDOT/telescope/issues/1459 
 
 ##### Pull Requests
 
