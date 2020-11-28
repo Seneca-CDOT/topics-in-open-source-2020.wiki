@@ -228,6 +228,6 @@ When you have completed all the requirements above, please add your details to t
 | Mintae Kim | https://mintaedotblog.wordpress.com/2020/11/27/lab-8-test-framework-and-continuous-integration/ | https://github.com/sonechca/Dead_Link_Checker/actions | https://github.com/eunbeek/findBrokenGlass/pull/19
 | Thomas-Jayrell LeBlanc | https://tjstavern24697521.wordpress.com/2020/11/27/lab-8-automated-testing-and-continuous-integration/ | https://github.com/IcemanEtika/deadlinkz/actions/ | https://github.com/sonechca/Dead_Link_Checker/pull/12
 | Raymond Rambo | https://dev.to/fluentinstroll/lab-8-and-testing-apps-2gci | https://github.com/fluentinstroll/Link-Checker/actions | https://github.com/StellaJung-Student/http-parser/pull/16
-| Thanh Tien Phat Nguyen | Updating | https://github.com/phast184/link-checker-tool/actions | Updating
+| Thanh Tien Phat Nguyen | https://dev.to/phast184/unit-testing-your-code-2b0| https://github.com/phast184/link-checker-tool/actions | Updating
 | Badal Sarkar| TBU | https://github.com/badalsarkar/Blink/actions|https://github.com/eunbeek/findBrokenGlass/pull/20|
 | Devansh Shah | https://dev.to/zg3d/firelinker-testing-2fhh | https://github.com/zg3d/fireLinker/actions | https://github.com/jiyoungsin/Command-line-tool/pull/5|
