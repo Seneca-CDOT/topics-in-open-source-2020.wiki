@@ -334,3 +334,18 @@ Add your information and links below:
 1. https://student.blog.com/0.4-release
 
 ***
+#### [NesaByte](https://github.com/NesaByte) - Nesa Bertanico
+
+##### Issues
+
+1. https://github.com/manu-urba/dart-covid19-api/issues/2
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. [[ P P P ] PLANS](https://nesabyte.wordpress.com/2020/11/29/p-p-p-plans/)
+
+***
