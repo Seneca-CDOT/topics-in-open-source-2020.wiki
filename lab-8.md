@@ -213,7 +213,7 @@ When you have completed all the requirements above, please add your details to t
 | Roger Yu | https://ryudeveloper.wordpress.com/2020/11/27/lab-8-tests-continuous-integration/ | https://github.com/rogercyyu/cligon-url-checker/actions | https://github.com/TDDR/checkThatLink/pull/15 |
 | Kimin Lee | https://dev.to/klee214/added-unit-test-and-ci-to-the-findbreakurl-program-4034 | https://github.com/klee214/findBreakURL/actions | https://github.com/joey2031/OSD600-Release0.1/pull/24 |
 | Jie Yang | https://jyangblogs.wordpress.com/2020/11/27/unit-test-continuous-integration/ | https://github.com/jossiey/LinkChecker-CmdLC/actions | https://github.com/sanji11/find-broken-link/pull/32 |
-| Nesa Bertanico | TBU | [Actions](https://github.com/NesaByte/Bapples/actions) | No partner |
+| Nesa Bertanico | [Testing Waters](https://nesabyte.wordpress.com/2020/11/29/testing-waters/) | [Actions](https://github.com/NesaByte/Bapples/actions) | No partner |
 | Paul Sin | [Blog](https://osd600.blogspot.com/2020/11/lab-8.html) | [Actions](https://github.com/jiyoungsin/Command-line-tool/actions) | https://github.com/zg3d/fireLinker/pull/5 |
 | Junyong Liu | https://jliu396.blogspot.com/2020/11/osd600-lab8.html | https://github.com/tianlangwu/urlStatusChecker/actions | https://github.com/lixiaoqity/testLink/pull/15|
 | Sanjida Afrin | https://safrin2.medium.com/a-tale-of-automated-testing-98c5b3aad5f3 | https://github.com/sanji11/find-broken-link/actions | https://github.com/lixiaoqity/testLink/pull/16 |
