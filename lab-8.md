@@ -240,3 +240,4 @@ When you have completed all the requirements above, please add your details to t
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-8-blog.html | https://github.com/zjjiang2/project-checkurl/actions | https://github.com/Jasper-Mui/me-check-links/pull/14 |
 | Xiaolu Liu | Coming soon | https://github.com/isabellaliu77/urlChecker/actions | https://github.com/yzwdroid/goURL/pull/14 |
 | Henry Nguyen | Coming soon | https://github.com/HenryZerocool/henz-cli/actions | ... |
+| Abdul Abdi | To be updated | https://github.com/AbdulMAbdi/deadOrNot/actions | ... |
