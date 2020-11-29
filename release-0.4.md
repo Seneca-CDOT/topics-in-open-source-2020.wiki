@@ -317,3 +317,20 @@ Add your information and links below:
 3. 
 
 ***
+#### [mstewardson](https://github.com/MSTEWARDSON) - Matthew Stewardson
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1470
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. https://matthew-k-stewardson.blogspot.com/2020/11/week-10-release-04-part-1.html
+1. https://student.blog.com/0.4-progress
+1. https://student.blog.com/0.4-release
+
+***
