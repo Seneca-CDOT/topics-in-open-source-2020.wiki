@@ -236,7 +236,7 @@ When you have completed all the requirements above, please add your details to t
 | Wei Huang | https://weihuangosd.blogspot.com/2020/11/code-testing.html | https://github.com/Wei-J-Huang/dlcheck/actions | https://github.com/Jasper-Mui/me-check-links/pull/13 |
 |Pedro Fonseca | TODO | https://github.com/PedroFonsecaDEV/URLpilgrim/actions | https://github.com/StellaJung-Student/http-parser/pull/17|
 |Palak Chawla | Coming soon |https://github.com/chawlapalak/Url-Inspector/actions| Coming soon |
-|Mohammed Niaz Ul Haque | TBD | https://github.com/Niaz-Ul-Haque/nlinks/actions| https://github.com/VietnameZe/insane-cli/pull/12 |
+|Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/finally-done-automated-testing-and-ci-heavy-personal-updates-32j9 | https://github.com/Niaz-Ul-Haque/nlinks/actions| https://github.com/VietnameZe/insane-cli/pull/12 |
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-8-blog.html | https://github.com/zjjiang2/project-checkurl/actions | https://github.com/Jasper-Mui/me-check-links/pull/14 |
 | Xiaolu Liu | https://dev.to/isabellaliu77/unit-test-github-action-3cj9 | https://github.com/isabellaliu77/urlChecker/actions | https://github.com/yzwdroid/goURL/pull/14 |
 | Henry Nguyen | Coming soon | https://github.com/HenryZerocool/henz-cli/actions | ... |
