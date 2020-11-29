@@ -28,12 +28,12 @@ Modern software releases rely on package managers and centralized package reposi
 1. create a reproducible, automated build
 1. use some variant of [semantic versioning](https://semver.org/) to precisely identify and communicate the version
 1. use git and git tags to log releases in project history
-1. add a "package" file of some kind, identifying dependencies and which files should be included
+1. add "package" file(s) of some kind, identifying dependencies and which files should be included
 1. upload to a central repository for shared hosting of the release
 
 Depending on the language and ecosystem you are using, here are some recommended approaches to creating your release:
 
-* Node.js: [use npm](https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry).
+* Node.js: [use npm](https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry)
 * Python: [use PyPI](https://packaging.python.org/tutorials/packaging-projects/)
 * Java: [use Maven Central](http://tutorials.jenkov.com/maven/publish-to-central-maven-repository.html)
 * C#: [use NuGet](https://docs.microsoft.com/en-us/nuget/create-packages/overview-and-workflow)
