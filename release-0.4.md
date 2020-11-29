@@ -312,7 +312,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://ryudeveloper.wordpress.com/2020/11/29/release-0-4-the-beginning/
 2. 
 3. 
 
