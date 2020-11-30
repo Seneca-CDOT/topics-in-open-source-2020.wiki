@@ -561,7 +561,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://www.abuzayed.ca/my-blog/osd600/2020/11/30/release-0-3-telescope/
-2. TBU
+2. https://www.abuzayed.ca/my-blog/osd600/2020/11/30/release-0-3-link/
 
 ***
 #### [Mohammed Niaz Ul Haque](https://github.com/Niaz-Ul-Haque) - Mohammed Niaz Ul haque
