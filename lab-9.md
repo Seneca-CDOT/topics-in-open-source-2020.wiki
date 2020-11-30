@@ -110,4 +110,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Your Release on the Package Registry (URL)   |
 |---------------|-------------------------|----------------------------------------------|
-|               |                         |                                              |
+| [Chris Pinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney/help-there-s-a-snake-in-my-pipeline-2mp4 | https://pypi.org/project/He-s-Dead-Jim/ |
