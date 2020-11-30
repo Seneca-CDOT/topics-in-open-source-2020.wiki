@@ -234,7 +234,7 @@ When you have completed all the requirements above, please add your details to t
 | Jasper Mui | https://muioverflow.wordpress.com/2020/11/28/troublesome-testing/| https://github.com/Jasper-Mui/me-check-links/actions| https://github.com/zjjiang2/project-checkurl/pull/15|
 | Zongwei Yang| https://dev.to/yzwdroid/lab8-unit-test-and-ci-15n0 | https://github.com/yzwdroid/goURL/actions | https://github.com/isabellaliu77/urlChecker/pull/13 |
 | Wei Huang | https://weihuangosd.blogspot.com/2020/11/code-testing.html | https://github.com/Wei-J-Huang/dlcheck/actions | https://github.com/Jasper-Mui/me-check-links/pull/13 |
-|Pedro Fonseca | TODO | https://github.com/PedroFonsecaDEV/URLpilgrim/actions | https://github.com/StellaJung-Student/http-parser/pull/17|
+|Pedro Fonseca | https://medium.com/@pedrofonsecadev/jest-and-github-actions-eaf3eaf2427d | https://github.com/PedroFonsecaDEV/URLpilgrim/actions | https://github.com/StellaJung-Student/http-parser/pull/17|
 |Palak Chawla | Coming soon |https://github.com/chawlapalak/Url-Inspector/actions| Coming soon |
 |Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/finally-done-automated-testing-and-ci-heavy-personal-updates-32j9 | https://github.com/Niaz-Ul-Haque/nlinks/actions| https://github.com/VietnameZe/insane-cli/pull/12 |
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-8-blog.html | https://github.com/zjjiang2/project-checkurl/actions | https://github.com/Jasper-Mui/me-check-links/pull/14 |
