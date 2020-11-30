@@ -240,6 +240,6 @@ When you have completed all the requirements above, please add your details to t
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-8-blog.html | https://github.com/zjjiang2/project-checkurl/actions | https://github.com/Jasper-Mui/me-check-links/pull/14 |
 | Xiaolu Liu | https://dev.to/isabellaliu77/unit-test-github-action-3cj9 | https://github.com/isabellaliu77/urlChecker/actions | https://github.com/yzwdroid/goURL/pull/14 |
 | Henry Nguyen | https://dev.to/henryzerocool/testing-for-python-github-action-4baa | https://github.com/HenryZerocool/henz-cli/actions | https://github.com/abuZayed15/check-link/pull/30 |
-| Abdul Abdi | To be updated | https://github.com/AbdulMAbdi/deadOrNot/actions | ... |
+| Abdul Abdi | https://abdulosd.blogspot.com/2020/11/testing.html | https://github.com/AbdulMAbdi/deadOrNot/actions | ... |
 | Abu Zayed Kazi | To be updated | https://github.com/abuZayed15/check-link/actions | https://github.com/HenryZerocool/henz-cli/pull/9 |
 | Jennifer Croft | https://dev.to/strawberries73/osd600-lab8-did-you-say-test-702 | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/actions | https://github.com/joey2031/OSD600-Release0.1/pull/26 |
