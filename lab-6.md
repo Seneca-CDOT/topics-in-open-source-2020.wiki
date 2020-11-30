@@ -161,4 +161,4 @@ When you have completed all the requirements above, please add your details to t
 Anthony Slater | https://dev.to/slaterslater/gustavo-looks-through-a-telescope-27gc | [https://gist.github.com/slaterslater/1403e375f5591150d349972acb31587d](https://gist.github.com/slaterslater/1403e375f5591150d349972acb31587d)|
 | Matthew Ross | https://os-discovery.blogspot.com/2020/11/looking-through-the-telescope.html | https://gist.github.com/matt-ross16/668f89bad7ba84cbcdb546a878f56f15 |
 | Henry Nguyen | https://dev.to/henryzerocool/integrate-my-cli-with-another-project-25pd | https://gist.github.com/HenryZerocool/e015248e5d18218e5beaf3e13755afa8 |
-| Abdul Abdi | to be updated | https://gist.github.com/AbdulMAbdi/82e68bae20a969879fb04df89eab6bf3 |
+| Abdul Abdi | https://abdulosd.blogspot.com/2020/11/telescope.html | https://gist.github.com/AbdulMAbdi/82e68bae20a969879fb04df89eab6bf3 |
