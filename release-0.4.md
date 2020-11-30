@@ -338,11 +338,13 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/manu-urba/dart-covid19-api/issues/2
+1. [Add more Tests](https://github.com/manu-urba/dart-covid19-api/issues/2)
+2. [[ INVALID ] getDayOne()](https://github.com/manu-urba/dart-covid19-api/issues/4)
 
 ##### Pull Requests
 
-1. 
+1. [Adding Examples to each function](https://github.com/manu-urba/dart-covid19-api/pull/3)
+2. [Fixed getDayOne()](https://github.com/manu-urba/dart-covid19-api/pull/5)
 
 ##### Blog Posts
 
