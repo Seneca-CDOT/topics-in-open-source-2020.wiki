@@ -241,3 +241,4 @@ When you have completed all the requirements above, please add your details to t
 | Xiaolu Liu | https://dev.to/isabellaliu77/unit-test-github-action-3cj9 | https://github.com/isabellaliu77/urlChecker/actions | https://github.com/yzwdroid/goURL/pull/14 |
 | Henry Nguyen | Coming soon | https://github.com/HenryZerocool/henz-cli/actions | ... |
 | Abdul Abdi | To be updated | https://github.com/AbdulMAbdi/deadOrNot/actions | ... |
+| Abu Zayed Kazi | To be updated | https://github.com/abuZayed15/check-link/actions | https://github.com/HenryZerocool/henz-cli/pull/9 |
