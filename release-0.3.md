@@ -667,12 +667,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1380
-2. In progress
+2. https://github.com/E011011101001/Twitter-Block-With-Love/pull/8
 
 ##### Blog Posts
 
 1. https://dev.to/yuanleemidori/first-time-working-with-jsx-3op6
-2. 
+2. https://dev.to/yuanleemidori/first-time-working-with-twitter-api-26le
 
 ***
 #### [zg3d](https://github.com/zg3d) - Devansh Shah
