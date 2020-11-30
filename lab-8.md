@@ -239,6 +239,6 @@ When you have completed all the requirements above, please add your details to t
 |Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/finally-done-automated-testing-and-ci-heavy-personal-updates-32j9 | https://github.com/Niaz-Ul-Haque/nlinks/actions| https://github.com/VietnameZe/insane-cli/pull/12 |
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-8-blog.html | https://github.com/zjjiang2/project-checkurl/actions | https://github.com/Jasper-Mui/me-check-links/pull/14 |
 | Xiaolu Liu | https://dev.to/isabellaliu77/unit-test-github-action-3cj9 | https://github.com/isabellaliu77/urlChecker/actions | https://github.com/yzwdroid/goURL/pull/14 |
-| Henry Nguyen | Coming soon | https://github.com/HenryZerocool/henz-cli/actions | https://github.com/abuZayed15/check-link/pull/30 |
+| Henry Nguyen | https://dev.to/henryzerocool/testing-for-python-github-action-4baa | https://github.com/HenryZerocool/henz-cli/actions | https://github.com/abuZayed15/check-link/pull/30 |
 | Abdul Abdi | To be updated | https://github.com/AbdulMAbdi/deadOrNot/actions | ... |
 | Abu Zayed Kazi | To be updated | https://github.com/abuZayed15/check-link/actions | https://github.com/HenryZerocool/henz-cli/pull/9 |
