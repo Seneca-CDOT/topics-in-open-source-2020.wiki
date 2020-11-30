@@ -269,7 +269,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://ekim105.wordpress.com/2020/11/28/release0-4-edit/
 2. 
 3. 
 
