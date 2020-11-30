@@ -393,3 +393,22 @@ Add your information and links below:
 1. TODO
 
 ***
+
+***
+#### [sanji11](https://github.com/sanji11) - Sanjida Afrin
+
+##### Issues
+
+1. https://github.com/IanWalston/qasong/issues/157
+
+##### Pull Requests
+
+1. Coming soon
+
+##### Blog Posts
+
+1. https://safrin2.medium.com/plan-for-release-0-4-c39ae1522655
+2. Coming soon
+3. Coming soon
+
+***
