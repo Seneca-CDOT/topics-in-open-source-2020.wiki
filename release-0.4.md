@@ -412,3 +412,26 @@ Add your information and links below:
 3. Coming soon
 
 ***
+
+***
+#### [yzwdroid](https://github.com/yzwdroid) - Zongwei Yang
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1336
+2. https://github.com/Seneca-CDOT/telescope/issues/1301
+3. 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1345
+2. Coming soon
+3. Coming soon
+
+##### Blog Posts
+
+1. https://dev.to/yzwdroid/release-0-41-3j2o
+2. Coming soon
+3. Coming soon
+
+***
