@@ -560,7 +560,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBU
+1. https://www.abuzayed.ca/my-blog/osd600/2020/11/30/release-0-3-telescope/
 2. TBU
 
 ***
