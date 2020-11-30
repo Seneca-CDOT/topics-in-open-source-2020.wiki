@@ -371,3 +371,25 @@ Add your information and links below:
 1. TBA
 
 ***
+
+#### [Pedro Fonseca](https://github.com/PedroFonsecaDEV) - Pedro Fonseca
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1366
+* https://github.com/Seneca-CDOT/telescope/issues/1358
+* TODO
+ 
+##### Pull Requests
+
+1. TODO
+1. TODO
+1. TODO
+
+##### Blog Posts
+
+1. https://medium.com/@pedrofonsecadev/release-4-before-the-beginning-1-b2ef511cce6e
+1. TODO
+1. TODO
+
+***
