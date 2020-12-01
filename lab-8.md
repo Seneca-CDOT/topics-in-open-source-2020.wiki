@@ -246,3 +246,4 @@ When you have completed all the requirements above, please add your details to t
 | Joel Azwar | https://joelazwaros.blogspot.com/2020/11/testing-testing-1-10-11.html| https://github.com/joelazwar/linkChek/actions | TBD |
 | Royce Ayroso-Ong | Coming soon | https://github.com/rjayroso/haystack-link-checker/actions | Coming soon |
 | Mamadou Diallo |https://mamadou--diallo.blogspot.com/2020/11/lab-8.html | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/actions | Coming soon |
+| Abdulbasid Guled | https://dev.to/hyperthd/lab-8-an-automated-process-on-my-urlautomationmachine-just-what-we-needed-44h | https://github.com/HyperTHD/URLAutomationMachine/actions | Coming soon |
