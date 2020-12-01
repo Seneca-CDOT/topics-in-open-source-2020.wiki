@@ -463,3 +463,17 @@ Add your information and links below:
 3. 
 
 ***
+***
+#### [klee214](https://github.com/klee214) - Kimin Lee
+
+##### Issues
+
+##### Pull Requests
+
+##### Blog Posts
+
+1. https://dev.to/klee214/release-0-4-part1-choosing-a-open-source-project-2djg
+2. 
+3. 
+
+***
