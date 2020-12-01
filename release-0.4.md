@@ -441,3 +441,24 @@ Add your information and links below:
 3. Coming soon
 
 ***
+#### [badalsarkar](https://github.com/badalsarkar) - Badal Sarkar
+
+##### Issues
+
+1. 
+2. 
+3. 
+
+##### Pull Requests
+
+1. 
+2. 
+3. 
+
+##### Blog Posts
+
+1. https://badalsarkar.ca/blog-opensource/opensource/release-04-planning/
+2. 
+3. 
+
+***
