@@ -467,7 +467,7 @@ Add your information and links below:
 #### [klee214](https://github.com/klee214) - Kimin Lee
 
 ##### Issues
-
+https://github.com/PerhapsSomeone/GreenLight/issues/18
 ##### Pull Requests
 
 ##### Blog Posts
