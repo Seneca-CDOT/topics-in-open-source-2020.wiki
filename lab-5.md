@@ -457,6 +457,7 @@ When you have completed all the requirements above, please add your details to t
 | Abdul Abdi | https://abdulosd.blogspot.com/2020/11/refactoring.html | [4da229e](https://github.com/AbdulMAbdi/deadOrNot/commit/4da229ec521b7e4046d87c34bd4755816d1e94f7)
 | Anthony Slater | https://dev.to/slaterslater/concurrent-futures-and-showing-progress-56mc | [30ac36d](https://github.com/slaterslater/gustavo/commit/30ac36dc101c0af1edf55cfa81059e7eec42d4d6)
 | Henry Nguyen | https://dev.to/henryzerocool/git-rebase-4kol | [bee645](https://github.com/HenryZerocool/henz-cli/commit/bee6450a5f96be95708025b94ab728cc9592e403)
+|Palak Chawla | https://palak-chawla.blogspot.com/2020/10/lab-5.html | [fb591d](https://github.com/chawlapalak/Url-Inspector/pull/13/commits/fb591dfb00ecde0987d6b671e5fd9bfe5039bd7d) |
 
 
 
