@@ -244,3 +244,4 @@ When you have completed all the requirements above, please add your details to t
 | Abu Zayed Kazi | To be updated | https://github.com/abuZayed15/check-link/actions | https://github.com/HenryZerocool/henz-cli/pull/9 |
 | Jennifer Croft | https://dev.to/strawberries73/osd600-lab8-did-you-say-test-702 | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/actions | https://github.com/joey2031/OSD600-Release0.1/pull/26 |
 | Joel Azwar | TBD | https://github.com/joelazwar/linkChek/actions | TBD |
+| Royce Ayroso-Ong | Coming soon | https://github.com/rjayroso/haystack-link-checker/actions | Coming soon |
