@@ -353,6 +353,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [[ P P P ] PLANS](https://nesabyte.wordpress.com/2020/11/29/p-p-p-plans/)
+2. [[ P P P ] PROGRESS](https://nesabyte.wordpress.com/2020/12/01/p-p-p-progress/)
 
 ***
 
