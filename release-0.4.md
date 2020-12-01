@@ -340,11 +340,15 @@ Add your information and links below:
 
 1. [Add more Tests](https://github.com/manu-urba/dart-covid19-api/issues/2)
 2. [[ INVALID ] getDayOne()](https://github.com/manu-urba/dart-covid19-api/issues/4)
+3. [[ New Function ] getWorld()](https://github.com/manu-urba/dart-covid19-api/issues/6)
+4. [[ Unhandled exception ] getDayOne()](https://github.com/manu-urba/dart-covid19-api/issues/7)
 
 ##### Pull Requests
 
 1. [Adding Examples to each function](https://github.com/manu-urba/dart-covid19-api/pull/3)
 2. [Fixed getDayOne()](https://github.com/manu-urba/dart-covid19-api/pull/5)
+3. [Fixed Unhandled execption from getDayOne()](https://github.com/manu-urba/dart-covid19-api/pull/8)
+4. [Added a new function getWorld()](https://github.com/manu-urba/dart-covid19-api/pull/9)
 
 ##### Blog Posts
 
