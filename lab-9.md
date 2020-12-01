@@ -113,3 +113,4 @@ When you have completed all the requirements above, please add your details to t
 | [Chris Pinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney/help-there-s-a-snake-in-my-pipeline-2mp4 | https://pypi.org/project/He-s-Dead-Jim/ |
 | [Tim Roberts](https://github.com/TDDR/) | https://dps909tddr.tech.blog/lab-9-releasing-version-1-0-and-beyond/ | https://pypi.org/project/Check-That-Link/
 | [Joseph (joey) Assal](https://github.com/joey2031) | Comming soon | https://www.npmjs.com/package/jassal-link-checker |
+| [Khoi Nguyen Vu (Tony)](https://github.com/tonyvugithub) | To be updated | https://pkg.go.dev/github.com/tonyvugithub/GoURLsCheckerCLI |
