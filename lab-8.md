@@ -235,7 +235,7 @@ When you have completed all the requirements above, please add your details to t
 | Zongwei Yang| https://dev.to/yzwdroid/lab8-unit-test-and-ci-15n0 | https://github.com/yzwdroid/goURL/actions | https://github.com/isabellaliu77/urlChecker/pull/13 |
 | Wei Huang | https://weihuangosd.blogspot.com/2020/11/code-testing.html | https://github.com/Wei-J-Huang/dlcheck/actions | https://github.com/Jasper-Mui/me-check-links/pull/13 |
 |Pedro Fonseca | https://medium.com/@pedrofonsecadev/jest-and-github-actions-eaf3eaf2427d | https://github.com/PedroFonsecaDEV/URLpilgrim/actions | https://github.com/StellaJung-Student/http-parser/pull/17|
-|Palak Chawla | Coming soon |https://github.com/chawlapalak/Url-Inspector/actions| Coming soon |
+|Palak Chawla | https://palak-chawla.blogspot.com/2020/11/lab-89-double-trouble.html |https://github.com/chawlapalak/Url-Inspector/actions| https://github.com/Shinh18/urltester/pull/10 |
 |Mohammed Niaz Ul Haque | https://dev.to/niazulhaque/finally-done-automated-testing-and-ci-heavy-personal-updates-32j9 | https://github.com/Niaz-Ul-Haque/nlinks/actions| https://github.com/VietnameZe/insane-cli/pull/12 |
 | Zong Jin Jiang | https://zjjiang2.blogspot.com/2020/11/lab-8-blog.html | https://github.com/zjjiang2/project-checkurl/actions | https://github.com/Jasper-Mui/me-check-links/pull/14 |
 | Xiaolu Liu | https://dev.to/isabellaliu77/unit-test-github-action-3cj9 | https://github.com/isabellaliu77/urlChecker/actions | https://github.com/yzwdroid/goURL/pull/14 |
