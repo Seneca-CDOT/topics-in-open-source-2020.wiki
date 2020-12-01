@@ -245,3 +245,4 @@ When you have completed all the requirements above, please add your details to t
 | Jennifer Croft | https://dev.to/strawberries73/osd600-lab8-did-you-say-test-702 | https://github.com/strawberries73/OSD600-Journey-on-rocky-trails/actions | https://github.com/joey2031/OSD600-Release0.1/pull/26 |
 | Joel Azwar | https://joelazwaros.blogspot.com/2020/11/testing-testing-1-10-11.html| https://github.com/joelazwar/linkChek/actions | TBD |
 | Royce Ayroso-Ong | Coming soon | https://github.com/rjayroso/haystack-link-checker/actions | Coming soon |
+| Mamadou Diallo |https://mamadou--diallo.blogspot.com/2020/11/lab-8.html | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/actions | Coming soon |
