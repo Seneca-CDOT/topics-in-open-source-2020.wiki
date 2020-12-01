@@ -247,4 +247,4 @@ When you have completed all the requirements above, please add your details to t
 | Royce Ayroso-Ong | Coming soon | https://github.com/rjayroso/haystack-link-checker/actions | Coming soon |
 | Mamadou Diallo |https://mamadou--diallo.blogspot.com/2020/11/lab-8.html | https://github.com/mamadou-diallo/HTML-Link-Reviewer-/actions | Coming soon |
 | Abdulbasid Guled | https://dev.to/hyperthd/lab-8-an-automated-process-on-my-urlautomationmachine-just-what-we-needed-44h | https://github.com/HyperTHD/URLAutomationMachine/actions | Coming soon |
-|Ruby Anne Bautista|in progress|https://github.com/rubyAnneB/linkReaper-cli/actions|https://github.com/rjayroso/haystack-link-checker/pull/18|
+|Ruby Anne Bautista|https://rabautista.medium.com/back-to-testing-160d52a001df|https://github.com/rubyAnneB/linkReaper-cli/actions|https://github.com/rjayroso/haystack-link-checker/pull/18|
