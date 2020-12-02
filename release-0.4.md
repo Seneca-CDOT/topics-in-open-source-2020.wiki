@@ -478,3 +478,22 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 3. 
 
 ***
+#### [jasper-mui](https://github.com/Jasper-Mui) - Jasper Mui
+
+##### Issues
+
+1. https://github.com/IanWalston/qasong/issues/117
+
+
+##### Pull Requests
+
+1. 
+
+
+##### Blog Posts
+
+1. https://muioverflow.wordpress.com/2020/12/02/my-open-source-plans/
+2. 
+3. 
+
+***
