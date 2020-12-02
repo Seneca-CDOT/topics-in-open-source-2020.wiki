@@ -115,4 +115,4 @@ When you have completed all the requirements above, please add your details to t
 | [Joseph (joey) Assal](https://github.com/joey2031) | https://osd600-joey-assal.blogspot.com/2020/12/osd600-lab-10.html | https://www.npmjs.com/package/jassal-link-checker |
 | [Khoi Nguyen Vu (Tony)](https://github.com/tonyvugithub) | https://tonyknvu.medium.com/i-love-go-a-lot-but-maybe-not-their-documentation-the-struggle-is-real-aa2af21c6af9 | https://pkg.go.dev/github.com/tonyvugithub/GoURLsCheckerCLI |
 |Jasper Mui| https://muioverflow.wordpress.com/2020/12/01/npm-me-check-link/| https://www.npmjs.com/package/@jasper-mui/me-check-link|
-|Hyunji Lee| https://hyunjijanelee.blogspot.com/2020/12/lab9-publish-link-checker-tool.html | https://www.npmjs.com/package/hyunji-link-checker|
+|[Hyunji Lee](https://github.com/hyunjiLeeTech)| https://hyunjijanelee.blogspot.com/2020/12/lab9-publish-link-checker-tool.html | https://www.npmjs.com/package/hyunji-link-checker|
