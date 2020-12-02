@@ -367,13 +367,15 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1440#issuecomment-731634819
+2. https://github.com/Seneca-CDOT/telescope/pull/1440#issuecomment-731634819
+3. https://github.com/Seneca-CDOT/telescope/pull/1440#issuecomment-731634819
 
 
 ##### Blog Posts
 
 1. https://osd600.blogspot.com/2020/11/new-beginnings.html
-1. https://osd600.blogspot.com/2020/12/the-progress.html
-1. https://osd600.blogspot.com/2020/12/the-progress.html
+2. https://osd600.blogspot.com/2020/12/the-progress.html
+3. 
 
 ***
 
