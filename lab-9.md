@@ -118,7 +118,7 @@ When you have completed all the requirements above, please add your details to t
 |[Hyunji Lee](https://github.com/hyunjiLeeTech)| https://hyunjijanelee.blogspot.com/2020/12/lab9-publish-link-checker-tool.html | https://www.npmjs.com/package/hyunji-link-checker|
 | [Sanjida Afrin](https://github.com/sanji11/find-broken-link) | https://safrin2.medium.com/release-find-broken-link-9dd8f4f4011d | https://www.npmjs.com/package/findbrokenurl |
 | [Zong Jin](https://github.com/zjjiang2/project-checkurl) | https://zjjiang2.blogspot.com/2020/12/lab-9-blog.html | https://www.npmjs.com/package/project-checkurl |
-| [Minh Huy Nguyen](https://github.com/vietnameze) | updating | https://www.npmjs.com/package/insane-cli |
+| [Minh Huy Nguyen](https://github.com/vietnameze) | https://x7z.net/lab09 | https://www.npmjs.com/package/insane-cli |
 
 
 
