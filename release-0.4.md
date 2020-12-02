@@ -362,19 +362,19 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/1416
-* TBA
+* https://github.com/Seneca-CDOT/telescope/issues/1416
 * TBA
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1440#issuecomment-731634819
-1. TBA
+1. https://github.com/Seneca-CDOT/telescope/pull/1440#issuecomment-731634819
 1. TBA
 
 ##### Blog Posts
 
 1. https://osd600.blogspot.com/2020/11/new-beginnings.html
-1. TBA
+1. https://osd600.blogspot.com/2020/12/the-progress.html
 1. TBA
 
 ***
