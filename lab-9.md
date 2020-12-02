@@ -116,3 +116,4 @@ When you have completed all the requirements above, please add your details to t
 | [Khoi Nguyen Vu (Tony)](https://github.com/tonyvugithub) | https://tonyknvu.medium.com/i-love-go-a-lot-but-maybe-not-their-documentation-the-struggle-is-real-aa2af21c6af9 | https://pkg.go.dev/github.com/tonyvugithub/GoURLsCheckerCLI |
 |Jasper Mui| https://muioverflow.wordpress.com/2020/12/01/npm-me-check-link/| https://www.npmjs.com/package/@jasper-mui/me-check-link|
 |[Hyunji Lee](https://github.com/hyunjiLeeTech)| https://hyunjijanelee.blogspot.com/2020/12/lab9-publish-link-checker-tool.html | https://www.npmjs.com/package/hyunji-link-checker|
+| [Sanjida Afrin](https://github.com/sanji11/find-broken-link) | https://safrin2.medium.com/release-find-broken-link-9dd8f4f4011d | https://www.npmjs.com/package/findbrokenurl
