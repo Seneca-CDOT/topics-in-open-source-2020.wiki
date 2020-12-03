@@ -123,3 +123,5 @@ When you have completed all the requirements above, please add your details to t
 | [Wei Huang](https://github.com/Wei-J-Huang) | https://weihuangosd.blogspot.com/2020/12/updating-dlcheck-release.html | https://www.npmjs.com/package/dlcheck |
 | [Leon Li](https://github.com/lixiaoqity) | https://gonewiththewind1982.blogspot.com/2020/12/publish-project-in-lab-9.html | https://www.npmjs.com/package/link-checker-lixiaoqi |
 | [Abdulbasid Guled](https://github.com/hyperthd) | https://dev.to/hyperthd/lab-9-now-the-world-can-automate-status-codes-136p | https://pypi.org/project/UrlAutomationMachine/ |
+| [Mohammed Niaz Ul Haque](https://github.com/Niaz-Ul-Haque) |TBD | https://www.npmjs.com/package/nlinks |
+
