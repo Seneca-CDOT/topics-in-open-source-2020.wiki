@@ -410,13 +410,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. Coming soon
+1. https://github.com/IanWalston/qasong/pull/173
 
 ##### Blog Posts
 
 1. https://safrin2.medium.com/plan-for-release-0-4-c39ae1522655
-2. Coming soon
-3. Coming soon
+2. https://safrin2.medium.com/any-progress-5b3f71a27c8f
+3. https://safrin2.medium.com/final-result-2f34f85ffd71
 
 ***
 
