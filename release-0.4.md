@@ -133,12 +133,12 @@ Add your information and links below:
 1. [The Issue](https://github.com/FreeTubeApp/FreeTube/issues/637)
 
 ##### Pull Requests
-1. The PR
+1. [The PR](https://github.com/FreeTubeApp/FreeTube/pull/828)
 
 ##### Blog Posts
 
 1. [The Plan](https://dps909tddr.tech.blog/release-0-4-the-final-countdown/)
-
+2. [The Update](https://dps909tddr.tech.blog/release-0-4-the-update/)
 
 ***
 #### [egrinberg](https://github.com/egrinberg) - Ekaterina Grinberg
