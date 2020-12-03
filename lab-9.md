@@ -120,6 +120,6 @@ When you have completed all the requirements above, please add your details to t
 | [Zong Jin Jiang](https://github.com/zjjiang2/project-checkurl) | https://zjjiang2.blogspot.com/2020/12/lab-9-blog.html | https://www.npmjs.com/package/project-checkurl |
 | [Minh Huy Nguyen](https://github.com/vietnameze) | https://x7z.net/lab09 | https://www.npmjs.com/package/insane-cli |
 | [Roger Yu](https://github.com/rogercyyu) | https://ryudeveloper.wordpress.com/2020/12/02/lab-9-package-release/ | https://pypi.org/project/cligon/#description |
-
+| [Wei Huang](https://github.com/Wei-J-Huang) | https://weihuangosd.blogspot.com/2020/12/updating-dlcheck-release.html | https://www.npmjs.com/package/dlcheck |
 
 
