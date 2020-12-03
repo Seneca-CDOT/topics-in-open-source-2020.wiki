@@ -200,18 +200,18 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/Tithibots/tithiwa/issues/23
-2. https://github.com/Tithibots/tithiwa/issues/25
+1. https://github.com/Tithibots/tithiwa/issues/48
+2. https://github.com/Tithibots/tithiwa/issues/62
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Tithibots/tithiwa/pull/74
 2. 
 
 ##### Blog Posts
 
 1. https://plamenvelkovtech.blogspot.com/2020/11/release-041-planning-my-life-for-next-2.html
-2. 
+2. https://plamenvelkovtech.blogspot.com/2020/12/release-042-progression-tree.html
 3. 
 
 ***
