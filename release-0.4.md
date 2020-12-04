@@ -496,7 +496,7 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 ##### Blog Posts
 
 1. https://muioverflow.wordpress.com/2020/12/02/my-open-source-plans/
-2. 
+2. https://muioverflow.wordpress.com/2020/12/04/my-open-source-sprint-progress/
 3. 
 
 ***
