@@ -164,6 +164,7 @@ Add your information and links below:
 
 ##### Blog Posts
 1. [week 1](https://osd600-joey-assal.blogspot.com/2020/11/osd600-release-04-part-1.html)
+2. [week 3](https://osd600-joey-assal.blogspot.com/2020/12/osd600-release-04-part-2.html)
 
 ***
 ### [hyunjiLeeTech](https://github.com/hyunjiLeeTech) - Hyunji Lee
