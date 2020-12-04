@@ -482,11 +482,15 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 ##### Issues
 
 1. https://github.com/IanWalston/qasong/issues/117
+2. https://github.com/IanWalston/qasong/issues/183
+3. https://github.com/IanWalston/qasong/issues/180
 
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/IanWalston/qasong/pull/177
+2. https://github.com/IanWalston/qasong/pull/188
+3. https://github.com/IanWalston/qasong/pull/190
 
 
 ##### Blog Posts
