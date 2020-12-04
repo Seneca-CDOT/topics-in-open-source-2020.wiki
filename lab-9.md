@@ -126,3 +126,4 @@ When you have completed all the requirements above, please add your details to t
 | [Mohammed Niaz Ul Haque](https://github.com/Niaz-Ul-Haque) |TBD | https://www.npmjs.com/package/nlinks |
 | [Junyong Liu](https://github.com/tianlangwu/urlStatusChecker) | https://jliu396.blogspot.com/2020/12/osd600-lab9.html | https://www.npmjs.com/package/urlstatuschecker |
 | [Michael Brackett](https://github.com/MLJBrackett/link-check) | TBU | https://pypi.org/project/linkcheck-pkg-MLJBrackett/ |
+| [Ekaterina Grinberg](https://github.com/egrinberg/Utest) | to be updated | https://www.npmjs.com/package/urltest-2 |
