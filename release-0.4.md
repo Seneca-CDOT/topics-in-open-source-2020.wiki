@@ -152,6 +152,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [week 1](https://egrinberg.medium.com/dps909-release-0-4-week-1-2a80bd842e67)
+2. [week 2](https://egrinberg.medium.com/dps909-release-0-4-week-2-81c817768d6d)
 
 
 ***
