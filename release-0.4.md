@@ -523,3 +523,15 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 1.
 1.
 ***
+#### [IcemanEtika](https://github.com/IcemanEtika) - Thomas-Jayrell LeBlanc
+
+##### Issues
+1. 
+
+##### Pull Requests
+1. 
+
+##### Blog Posts
+1. https://tjstavern24697521.wordpress.com/2020/11/30/release-0-4-part-1-planning/
+
+***
