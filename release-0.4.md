@@ -331,7 +331,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://matthew-k-stewardson.blogspot.com/2020/11/week-10-release-04-part-1.html
-1. https://student.blog.com/0.4-progress
+1. https://matthew-k-stewardson.blogspot.com/2020/12/week-11-release-04-part-2.html
 1. https://student.blog.com/0.4-release
 
 ***
