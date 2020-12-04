@@ -310,13 +310,11 @@ Add your information and links below:
 ##### Pull Requests
 
 1. 
-2. 
-3. 
 
 ##### Blog Posts
 
 1. https://ryudeveloper.wordpress.com/2020/11/29/release-0-4-the-beginning/
-2. 
+2. https://ryudeveloper.wordpress.com/2020/12/04/release-0-4-the-middle/
 3. 
 
 ***
