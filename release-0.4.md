@@ -177,6 +177,7 @@ Add your information and links below:
 
 ##### Blog Posts
 1. https://hyunjijanelee.blogspot.com/2020/11/release-40-part-1.html
+2. https://hyunjijanelee.blogspot.com/2020/12/release-40-part-2-progress.html
 
 ***
 #### [chrispinkney](https://github.com/chrispinkney) - Chris Pinkney
