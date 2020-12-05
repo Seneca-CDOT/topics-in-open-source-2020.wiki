@@ -136,3 +136,4 @@ When you have completed all the requirements above, please add your details to t
 |[Philip Golovin](https://github.com/1jz)| https://1jz.tech.blog/2020/12/05/releasing-a-package/ | https://pkg.go.dev/github.com/1jz/WISA |
 |[Jie Yang](https://github.com/jossiey) | TBU | https://search.maven.org/artifact/com.github.jossiey/LinkChecker-CmdLC/1.0/jar |
 |[Badal Sarkar](https://github.com/badalsarkar/Blink)|TBU|https://search.maven.org/artifact/ca.badalsarkar/blink|
+|[Jennifer Croft]() | TBU | https://www.npmjs.com/package/jenn-brokenlink |
