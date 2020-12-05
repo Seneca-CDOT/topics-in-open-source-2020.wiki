@@ -592,13 +592,13 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 
 1. https://github.com/blackjackkent/RPThreadTrackerV3.FrontEnd/issues/144
 2. https://github.com/ahmedsakr/liwg/issues/20
-3. 
+3. https://github.com/jrobind/dev-jot/issues/9
 
 ##### Pull Requests
 
 1. https://github.com/blackjackkent/RPThreadTrackerV3.FrontEnd/pull/147
 2. https://github.com/ahmedsakr/liwg/pull/21
-3. 
+3. https://github.com/jrobind/dev-jot/pull/11
 
 ##### Blog Posts
 
