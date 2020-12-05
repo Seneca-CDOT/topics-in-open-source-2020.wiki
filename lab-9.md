@@ -129,4 +129,5 @@ When you have completed all the requirements above, please add your details to t
 | [Ekaterina Grinberg](https://github.com/egrinberg/Utest) | to be updated | https://www.npmjs.com/package/urltest-2 |
 | [Stella Jung](https://github.com/StellaJung-Student/http-parser) | to be updated | https://www.npmjs.com/package/http-checker |
 | [Thomas-Jayrell LeBlanc](https://github.com/IcemanEtika) |https://tjstavern24697521.wordpress.com/2020/12/04/lab-9-deadlinkz-finally-releases/ | https://pypi.org/project/deadlinkz/ |
-| [Muskan Shinh](https://github.com/Shinh18) | TBU | https://www.npmjs.com/package/urltester2
+| [Muskan Shinh](https://github.com/Shinh18) | TBU | https://www.npmjs.com/package/urltester2 |
+| [Mintae Kim](https://github.com/sonechca) | TBU | https://pypi.org/project/Dead-Link-Checker |
