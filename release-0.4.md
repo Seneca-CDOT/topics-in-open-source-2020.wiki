@@ -557,3 +557,18 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 1.
 ***
 
+#### [1jz](https://github.com/1jz) - Philip Golovin
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1189
+
+##### Pull Requests
+
+1.
+
+##### Blog Posts
+
+1 & 2. https://1jz.tech.blog/2020/12/04/release-0-4-part-1-and-2/
+
+***
