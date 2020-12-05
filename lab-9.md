@@ -134,7 +134,7 @@ When you have completed all the requirements above, please add your details to t
 |[Ruby Anne Bautista](https://github.com/rubyAnneB)|https://medium.com/@rabautista/packaging-and-sending-it-off-807a182d3d11|https://pypi.org/project/linkreaper/|
 |[Matthew Stewardson](https://github.com/MSTEWARDSON)| https://matthew-k-stewardson.blogspot.com/2020/12/week-11-lab-9-releasing-linkstatus.html | https://pkg.go.dev/github.com/MSTEWARDSON/LinkStatus)   |
 |[Philip Golovin](https://github.com/1jz)| https://1jz.tech.blog/2020/12/05/releasing-a-package/ | https://pkg.go.dev/github.com/1jz/WISA |
-|[Jie Yang](https://github.com/jossiey) | TBU | https://search.maven.org/artifact/com.github.jossiey/LinkChecker-CmdLC/1.0/jar |
+|[Jie Yang](https://github.com/jossiey) | https://jyangblogs.wordpress.com/2020/12/05/deploy-a-java-application/ | https://search.maven.org/artifact/com.github.jossiey/LinkChecker-CmdLC/1.0/jar |
 |[Badal Sarkar](https://github.com/badalsarkar/Blink)|TBU|https://search.maven.org/artifact/ca.badalsarkar/blink|
 |[Jennifer Croft](https://github.com/strawberries73) | TBU | https://www.npmjs.com/package/jenn-brokenlink |
 |[Mamadou Diallo](https://github.com/mamadou-diallo) | TBU | https://search.maven.org/artifact/com.github.mamadou-diallo/HTML-Link-Reviewer-/1.0.0/jar |
