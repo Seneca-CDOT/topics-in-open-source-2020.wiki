@@ -390,14 +390,14 @@ Add your information and links below:
  
 ##### Pull Requests
 
-1. TODO
+1. https://github.com/Seneca-CDOT/telescope/pull/1472
 1. TODO
 1. TODO
 
 ##### Blog Posts
 
 1. https://medium.com/@pedrofonsecadev/release-4-before-the-beginning-1-b2ef511cce6e
-1. TODO
+1. https://medium.com/@pedrofonsecadev/release-4-2-road-24798a092f50
 1. TODO
 
 ***
