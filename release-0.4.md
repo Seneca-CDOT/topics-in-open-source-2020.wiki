@@ -572,3 +572,16 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 1 & 2. https://1jz.tech.blog/2020/12/04/release-0-4-part-1-and-2/
 
 ***
+#### [Stella Jung](https://github.com/StellaJung-Student) - Stella Jung
+
+#### Issues
+1. https://github.com/ZeroDiverse/Newcastle-organizer-server/issues/18
+##### Pull Requests
+1. https://github.com/ZeroDiverse/Newcastle-organizer-server/pull/21 
+
+##### Blog Posts
+1. To be updated
+2. To be updated
+3. To be updated
+
+***
