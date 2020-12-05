@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 |[Jie Yang](https://github.com/jossiey) | TBU | https://search.maven.org/artifact/com.github.jossiey/LinkChecker-CmdLC/1.0/jar |
 |[Badal Sarkar](https://github.com/badalsarkar/Blink)|TBU|https://search.maven.org/artifact/ca.badalsarkar/blink|
 |[Jennifer Croft](https://github.com/strawberries73) | TBU | https://www.npmjs.com/package/jenn-brokenlink |
+|[Mamadou Diallo](https://github.com/mamadou-diallo) | TBU | https://search.maven.org/artifact/com.github.mamadou-diallo/HTML-Link-Reviewer-/1.0.0/jar |
