@@ -580,8 +580,8 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 1. https://github.com/ZeroDiverse/Newcastle-organizer-server/pull/21 
 
 ##### Blog Posts
-1. To be updated
-2. To be updated
+1. https://sostellajung.blogspot.com/2020/12/advanced-journey-for-passport-and.html
+2. https://sostellajung.blogspot.com/2020/12/advanced-journey-for-passport-and_5.html
 3. To be updated
 
 ***
