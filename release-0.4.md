@@ -460,7 +460,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://badalsarkar.ca/blog-opensource/opensource/release-04-planning/
-2. 
+2. https://badalsarkar.ca/blog-opensource/opensource/kafka-in-butterfly/
 3. 
 
 ***
