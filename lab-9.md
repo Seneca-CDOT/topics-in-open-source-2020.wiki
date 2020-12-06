@@ -145,3 +145,4 @@ When you have completed all the requirements above, please add your details to t
 |[Thanh Tien Phat Nguyen](https://github.com/phast184)| https://dev.to/phast184/publish-your-first-package-on-npm-6p | https://www.npmjs.com/package/link-checker-tool |
 |[Eunbee Kim](https://github.com/eunbeek)| https://ekim105.wordpress.com/2020/12/05/deploy-git-tag | - |
 |[Joel Azwar](https://github.com/joelazwar)| TBD | https://www.npmjs.com/package/link-chek |
+| [Palak Chawla](https://github.com/chawlapalak) | https://palak-chawla.blogspot.com/2020/12/lab-9-last-chronicle.html | https://www.npmjs.com/package/urls-inspector |
