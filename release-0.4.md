@@ -605,3 +605,18 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 3. 
 
 ***
+#### [joelazwar](https://github.com/joelazwar) - Joel Azwar
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1480
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. https://joelazwaros.blogspot.com/2020/12/release-04-progress-i-ii-telescope.html
+
+***
