@@ -141,3 +141,4 @@ When you have completed all the requirements above, please add your details to t
 |[kimin lee](https://github.com/klee214/findBreakURL) | https://dev.to/klee214/the-last-lab-git-tagging-and-publishing-to-npm-310j| https://www.npmjs.com/package/kimin-url-checker |
 |[Raymond Rambo](https://github.com/fluentinstroll)| https://dev.to/fluentinstroll/creating-the-first-release-and-link-checker-1-0-30o3 | https://www.npmjs.com/package/l-checker |
 |[Henry Nguyen](https://github.com/HenryZerocool)| TBU | https://pypi.org/project/henzcli/ |
+| [Zongwei Yang](https://github.com/yzwdroid) | https://dev.to/yzwdroid/release-go-package-4p34 | https://pkg.go.dev/github.com/yzwdroid/goURL |
