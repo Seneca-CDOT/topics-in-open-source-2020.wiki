@@ -184,8 +184,8 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/issues/1436
-2. https://github.com/Seneca-CDOT/telescope/issues/1463
+1. https://github.com/Seneca-CDOT/telescope/pull/1487
+2. https://github.com/Seneca-CDOT/telescope/issues/1481
 
 ##### Pull Requests
 
@@ -195,7 +195,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/chrispinkney/dawn-of-the-final-day-3-releases-remain-i1n
-2. 
+2. https://dev.to/chrispinkney/title-stuck-in-the-middle-with-me-112l
 3. 
 
 ***
