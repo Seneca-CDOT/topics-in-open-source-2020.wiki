@@ -143,3 +143,4 @@ When you have completed all the requirements above, please add your details to t
 |[Henry Nguyen](https://github.com/HenryZerocool)| TBU | https://pypi.org/project/henzcli/ |
 | [Zongwei Yang](https://github.com/yzwdroid) | https://dev.to/yzwdroid/release-go-package-4p34 | https://pkg.go.dev/github.com/yzwdroid/goURL |
 |[Thanh Tien Phat Nguyen](https://github.com/phast184)| https://dev.to/phast184/publish-your-first-package-on-npm-6p | https://www.npmjs.com/package/link-checker-tool |
+|[Eunbee Kim](https://github.com/eunbeek)| https://ekim105.wordpress.com/2020/12/05/deploy-git-tag | - |
