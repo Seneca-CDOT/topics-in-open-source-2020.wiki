@@ -620,3 +620,20 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 1. https://joelazwaros.blogspot.com/2020/12/release-04-progress-i-ii-telescope.html
 
 ***
+#### [Wei-J-Huang](https://github.com/Wei-J-Huang) - Wei Huang
+
+##### Issues
+
+1. https://github.com/IanWalston/qasong/issues/195
+2. https://github.com/IanWalston/qasong/issues/186
+
+##### Pull Requests
+
+1. 
+2.
+
+##### Blog Posts
+
+1. https://weihuangosd.blogspot.com/2020/12/contribution-plan.html
+
+***
