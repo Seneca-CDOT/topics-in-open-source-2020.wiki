@@ -123,7 +123,7 @@ When you have completed all the requirements above, please add your details to t
 | [Wei Huang](https://github.com/Wei-J-Huang) | https://weihuangosd.blogspot.com/2020/12/updating-dlcheck-release.html | https://www.npmjs.com/package/dlcheck |
 | [Leon Li](https://github.com/lixiaoqity) | https://gonewiththewind1982.blogspot.com/2020/12/publish-project-in-lab-9.html | https://www.npmjs.com/package/link-checker-lixiaoqi |
 | [Abdulbasid Guled](https://github.com/hyperthd) | https://dev.to/hyperthd/lab-9-now-the-world-can-automate-status-codes-136p | https://pypi.org/project/UrlAutomationMachine/ |
-| [Mohammed Niaz Ul Haque](https://github.com/Niaz-Ul-Haque) |TBD | https://www.npmjs.com/package/nlinks |
+| [Mohammed Niaz Ul Haque](https://github.com/Niaz-Ul-Haque) |https://dev.to/niazulhaque/done-with-labs-now-last-left-exams-week-is-here-too-much-but-it-s-ok-3353| https://www.npmjs.com/package/nlinks |
 | [Junyong Liu](https://github.com/tianlangwu/urlStatusChecker) | https://jliu396.blogspot.com/2020/12/osd600-lab9.html | https://www.npmjs.com/package/urlstatuschecker |
 | [Michael Brackett](https://github.com/MLJBrackett/link-check) | https://dev.to/mljbrackett/lap-9-osd600-35f0 | https://pypi.org/project/linkcheck-pkg-MLJBrackett/ |
 | [Ekaterina Grinberg](https://github.com/egrinberg/Utest) | to be updated | https://www.npmjs.com/package/urltest-2 |
