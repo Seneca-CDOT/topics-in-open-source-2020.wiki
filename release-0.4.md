@@ -111,19 +111,19 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1410
-2. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/issues/1225
 3. Coming soon
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1453
-2. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/pull/1474
 3. Coming soon
 
 ##### Blog Posts
 
-1. Coming soon
-2. Coming soon
+1. https://dev.to/strawberries73/osd600-release-0-4-first-pr-front-end-glory-2api
+2. https://dev.to/strawberries73/osd600-release-0-4-second-pr-search-button-revisited-49mf
 3. Coming soon
 
 ***
