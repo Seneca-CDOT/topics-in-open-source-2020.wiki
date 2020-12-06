@@ -280,16 +280,18 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/issues/1469
-2. 
-3. 
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1424
+2. https://github.com/Seneca-CDOT/telescope/issues/1271
+3. https://github.com/Seneca-CDOT/telescope/issues/1426
+4. https://github.com/Seneca-CDOT/telescope/issues/1469
 
 
 ##### Pull Requests
 
-1. 
-2. 
-3. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1430
+2. https://github.com/Seneca-CDOT/telescope/pull/1428
+3. https://github.com/Seneca-CDOT/telescope/pull/1429
 
 ##### Blog Posts
 
