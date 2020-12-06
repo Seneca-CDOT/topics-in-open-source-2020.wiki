@@ -260,8 +260,6 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/FreeTubeApp/FreeTube/issues/782
-2. 
-3. 
 
 
 ##### Pull Requests
@@ -273,7 +271,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://ekim105.wordpress.com/2020/11/28/release0-4-edit/
-2. 
+2. https://ekim105.wordpress.com/2020/12/06/release0-4-adjust-my-plan-keep-working/
 3. 
 
 ***
