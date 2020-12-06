@@ -231,7 +231,7 @@ Add your information and links below:
 #### Blog Posts
 
 1. https://dev.to/hyperthd/release-0-4-determined-not-to-let-everyone-down-once-more-2kc4
-2. Coming soon
+2. https://dev.to/hyperthd/release-0-4-part-2-small-progress-is-better-than-nothing-3g29
 3. Coming soon
 
 ***
