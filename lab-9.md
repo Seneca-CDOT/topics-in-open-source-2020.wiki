@@ -137,7 +137,7 @@ When you have completed all the requirements above, please add your details to t
 |[Jie Yang](https://github.com/jossiey) | https://jyangblogs.wordpress.com/2020/12/05/deploy-a-java-application/ | https://search.maven.org/artifact/com.github.jossiey/LinkChecker-CmdLC/1.0/jar |
 |[Badal Sarkar](https://github.com/badalsarkar/Blink)|https://badalsarkar.ca/blog-opensource/opensource/releasing-blink-to-the-maven-central/|https://search.maven.org/artifact/ca.badalsarkar/blink|
 |[Jennifer Croft](https://github.com/strawberries73) | https://dev.to/strawberries73/osd600-lab-9-the-last-one-22pa | https://www.npmjs.com/package/jenn-brokenlink |
-|[Mamadou Diallo](https://github.com/mamadou-diallo) | TBU | https://search.maven.org/artifact/com.github.mamadou-diallo/HTML-Link-Reviewer-/1.0.0/jar |
+|[Mamadou Diallo](https://github.com/mamadou-diallo) | [https://mamadou--diallo.blogspot.com/2020/12/lab-9.html](https://mamadou--diallo.blogspot.com/2020/12/lab-9.html)| https://search.maven.org/artifact/com.github.mamadou-diallo/HTML-Link-Reviewer-/1.0.0/jar |
 |[kimin lee](https://github.com/klee214/findBreakURL) | https://dev.to/klee214/the-last-lab-git-tagging-and-publishing-to-npm-310j| https://www.npmjs.com/package/kimin-url-checker |
 |[Raymond Rambo](https://github.com/fluentinstroll)| https://dev.to/fluentinstroll/creating-the-first-release-and-link-checker-1-0-30o3 | https://www.npmjs.com/package/l-checker |
 |[Henry Nguyen](https://github.com/HenryZerocool)| TBU | https://pypi.org/project/henzcli/ |
