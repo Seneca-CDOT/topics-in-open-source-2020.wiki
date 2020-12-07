@@ -147,3 +147,4 @@ When you have completed all the requirements above, please add your details to t
 |[Joel Azwar](https://github.com/joelazwar)| TBD | https://www.npmjs.com/package/link-chek |
 | [Palak Chawla](https://github.com/chawlapalak) | https://palak-chawla.blogspot.com/2020/12/lab-9-last-chronicle.html | https://www.npmjs.com/package/urls-inspector |
 |[Pedro Fonseca](https://github.com/PedroFonsecaDEV)| https://medium.com/@pedrofonsecadev/node-package-manager-and-tags-ff39a1f0410f | https://www.npmjs.com/package/urlpilgrim |
+|[Devansh Shah](https://github.com/zg3d)| https://dev.to/zg3d/firelinker-semantic-release-2m28 | https://www.npmjs.com/package/firelinker |
