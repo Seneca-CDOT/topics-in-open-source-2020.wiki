@@ -93,7 +93,7 @@ Add your information and links below:
 
 ##### Issues
 
-1. Coming soon
+1. https://github.com/AardWolf/MHTimerBot/issues/137
 
 ##### Pull Requests
 
@@ -102,7 +102,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/fluentinstroll/release-0-4-defined-and-colourblindness-299j
-2. Coming soon
+2. https://dev.to/fluentinstroll/release-0-4-the-halfway-point-26b3
 3. Coming soon
 
 ***
