@@ -146,3 +146,4 @@ When you have completed all the requirements above, please add your details to t
 |[Eunbee Kim](https://github.com/eunbeek)| https://ekim105.wordpress.com/2020/12/05/deploy-git-tag | - |
 |[Joel Azwar](https://github.com/joelazwar)| TBD | https://www.npmjs.com/package/link-chek |
 | [Palak Chawla](https://github.com/chawlapalak) | https://palak-chawla.blogspot.com/2020/12/lab-9-last-chronicle.html | https://www.npmjs.com/package/urls-inspector |
+|[Pedro Fonseca](https://github.com/PedroFonsecaDEV)| https://medium.com/@pedrofonsecadev/node-package-manager-and-tags-ff39a1f0410f | https://www.npmjs.com/package/urlpilgrim |
