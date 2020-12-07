@@ -148,3 +148,4 @@ When you have completed all the requirements above, please add your details to t
 | [Palak Chawla](https://github.com/chawlapalak) | https://palak-chawla.blogspot.com/2020/12/lab-9-last-chronicle.html | https://www.npmjs.com/package/urls-inspector |
 |[Pedro Fonseca](https://github.com/PedroFonsecaDEV)| https://medium.com/@pedrofonsecadev/node-package-manager-and-tags-ff39a1f0410f | https://www.npmjs.com/package/urlpilgrim |
 |[Devansh Shah](https://github.com/zg3d)| https://dev.to/zg3d/firelinker-semantic-release-2m28 | https://www.npmjs.com/package/firelinker |
+| [Xiaolu Liu](https://github.com/isabellaliu77) | https://dev.to/isabellaliu77/lab-9-4og3 | https://pkg.go.dev/github.com/isabellaliu77/urlChecker |
