@@ -640,3 +640,20 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 1. https://weihuangosd.blogspot.com/2020/12/contribution-plan.html
 
 ***
+#### [lixiaoqity](https://github.com/lixiaoqity) - Leon Li
+
+##### Issues
+
+1. https://github.com/lixiaoqity/testLink/issues/17
+
+##### Pull Requests
+
+1. https://github.com/lixiaoqity/testLink/pull/18
+
+##### Blog Posts
+
+1. https://gonewiththewind1982.blogspot.com/2020/12/choose-project-in-release-04.html
+2. https://gonewiththewind1982.blogspot.com/2020/12/update-process-about-release-04.html
+3. https://gonewiththewind1982.blogspot.com/2020/12/discuss-result-in-release-04.html
+
+***
