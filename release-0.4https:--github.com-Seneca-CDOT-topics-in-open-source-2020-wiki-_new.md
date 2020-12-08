@@ -603,7 +603,7 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/niazulhaque/the-end-1-start-plans-prep-finals-almost-here-2od8
 2. 
 3. 
 
