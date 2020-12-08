@@ -309,7 +309,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1504
 
 ##### Blog Posts
 
