@@ -604,7 +604,7 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 ##### Blog Posts
 
 1. https://dev.to/niazulhaque/the-end-1-start-plans-prep-finals-almost-here-2od8
-2. 
+2. https://dev.to/niazulhaque/the-end-2-mid-got-a-few-looking-for-a-few-final-1-done-2-left-i1m
 3. 
 
 ***
