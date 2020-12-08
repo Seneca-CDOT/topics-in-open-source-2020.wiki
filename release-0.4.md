@@ -672,8 +672,6 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 
 ##### Blog Posts
 
-1. https://student.blog.com/0.4-planning
-1. https://student.blog.com/0.4-progress
-1. https://student.blog.com/0.4-release
+1. 
 
 ***
