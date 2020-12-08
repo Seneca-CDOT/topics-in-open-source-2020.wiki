@@ -72,15 +72,15 @@ Add your information and links below:
 
 ##### Issues
 
-1. Coming soon
-2. Coming soon
-3. Coming soon
+1. https://github.com/threedevs/3dev-fullstack/issues/33
+2. https://github.com/threedevs/3dev-fullstack/issues/18
+3. https://github.com/threedevs/3dev-fullstack/issues/13
 
 ##### Pull Requests
 
-1. Coming soon
-2. Coming soon
-3. Coming soon
+1. https://github.com/threedevs/3dev-fullstack/pull/50
+2. https://github.com/threedevs/3dev-fullstack/pull/52
+3. https://github.com/threedevs/3dev-fullstack/pull/51
 
 ##### Blog Posts
 
