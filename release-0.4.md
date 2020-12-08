@@ -657,3 +657,23 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 3. https://gonewiththewind1982.blogspot.com/2020/12/discuss-result-in-release-04.html
 
 ***
+
+#### [tonyvugithub](https://github.com/tonyvugithub) - Khoi Nguyen Vu (Tony)
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1386
+* https://github.com/Seneca-CDOT/telescope/issues/1491
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1483
+1. 
+
+##### Blog Posts
+
+1. https://student.blog.com/0.4-planning
+1. https://student.blog.com/0.4-progress
+1. https://student.blog.com/0.4-release
+
+***
