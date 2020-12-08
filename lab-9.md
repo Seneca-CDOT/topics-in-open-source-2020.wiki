@@ -150,3 +150,4 @@ When you have completed all the requirements above, please add your details to t
 |[Devansh Shah](https://github.com/zg3d)| https://dev.to/zg3d/firelinker-semantic-release-2m28 | https://www.npmjs.com/package/firelinker |
 | [Xiaolu Liu](https://github.com/isabellaliu77) | https://dev.to/isabellaliu77/lab-9-4og3 | https://pkg.go.dev/github.com/isabellaliu77/urlChecker |
 | [Royce Ayroso-Ong](https://github.com/rjayroso) | https://roycedev.medium.com/publishing-to-pypi-4c23ac015226 | https://test.pypi.org/project/haystack-rjayroso/ |
+| [Abu Zayed Kazi](https://github.com/abuZayed15/check-link) | TBD |https://www.nuget.org/packages/AZ.CheckLinkCLI2/1.0.0|
