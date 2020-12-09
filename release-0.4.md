@@ -470,12 +470,12 @@ Add your information and links below:
 ##### Issues
 https://github.com/PerhapsSomeone/GreenLight/issues/18
 ##### Pull Requests
-
+https://github.com/PrivateGER/GreenLight/issues/18
 ##### Blog Posts
 
 1. https://dev.to/klee214/release-0-4-part1-choosing-a-open-source-project-2djg
-2. 
-3. 
+2. https://dev.to/klee214/what-is-the-problem-what-would-be-the-best-solution-15c3
+3. To be Updated
 
 ***
 #### [jasper-mui](https://github.com/Jasper-Mui) - Jasper Mui
