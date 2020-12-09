@@ -541,15 +541,15 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 
 ##### Issues
 
-*
+* https://github.com/twitchapis/twitch.js/issues/7
 * 
 * 
 
 ##### Pull Requests
 
-1.
-1.
-1.
+* https://github.com/twitchapis/twitch.js/pull/8
+*
+* 
 
 ##### Blog Posts
 
