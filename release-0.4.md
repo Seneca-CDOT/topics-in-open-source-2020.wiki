@@ -147,7 +147,7 @@ Add your information and links below:
 1. https://github.com/mattermost/mattermost-server/issues/16148
 
 ##### Pull Requests
-1. 
+1. https://github.com/mattermost/mattermost-webapp/pull/7189
 
 ##### Blog Posts
 
