@@ -1403,18 +1403,21 @@ When you have completed all the requirements above, please add a section below f
 - [https://github.com/Py-Contributors/awesomeScripts/issues/285](https://github.com/Py-Contributors/awesomeScripts/issues/285)
 - [https://github.com/Py-Contributors/awesomeScripts/issues/328](https://github.com/Py-Contributors/awesomeScripts/issues/328)
 - [https://github.com/pandas-dev/pandas/issues/38138](https://github.com/pandas-dev/pandas/issues/38138)
+- [https://github.com/sButtons/sbuttons/issues/1022](https://github.com/sButtons/sbuttons/issues/1022)
 
 ##### **Pull Requests**
 
 1. [https://github.com/Py-Contributors/awesomeScripts/pull/310](https://github.com/Py-Contributors/awesomeScripts/pull/310)
 2. [https://github.com/Py-Contributors/awesomeScripts/pull/340](https://github.com/Py-Contributors/awesomeScripts/pull/340)
-3. https://github.com/pandas-dev/pandas/pull/38203](https://github.com/pandas-dev/pandas/pull/38203)
+3. [https://github.com/pandas-dev/pandas/pull/38203](https://github.com/pandas-dev/pandas/pull/38203)
+4. [https://github.com/sButtons/sbuttons/pull/1190](https://github.com/sButtons/sbuttons/pull/1190)
 
 ##### **Blog Posts**
 
 1. [https://abdulosd.blogspot.com/2020/10/hacktoberfest-pt1.html](https://abdulosd.blogspot.com/2020/10/hacktoberfest-pt1.html)
 2. [https://abdulosd.blogspot.com/2020/10/second-hacktoberfest-pr-making-some.html](https://abdulosd.blogspot.com/2020/10/second-hacktoberfest-pr-making-some.html)
-3.[https://abdulosd.blogspot.com/2020/12/pullrequest3.html](https://abdulosd.blogspot.com/2020/12/pullrequest3.htmll)
+3. [https://abdulosd.blogspot.com/2020/12/pullrequest3.html](https://abdulosd.blogspot.com/2020/12/pullrequest3.htmll)
+4. [https://abdulosd.blogspot.com/2020/12/0.2pullrequest4.html](https://abdulosd.blogspot.com/2020/12/0.2pullrequest4.htmll)
 ***
 
 
