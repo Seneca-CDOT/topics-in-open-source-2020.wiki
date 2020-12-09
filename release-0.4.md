@@ -668,7 +668,7 @@ https://github.com/PerhapsSomeone/GreenLight/issues/18
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1483
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1505
 
 ##### Blog Posts
 
