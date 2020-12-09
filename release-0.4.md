@@ -173,9 +173,12 @@ Add your information and links below:
 #### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/1468
 2. https://github.com/Seneca-CDOT/telescope/issues/1508
+3. https://github.com/Seneca-CDOT/telescope/issues/1507
+
 ##### Pull Requests
 1. https://github.com/Seneca-CDOT/telescope/pull/1506
 2. https://github.com/Seneca-CDOT/telescope/pull/1509
+3. https://github.com/Seneca-CDOT/telescope/pull/1510
 
 ##### Blog Posts
 1. https://hyunjijanelee.blogspot.com/2020/11/release-40-part-1.html
