@@ -470,7 +470,7 @@ Add your information and links below:
 ##### Issues
 https://github.com/PerhapsSomeone/GreenLight/issues/18
 ##### Pull Requests
-https://github.com/PrivateGER/GreenLight/issues/18
+https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://dev.to/klee214/release-0-4-part1-choosing-a-open-source-project-2djg
