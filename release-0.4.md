@@ -265,14 +265,14 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/FreeTubeApp/FreeTube/pull/815
-2. 
-3. 
+2. https://github.com/FreeTubeApp/FreeTube/pull/850
+
 
 ##### Blog Posts
 
 1. https://ekim105.wordpress.com/2020/11/28/release0-4-edit/
 2. https://ekim105.wordpress.com/2020/12/06/release0-4-adjust-my-plan-keep-working/
-3. 
+3. https://ekim105.wordpress.com/2020/12/08/release0-4/
 
 ***
 
