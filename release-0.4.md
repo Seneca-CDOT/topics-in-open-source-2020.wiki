@@ -708,11 +708,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Issues
 
-* 
+1. https://github.com/Seneca-CDOT/telescope/issues/1458
+2. https://github.com/jrobind/dev-jot/issues/7
 
 ##### Pull Requests
 
-* 
+1. https://github.com/Seneca-CDOT/telescope/pull/1512
+2. https://github.com/jrobind/dev-jot/pull/42
 
 ##### Blog Posts
 
