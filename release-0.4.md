@@ -189,19 +189,19 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/pull/1487
+1. https://github.com/Seneca-CDOT/telescope/issues/1463
 2. https://github.com/Seneca-CDOT/telescope/issues/1481
 
 ##### Pull Requests
 
-1. 
-2. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1487
+2. https://github.com/Seneca-CDOT/telescope/pull/1513
 
 ##### Blog Posts
 
 1. https://dev.to/chrispinkney/dawn-of-the-final-day-3-releases-remain-i1n
 2. https://dev.to/chrispinkney/title-stuck-in-the-middle-with-me-112l
-3. 
+3. https://dev.to/chrispinkney/dawn-of-the-final-day-24-hours-remain-18ko
 
 ***
 #### [pyvelkov](https://github.com/pyvelkov) - Plamen Velkov
