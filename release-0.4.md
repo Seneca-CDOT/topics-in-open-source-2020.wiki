@@ -289,7 +289,9 @@ Add your information and links below:
 1. https://github.com/Seneca-CDOT/telescope/issues/1424
 2. https://github.com/Seneca-CDOT/telescope/issues/1271
 3. https://github.com/Seneca-CDOT/telescope/issues/1426
-4. https://github.com/Seneca-CDOT/telescope/issues/1469
+4. https://github.com/Seneca-CDOT/telescope/issues/1449
+5. https://github.com/Seneca-CDOT/telescope/issues/1464
+6. https://github.com/Seneca-CDOT/telescope/issues/1469
 
 
 ##### Pull Requests
@@ -297,12 +299,15 @@ Add your information and links below:
 1. https://github.com/Seneca-CDOT/telescope/pull/1430
 2. https://github.com/Seneca-CDOT/telescope/pull/1428
 3. https://github.com/Seneca-CDOT/telescope/pull/1429
+4. https://github.com/Seneca-CDOT/telescope/pull/1452
+5. https://github.com/Seneca-CDOT/telescope/pull/1466
+6. https://github.com/Seneca-CDOT/telescope/pull/1511
 
 ##### Blog Posts
 
 1. https://jliu396.blogspot.com/2020/11/osd600-release-041-choose-project-and.html
-2. 
-3. 
+2. https://jliu396.blogspot.com/2020/12/osd600-release-042.html
+3. https://jliu396.blogspot.com/2020/12/osd600-release-043.html
 
 ***
 
