@@ -721,3 +721,21 @@ https://github.com/PrivateGER/GreenLight/pull/21
 1. https://mintaedotblog.wordpress.com/2020/12/09/release-0-4-1-planing-my-project/
 
 ***
+
+#### [MLJBrackett](https://github.com/MLJBrackett) - Michael Brackett
+
+##### Issues
+
+1. https://github.com/jrobind/dev-jot/issues/10
+2. https://github.com/Blank1611/jsonmergeutils/issues/15
+
+##### Pull Requests
+
+1. https://github.com/jrobind/dev-jot/pull/43
+2. https://github.com/Blank1611/jsonmergeutils/pull/16
+
+##### Blog Posts
+
+1. https://dev.to/mljbrackett/release-4-0-starting-23i
+
+***
