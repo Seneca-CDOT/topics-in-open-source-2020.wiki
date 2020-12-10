@@ -716,6 +716,6 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Blog Posts
 
-1.https://mintaedotblog.wordpress.com/2020/12/09/release-0-4-1-planing-my-project/
+1. https://mintaedotblog.wordpress.com/2020/12/09/release-0-4-1-planing-my-project/
 
 ***
