@@ -739,5 +739,5 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://dev.to/mljbrackett/release-4-0-starting-23i
-
+2. https://dev.to/mljbrackett/release-4-0-mid-point-515d
 ***
