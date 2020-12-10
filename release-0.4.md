@@ -740,4 +740,5 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 1. https://dev.to/mljbrackett/release-4-0-starting-23i
 2. https://dev.to/mljbrackett/release-4-0-mid-point-515d
+3. https://dev.to/mljbrackett/release-4-0-final-3cdi
 ***
