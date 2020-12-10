@@ -728,11 +728,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 1. https://github.com/jrobind/dev-jot/issues/10
 2. https://github.com/Blank1611/jsonmergeutils/issues/15
+3. https://github.com/FreeTubeApp/FreeTube/issues/811
 
 ##### Pull Requests
 
 1. https://github.com/jrobind/dev-jot/pull/43
 2. https://github.com/Blank1611/jsonmergeutils/pull/16
+3. https://github.com/FreeTubeApp/FreeTube/pull/852
 
 ##### Blog Posts
 
