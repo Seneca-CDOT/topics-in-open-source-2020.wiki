@@ -214,13 +214,13 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Tithibots/tithiwa/pull/74
-2. 
+2. https://github.com/Tithibots/tithiwa/pull/75
 
 ##### Blog Posts
 
 1. https://plamenvelkovtech.blogspot.com/2020/11/release-041-planning-my-life-for-next-2.html
 2. https://plamenvelkovtech.blogspot.com/2020/12/release-042-progression-tree.html
-3. 
+3. https://plamenvelkovtech.blogspot.com/2020/12/release-043-end-of-something-great.html
 
 ***
 #### [hyperthd](https://github.com/HyperTHD) - Abdulbasid Guled
