@@ -687,14 +687,14 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Issues
 
 * https://github.com/threedevs/3dev-fullstack/issues/53
-* https://github.com/example2/issues/2
-* https://github.com/example2/issues/2
+* 
+* 
 
 ##### Pull Requests
 
 * https://github.com/threedevs/3dev-fullstack/pull/54
-* https://github.com/example2/pull/2
-1* https://github.com/example2/pull/3
+* 
+* 
 
 ##### Blog Posts
 
