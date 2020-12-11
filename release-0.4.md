@@ -596,7 +596,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 1. https://sostellajung.blogspot.com/2020/12/advanced-journey-for-passport-and.html
 2. https://sostellajung.blogspot.com/2020/12/advanced-journey-for-passport-and_5.html
-3. To be updated
+3. https://sostellajung.blogspot.com/2020/12/last-journey-for-osd600.html
 
 ***
 ***
