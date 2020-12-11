@@ -802,3 +802,23 @@ https://github.com/PrivateGER/GreenLight/pull/21
 2. 
 3. 
 ***
+
+#### [HenryZerocool](https://github.com/HenryZerocool/) - Henry Nguyen
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1500
+
+
+##### Pull Requests
+
+1. 
+2.
+3. 
+
+##### Blog Posts
+
+1. 
+2. 
+3. 
+***
