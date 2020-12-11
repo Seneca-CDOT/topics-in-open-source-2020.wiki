@@ -859,3 +859,20 @@ Add your information and links below:
 1. https://mamadou--diallo.blogspot.com/2020/11/release-03.html
 
 ***
+#### [AbdulMAbdi](https://github.com/AbdulMAbdi) - Abdul Abdi
+
+##### Issues
+
+1. https://github.com/Sherlemious/IGCSE-CS-PC-Transpiler/issues/11
+
+
+##### Pull Requests
+
+1. https://github.com/Sherlemious/IGCSE-CS-PC-Transpiler/pull/15
+
+##### Blog Posts
+
+1. https://abdulosd.blogspot.com/2020/12/release0.3.html
+
+
+***
