@@ -154,6 +154,7 @@ Add your information and links below:
 
 1. [week 1](https://egrinberg.medium.com/dps909-release-0-4-week-1-2a80bd842e67)
 2. [week 2](https://egrinberg.medium.com/dps909-release-0-4-week-2-81c817768d6d)
+3. [week 3](https://egrinberg.medium.com/dps909-release-0-4-final-641f4fde8a65)
 
 
 ***
