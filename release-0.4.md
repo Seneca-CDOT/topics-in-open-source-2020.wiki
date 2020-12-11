@@ -326,7 +326,7 @@ Add your information and links below:
 
 1. https://ryudeveloper.wordpress.com/2020/11/29/release-0-4-the-beginning/
 2. https://ryudeveloper.wordpress.com/2020/12/04/release-0-4-the-middle/
-3. 
+3. https://ryudeveloper.wordpress.com/2020/12/11/release-0-4-the-end/
 
 ***
 #### [mstewardson](https://github.com/MSTEWARDSON) - Matthew Stewardson
