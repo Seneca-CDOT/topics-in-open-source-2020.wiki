@@ -763,14 +763,18 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Issues
 
 1. https://github.com/dragonfruitnetwork/dragon6-api/issues/172
-2. https://github.com/dragonfruitnetwork/dragon6-api/issues/188
-3. https://github.com/dragonfruitnetwork/dragon6-api/issues/187
+2. https://github.com/dragonfruitnetwork/dragon6-api/issues/187
+3. https://github.com/dragonfruitnetwork/dragon6-api/issues/188
+4. https://github.com/dragonfruitnetwork/dragon6-api/issues/189
+5. https://github.com/dragonfruitnetwork/dragon6-api/issues/190
 
 ##### Pull Requests
 
-1. 
-2.
-3. 
+1. https://github.com/dragonfruitnetwork/dragon6-api/pull/192
+2. https://github.com/dragonfruitnetwork/dragon6-api/pull/195
+3. https://github.com/dragonfruitnetwork/dragon6-api/pull/196
+4.
+5.
 
 ##### Blog Posts
 
