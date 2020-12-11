@@ -649,6 +649,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://weihuangosd.blogspot.com/2020/12/contribution-plan.html
+2. https://weihuangosd.blogspot.com/2020/12/update-on-release-04.html
 
 ***
 #### [lixiaoqity](https://github.com/lixiaoqity) - Leon Li
