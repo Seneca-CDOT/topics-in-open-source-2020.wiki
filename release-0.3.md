@@ -876,3 +876,22 @@ Add your information and links below:
 
 
 ***
+
+#### [matt-ross16](https://github.com/matt-ross16) - Matthew Ross
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1319
+* Coming Soon!
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1322
+1. Coming Soon!
+
+##### Blog Posts
+
+1. Coming Soon!
+1. Coming Soon!
+
+***
