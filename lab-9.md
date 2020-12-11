@@ -126,7 +126,7 @@ When you have completed all the requirements above, please add your details to t
 | [Mohammed Niaz Ul Haque](https://github.com/Niaz-Ul-Haque) |https://dev.to/niazulhaque/done-with-labs-now-last-left-exams-week-is-here-too-much-but-it-s-ok-3353| https://www.npmjs.com/package/nlinks |
 | [Junyong Liu](https://github.com/tianlangwu/urlStatusChecker) | https://jliu396.blogspot.com/2020/12/osd600-lab9.html | https://www.npmjs.com/package/urlstatuschecker |
 | [Michael Brackett](https://github.com/MLJBrackett/link-check) | https://dev.to/mljbrackett/lap-9-osd600-35f0 | https://pypi.org/project/linkcheck-pkg-MLJBrackett/ |
-| [Ekaterina Grinberg](https://github.com/egrinberg/Utest) | to be updated | https://www.npmjs.com/package/urltest-2 |
+| [Ekaterina Grinberg](https://github.com/egrinberg/Utest) | https://egrinberg.medium.com/lab-9-dps909-c154b144943b | https://www.npmjs.com/package/urltest-2 |
 | [Stella Jung](https://github.com/StellaJung-Student/http-parser) | https://sostellajung.blogspot.com/2020/12/finally-release-my-first-open-source.html | https://www.npmjs.com/package/http-checker |
 | [Thomas-Jayrell LeBlanc](https://github.com/IcemanEtika) |https://tjstavern24697521.wordpress.com/2020/12/04/lab-9-deadlinkz-finally-releases/ | https://pypi.org/project/deadlinkz/ |
 | [Muskan Shinh](https://github.com/Shinh18) | https://muskanshinh.wordpress.com/2020/12/06/lab-9/ | https://www.npmjs.com/package/urltester2 |
