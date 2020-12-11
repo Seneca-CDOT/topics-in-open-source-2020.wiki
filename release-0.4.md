@@ -673,11 +673,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/1386
+* https://github.com/Seneca-CDOT/telescope/issues/1484
 * https://github.com/Seneca-CDOT/telescope/issues/1491
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1483
+1. https://github.com/Seneca-CDOT/telescope/pull/1485
 1. https://github.com/Seneca-CDOT/telescope/pull/1505
 
 ##### Blog Posts
