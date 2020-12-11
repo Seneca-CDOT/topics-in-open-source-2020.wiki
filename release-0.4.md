@@ -565,7 +565,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 * https://x7z.net/release0-4
 * https://x7z.net/release0-4-1
-*
+* https://x7z.net/release0-4-2
 ***
 
 #### [1jz](https://github.com/1jz) - Philip Golovin
