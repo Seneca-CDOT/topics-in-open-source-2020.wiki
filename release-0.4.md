@@ -775,3 +775,22 @@ https://github.com/PrivateGER/GreenLight/pull/21
 3. 
 ***
 
+#### [isabellaliu77](https://github.com/isabellaliu77) - Isabella(Xiaolu) Liu
+
+##### Issues
+
+1. https://github.com/fontforge/fontforge/issues/4360
+
+
+##### Pull Requests
+
+1. 
+2.
+3. 
+
+##### Blog Posts
+
+1. https://dev.to/isabellaliu77/step-one-release-0-4-1od6
+2. 
+3. 
+***
