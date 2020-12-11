@@ -749,3 +749,25 @@ https://github.com/PrivateGER/GreenLight/pull/21
 2. https://dev.to/mljbrackett/release-4-0-mid-point-515d
 3. https://dev.to/mljbrackett/release-4-0-final-3cdi
 ***
+
+#### [abuZayed15](https://github.com/abuZayed15) - Abu Zayed Kazi
+
+##### Issues
+
+1. https://github.com/dragonfruitnetwork/dragon6-api/issues/172
+2. https://github.com/dragonfruitnetwork/dragon6-api/issues/188
+3. https://github.com/dragonfruitnetwork/dragon6-api/issues/187
+
+##### Pull Requests
+
+1. 
+2.
+3. 
+
+##### Blog Posts
+
+1. https://www.abuzayed.ca/my-blog/osd600/2020/12/11/release-0-4-planning/
+2. 
+3. 
+***
+
