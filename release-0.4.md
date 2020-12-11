@@ -486,7 +486,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 1. https://dev.to/klee214/release-0-4-part1-choosing-a-open-source-project-2djg
 2. https://dev.to/klee214/what-is-the-problem-what-would-be-the-best-solution-15c3
-3. To be Updated
+3. https://dev.to/klee214/release-04-part3-changing-the-lexer-algorithm-148f
 
 ***
 #### [jasper-mui](https://github.com/Jasper-Mui) - Jasper Mui
