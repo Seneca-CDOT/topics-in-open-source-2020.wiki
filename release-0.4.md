@@ -139,6 +139,7 @@ Add your information and links below:
 
 1. [The Plan](https://dps909tddr.tech.blog/release-0-4-the-final-countdown/)
 2. [The Update](https://dps909tddr.tech.blog/release-0-4-the-update/)
+3. [The Finale](https://dps909tddr.tech.blog/release-0-4-the-finale/)
 
 ***
 #### [egrinberg](https://github.com/egrinberg) - Ekaterina Grinberg
