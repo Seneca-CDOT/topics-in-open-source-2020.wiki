@@ -1165,7 +1165,7 @@ When you have completed all the requirements above, please add a section below f
 2. https://os-discovery.blogspot.com/2020/10/halloween-badges.html
 3. https://os-discovery.blogspot.com/2020/12/now-featuring.html
 4. https://os-discovery.blogspot.com/2020/12/where-should-i-go.html
-5. Coming Soon!
+5. https://os-discovery.blogspot.com/2020/12/time-for-the-next-step.html
 
 ***
 
