@@ -163,7 +163,7 @@ Add your information and links below:
 #### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/1456
 ##### Pull Requests
-1. https://github.com/Seneca-CDOT/telescope/pull/1519
+1. https://github.com/Seneca-CDOT/telescope/pull/1523
 
 ##### Blog Posts
 1. [week 1](https://osd600-joey-assal.blogspot.com/2020/11/osd600-release-04-part-1.html)
