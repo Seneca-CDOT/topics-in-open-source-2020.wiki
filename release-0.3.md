@@ -891,7 +891,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Coming Soon!
+1. https://os-discovery.blogspot.com/2020/12/a-badge-of-honour.html
 1. Coming Soon!
 
 ***
