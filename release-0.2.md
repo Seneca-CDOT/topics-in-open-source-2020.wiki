@@ -972,12 +972,15 @@ When you have completed all the requirements above, please add a section below f
 
 1. [https://github.com/utkarshpant/telemetry/issues/6](https://github.com/utkarshpant/telemetry/issues/6)
 2. [https://github.com/Seneca-CDOT/telescope/issues/489)](https://github.com/Seneca-CDOT/telescope/issues/489))
-
+3.[https://github.com/TroyTae/game-of-life/issues/1368](https://github.com/TroyTae/game-of-life/issues/1368)
+4. none
 
 ##### Pull Requests
 
 1. [https://github.com/utkarshpant/telemetry/pull/7](https://github.com/utkarshpant/telemetry/pull/7)
 2. [https://github.com/Seneca-CDOT/telescope/pull/1254](https://github.com/Seneca-CDOT/telescope/pull/1254)
+3.[https://github.com/TroyTae/game-of-life/pull/1376](https://github.com/TroyTae/game-of-life/pull/1376)
+4.[https://github.com/Seneca-CDOT/telescope/pull/1467](https://github.com/Seneca-CDOT/telescope/pull/1467)
 
 
 ##### Blog Posts
@@ -985,6 +988,8 @@ When you have completed all the requirements above, please add a section below f
 1. [https://dev.to/zg3d/first-week-of-hacktoberfest-596e](https://dev.to/zg3d/first-week-of-hacktoberfest-596e)
 2. [https://dev.to/zg3d/telescope-my-first-contribution-19en](https://dev.to/zg3d/telescope-my-first-contribution-19en)
 3. [https://dev.to/zg3d/the-month-of-october-2020-2j99](https://dev.to/zg3d/the-month-of-october-2020-2j99)
+4. [https://dev.to/zg3d/game-of-life-small-contribution-4dc2](https://dev.to/zg3d/game-of-life-small-contribution-4dc2)
+5. [https://dev.to/zg3d/telescope-a-high-severity-vulnerability-bo6](https://dev.to/zg3d/telescope-a-high-severity-vulnerability-bo6)
 
 
 ***
