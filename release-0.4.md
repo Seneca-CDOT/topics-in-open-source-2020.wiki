@@ -338,13 +338,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1503
 
 ##### Blog Posts
 
 1. https://matthew-k-stewardson.blogspot.com/2020/11/week-10-release-04-part-1.html
 1. https://matthew-k-stewardson.blogspot.com/2020/12/week-11-release-04-part-2.html
-1. https://student.blog.com/0.4-release
+1. https://matthew-k-stewardson.blogspot.com/2020/12/week-12-release-04-part-3.html
 
 ***
 #### [NesaByte](https://github.com/NesaByte) - Nesa Bertanico
