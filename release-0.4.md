@@ -508,7 +508,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 1. https://muioverflow.wordpress.com/2020/12/02/my-open-source-plans/
 2. https://muioverflow.wordpress.com/2020/12/04/my-open-source-sprint-progress/
-3. 
+3. https://muioverflow.wordpress.com/2020/12/11/summary-of-open-source-development-sprint/
 
 ***
 
