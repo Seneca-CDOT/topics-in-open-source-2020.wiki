@@ -713,7 +713,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Blog Posts
 
-*
+* https://muskanshinh.wordpress.com/2020/12/12/release-0-4-plan/
 *
 *
 
