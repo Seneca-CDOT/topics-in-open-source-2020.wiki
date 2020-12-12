@@ -458,14 +458,14 @@ Add your information and links below:
 
 ##### Issues
 
-1. 
-2. 
+1. https://github.com/paypal/butterfly/issues/368
+2. https://github.com/paypal/butterfly/issues/359
 3. 
 
 ##### Pull Requests
 
-1. 
-2. 
+1. https://github.com/paypal/butterfly/pull/369
+2. https://github.com/paypal/butterfly/pull/371
 3. 
 
 ##### Blog Posts
