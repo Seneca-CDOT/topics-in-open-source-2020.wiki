@@ -799,7 +799,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://dev.to/isabellaliu77/step-one-release-0-4-1od6
-2. 
+2. https://dev.to/isabellaliu77/progress-of-release-0-4-2-1bf2
 3. 
 ***
 
