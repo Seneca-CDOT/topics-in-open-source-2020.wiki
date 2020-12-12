@@ -809,7 +809,8 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1500
-
+2. https://github.com/Seneca-CDOT/telescope/issues/1501
+3. https://github.com/Seneca-CDOT/telescope/issues/1502
 
 ##### Pull Requests
 
