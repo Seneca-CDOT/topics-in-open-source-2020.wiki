@@ -548,7 +548,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 1. https://tjstavern24697521.wordpress.com/2020/11/30/release-0-4-part-1-planning/
 2. https://tjstavern24697521.wordpress.com/2020/12/06/release-0-4-part-2-1000-lines-of-code-a-day-keeps-your-sanity-away/
-3. Coming Soon
+3. https://tjstavern24697521.wordpress.com/2020/12/11/release-0-4-part-3-mission-complete/
 
 ***
 
