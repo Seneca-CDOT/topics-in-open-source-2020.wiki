@@ -841,3 +841,27 @@ https://github.com/PrivateGER/GreenLight/pull/21
 2. https://dev.to/zg3d/telescope-fixing-the-small-bug-3omj
 3. https://dev.to/zg3d/telescope-small-bug-becomes-a-feature-3-3-1kp7
 ***
+#### [Mamadou-diallo](https://github.com/mamadou-diallo/) - Mamadou Diallo
+
+##### Issues
+
+1. 
+2. 
+3. 
+4. 
+
+##### Pull Requests
+
+1. https://github.com/jrobind/dev-jot/pull/51
+2. https://github.com/jrobind/dev-jot/pull/52
+3. https://github.com/jhonatasrm/print-preview
+4. https://github.com/Kepler7894i/triangle-calculator/pull/13
+
+##### Blog Posts
+
+1. 
+2. 
+3. 
+4. 
+
+***
