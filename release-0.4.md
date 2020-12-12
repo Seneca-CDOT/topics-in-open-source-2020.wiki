@@ -399,20 +399,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/1366
-* https://github.com/Seneca-CDOT/telescope/issues/1358
-* TODO
+
  
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1472
-1. TODO
-1. TODO
 
 ##### Blog Posts
 
 1. https://medium.com/@pedrofonsecadev/release-4-before-the-beginning-1-b2ef511cce6e
 1. https://medium.com/@pedrofonsecadev/release-4-2-road-24798a092f50
-1. TODO
+1. https://medium.com/@pedrofonsecadev/release-4-3-icebergs-43d6b60d117c
 
 ***
 
