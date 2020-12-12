@@ -882,16 +882,16 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/1319
-* Coming Soon!
+* https://github.com/getkey/ble/issues/26
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1322
-1. Coming Soon!
+1. https://github.com/getkey/ble/pull/27
 
 ##### Blog Posts
 
 1. https://os-discovery.blogspot.com/2020/12/a-badge-of-honour.html
-1. Coming Soon!
+1. https://os-discovery.blogspot.com/2020/12/time-is-a-valuable-thing.html
 
 ***
