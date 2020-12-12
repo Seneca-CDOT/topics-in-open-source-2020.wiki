@@ -862,8 +862,9 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://mamadou--diallo.blogspot.com/2020/12/release-041-042.html
-2. 
-3. 
+2.
+3. https://mamadou--diallo.blogspot.com/2020/12/release-043.html
+ 
 
 
 ***
