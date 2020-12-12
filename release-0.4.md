@@ -823,3 +823,20 @@ https://github.com/PrivateGER/GreenLight/pull/21
 2. 
 3. 
 ***
+#### [zg3d](https://github.com/zg3d/) - Devansh Shah
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/1442
+
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/1443
+
+##### Blog Posts
+
+1. https://dev.to/zg3d/telescope-the-plan-is-to-fix-a-small-bug-36e9
+2. https://dev.to/zg3d/telescope-fixing-the-small-bug-3omj
+3. https://dev.to/zg3d/telescope-small-bug-becomes-a-feature-3-3-1kp7
+***
