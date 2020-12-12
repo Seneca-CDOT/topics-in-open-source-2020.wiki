@@ -729,7 +729,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1512
-2. https://github.com/jrobind/dev-jot/pull/42
+2. https://github.com/jrobind/dev-jot/pull/53
 3. https://github.com/Seneca-CDOT/telescope/pull/1515
 
 ##### Blog Posts
