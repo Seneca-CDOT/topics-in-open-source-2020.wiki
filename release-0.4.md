@@ -799,7 +799,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 1. https://dev.to/isabellaliu77/step-one-release-0-4-1od6
 2. https://dev.to/isabellaliu77/progress-of-release-0-4-2-1bf2
-3. 
+3. https://dev.to/isabellaliu77/a-meaningful-and-interesting-journey-2c99
 ***
 
 #### [HenryZerocool](https://github.com/HenryZerocool/) - Henry Nguyen
