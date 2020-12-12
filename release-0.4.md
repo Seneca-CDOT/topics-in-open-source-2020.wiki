@@ -882,7 +882,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://os-discovery.blogspot.com/2020/12/the-beginning-of-the-end.html
-1. Coming Soon - Progress!
+1. https://os-discovery.blogspot.com/2020/12/the-middle-of-the-middle.html
 1. Coming Soon - Release!
 
 ***
