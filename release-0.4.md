@@ -235,13 +235,13 @@ Add your information and links below:
 
 #### Pull Requests
 
-1. Coming soon 
+1. https://github.com/Seneca-CDOT/telescope/pull/1526
 
 #### Blog Posts
 
 1. https://dev.to/hyperthd/release-0-4-determined-not-to-let-everyone-down-once-more-2kc4
 2. https://dev.to/hyperthd/release-0-4-part-2-small-progress-is-better-than-nothing-3g29
-3. Coming soon
+3. https://dev.to/hyperthd/release-0-4-part-3-not-the-ending-i-was-anticipating-but-one-i-can-accept-3h88
 
 ***
 
