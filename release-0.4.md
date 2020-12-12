@@ -699,13 +699,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 * https://github.com/threedevs/3dev-fullstack/issues/53
 * https://github.com/threedevs/3dev-fullstack/issues/55
-* 
+* https://github.com/threedevs/3dev-fullstack/issues/57
 
 ##### Pull Requests
 
 * https://github.com/threedevs/3dev-fullstack/pull/54
 * https://github.com/threedevs/3dev-fullstack/pull/56
-* 
+* https://github.com/threedevs/3dev-fullstack/pull/58
 
 ##### Blog Posts
 
