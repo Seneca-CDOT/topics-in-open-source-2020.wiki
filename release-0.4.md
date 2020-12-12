@@ -813,13 +813,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Pull Requests
 
-1. 
-2.
-3. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1520
+2. https://github.com/Seneca-CDOT/telescope/pull/1521
+3. https://github.com/Seneca-CDOT/telescope/pull/1525/
 
 ##### Blog Posts
 
-1. https://dev.to/jameesy/gatsby-vs-next-js-what-why-and-when-4al5
+1. https://dev.to/henryzerocool/planning-part-1-of-osd0-4-65e
 2. https://dev.to/henryzerocool/change-the-plan-oops-part-2-of-osd0-4-29jc
 3. https://dev.to/henryzerocool/and-done-part3-of-osd0-4-4dkk
 ***
