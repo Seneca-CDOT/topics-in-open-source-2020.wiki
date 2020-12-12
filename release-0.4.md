@@ -707,6 +707,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 * https://github.com/threedevs/3dev-fullstack/pull/54
 * https://github.com/threedevs/3dev-fullstack/pull/56
 * https://github.com/threedevs/3dev-fullstack/pull/58
+* https://github.com/threedevs/3dev-fullstack/pull/60
 
 ##### Blog Posts
 
