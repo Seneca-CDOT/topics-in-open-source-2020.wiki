@@ -97,7 +97,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. Coming soon
+1. https://github.com/AardWolf/MHTimerBot/pull/220
 
 ##### Blog Posts
 
