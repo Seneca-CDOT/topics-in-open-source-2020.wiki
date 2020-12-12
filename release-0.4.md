@@ -701,6 +701,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 * https://github.com/threedevs/3dev-fullstack/issues/55
 * https://github.com/threedevs/3dev-fullstack/issues/57
 * https://github.com/threedevs/3dev-fullstack/issues/59
+* https://github.com/threedevs/3dev-fullstack/issues/61
 
 ##### Pull Requests
 
@@ -708,6 +709,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 * https://github.com/threedevs/3dev-fullstack/pull/56
 * https://github.com/threedevs/3dev-fullstack/pull/58
 * https://github.com/threedevs/3dev-fullstack/pull/60
+* https://github.com/threedevs/3dev-fullstack/pull/62
 
 ##### Blog Posts
 
