@@ -700,6 +700,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 * https://github.com/threedevs/3dev-fullstack/issues/53
 * https://github.com/threedevs/3dev-fullstack/issues/55
 * https://github.com/threedevs/3dev-fullstack/issues/57
+* https://github.com/threedevs/3dev-fullstack/issues/59
 
 ##### Pull Requests
 
