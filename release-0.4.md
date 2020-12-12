@@ -792,9 +792,8 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Pull Requests
 
-1. 
-2.
-3. 
+1. https://crowdin.com/translate/fontforge/2/enus-zhcn?filter=basic&value=0
+
 
 ##### Blog Posts
 
