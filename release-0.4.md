@@ -819,9 +819,9 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Blog Posts
 
-1. 
-2. 
-3. 
+1. https://dev.to/jameesy/gatsby-vs-next-js-what-why-and-when-4al5
+2. https://dev.to/henryzerocool/change-the-plan-oops-part-2-of-osd0-4-29jc
+3. https://dev.to/henryzerocool/and-done-part3-of-osd0-4-4dkk
 ***
 #### [zg3d](https://github.com/zg3d/) - Devansh Shah
 
