@@ -439,19 +439,19 @@ Add your information and links below:
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1336
 2. https://github.com/Seneca-CDOT/telescope/issues/1301
-3. 
+3. https://github.com/eupn/macrotest/issues/54
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/1345
-2. Coming soon
-3. Coming soon
+2. https://github.com/Seneca-CDOT/telescope/pull/1527
+3. https://github.com/eupn/macrotest/pull/57
 
 ##### Blog Posts
 
 1. https://dev.to/yzwdroid/release-0-41-3j2o
-2. Coming soon
-3. Coming soon
+2. https://dev.to/yzwdroid/release-0-42-three-ideas-about-automating-release-5b9j
+3. https://dev.to/yzwdroid/release-0-43-e3b
 
 ***
 #### [badalsarkar](https://github.com/badalsarkar) - Badal Sarkar
