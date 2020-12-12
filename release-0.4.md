@@ -783,7 +783,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://www.abuzayed.ca/my-blog/osd600/2020/12/11/release-0-4-planning/
-2. 
+2. https://www.abuzayed.ca/my-blog/osd600/2020/12/12/release-0-4-progress/
 3. 
 ***
 
