@@ -904,3 +904,23 @@ https://github.com/PrivateGER/GreenLight/pull/21
 *
 
 ***
+
+#### [rubyAnneB](https://github.com/rubyAnneB) - Ruby Anne Bautista
+
+##### Issues
+
+* https://github.com/NesaByte/Maslow-FulFilled/issues/7
+* https://github.com/NesaByte/Maslow-FulFilled/issues/11
+
+
+##### Pull Requests
+
+1. https://github.com/NesaByte/Maslow-FulFilled/pull/18
+
+##### Blog Posts
+
+1. https://rabautista.medium.com/release-0-4-the-beginning-f455c81afd1b
+1. https://rabautista.medium.com/release-0-4-in-progress-fbdb53878b8f
+1. https://rabautista.medium.com/release-0-4-the-end-38b7191d0a67
+
+***
