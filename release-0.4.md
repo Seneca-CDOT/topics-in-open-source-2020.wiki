@@ -846,16 +846,16 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Issues
 
-1. 
-2. 
-3. 
-4. 
+1. https://github.com/jrobind/dev-jot/issues/32
+2. https://github.com/jrobind/dev-jot/issues/46
+3. https://github.com/jhonatasrm/print-preview/issues/14
+4. https://github.com/Kepler7894i/triangle-calculator/issues/11
 
 ##### Pull Requests
 
 1. https://github.com/jrobind/dev-jot/pull/51
 2. https://github.com/jrobind/dev-jot/pull/52
-3. https://github.com/jhonatasrm/print-preview
+3. https://github.com/jhonatasrm/print-preview/pull/15
 4. https://github.com/Kepler7894i/triangle-calculator/pull/13
 
 ##### Blog Posts
