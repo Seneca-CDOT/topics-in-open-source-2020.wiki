@@ -254,13 +254,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1516
 
 ##### Blog Posts
 
 1. https://jyangblogs.wordpress.com/2020/11/28/plan-on-release0-4/
-1. https://student.blog.com/0.4-progress
-1. https://student.blog.com/0.4-release
+1. https://jyangblogs.wordpress.com/2020/12/11/part-a-on-release0-4/
+1. https://jyangblogs.wordpress.com/2020/12/11/part-b-on-release0-4/
 
 ***
 
