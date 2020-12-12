@@ -924,3 +924,21 @@ https://github.com/PrivateGER/GreenLight/pull/21
 1. https://rabautista.medium.com/release-0-4-the-end-38b7191d0a67
 
 ***
+
+#### [AbdulMAbdi](https://github.com/AbdulMAbdi) - Abdul Abdi
+
+##### Issues
+
+* https://github.com/srz2/BeginnerProjectBot/issues/6
+
+##### Pull Requests
+
+1. In Progress
+
+##### Blog Posts
+
+1. https://abdulosd.blogspot.com/2020/12/planning-for-0.4.html
+1. In Progress
+1. In Progress
+
+***
