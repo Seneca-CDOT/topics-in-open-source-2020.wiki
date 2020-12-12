@@ -557,13 +557,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Issues
 
 * https://github.com/twitchapis/twitch.js/issues/7
-* 
+* https://github.com/riggraz/no-style-please/issues/9
 * 
 
 ##### Pull Requests
 
 * https://github.com/twitchapis/twitch.js/pull/8
-*
+* https://github.com/riggraz/no-style-please/pull/10
 * 
 
 ##### Blog Posts
