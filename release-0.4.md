@@ -899,7 +899,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Blog Posts
 
-*
+* https://zjjiang2.blogspot.com/2020/12/release-04.html
 *
 *
 
