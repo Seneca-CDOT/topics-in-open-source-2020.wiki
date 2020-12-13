@@ -933,7 +933,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Pull Requests
 
-1. In Progress
+1. https://github.com/srz2/BeginnerProjectBot/pull/22
 
 ##### Blog Posts
 
