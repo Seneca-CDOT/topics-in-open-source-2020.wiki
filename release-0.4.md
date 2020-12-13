@@ -719,7 +719,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 * https://muskanshinh.wordpress.com/2020/12/12/release-0-4-plan/
 * https://muskanshinh.wordpress.com/2020/12/13/release-0-3-progress/
-*
+* https://muskanshinh.wordpress.com/2020/12/13/release-0-3-finale/
 
 ***
 
