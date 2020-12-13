@@ -939,8 +939,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 1. https://abdulosd.blogspot.com/2020/12/planning-for-0.4.html
 1. https://abdulosd.blogspot.com/2020/12/progress-0.4.html
-1. In Progress
-
+1. https://abdulosd.blogspot.com/2020/12/the-end.html
 ***
 
 #### [rjayroso](https://github.com/rjayroso) - Royce Ayroso-Ong
