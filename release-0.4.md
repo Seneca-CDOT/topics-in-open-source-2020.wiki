@@ -963,7 +963,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Blog Posts
 
 1. https://roycedev.medium.com/nesabytes-maslow-fulfilled-3e85188db28c
-1. https://student.blog.com/0.4-progress
+1. https://roycedev.medium.com/maslow-fulfilled-update-58ce2c846164
 1. https://student.blog.com/0.4-release
 
 ***
