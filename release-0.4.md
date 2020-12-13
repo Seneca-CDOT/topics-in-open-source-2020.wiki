@@ -942,3 +942,25 @@ https://github.com/PrivateGER/GreenLight/pull/21
 1. In Progress
 
 ***
+
+#### [GitHubUserName](https://github.com/rjayroso) - Royce Ayroso-Ong
+
+##### Issues
+
+* https://github.com/NesaByte/Maslow-FulFilled/issues/12
+* https://github.com/NesaByte/Maslow-FulFilled/issues/14
+* https://github.com/NesaByte/Maslow-FulFilled/issues/15
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+1. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. https://student.blog.com/0.4-planning
+1. https://student.blog.com/0.4-progress
+1. https://student.blog.com/0.4-release
+
+***
