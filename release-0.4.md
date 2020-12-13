@@ -943,7 +943,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ***
 
-#### [GitHubUserName](https://github.com/rjayroso) - Royce Ayroso-Ong
+#### [rjayroso](https://github.com/rjayroso) - Royce Ayroso-Ong
 
 ##### Issues
 
