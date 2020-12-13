@@ -957,13 +957,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Pull Requests
 
 1. https://github.com/NesaByte/Maslow-FulFilled/pull/16
-1. https://github.com/NesaByte/Maslow-FulFilled/pull/17
-1. https://github.com/NesaByte/Maslow-FulFilled/pull/19
+2. https://github.com/NesaByte/Maslow-FulFilled/pull/17
+3. https://github.com/NesaByte/Maslow-FulFilled/pull/19
 
 ##### Blog Posts
 
 1. https://roycedev.medium.com/nesabytes-maslow-fulfilled-3e85188db28c
-1. https://roycedev.medium.com/maslow-fulfilled-update-58ce2c846164
-1. https://student.blog.com/0.4-release
+2. https://roycedev.medium.com/maslow-fulfilled-update-58ce2c846164
+3. https://roycedev.medium.com/maslow-fulfilled-last-update-8f543d948342
 
 ***
