@@ -697,7 +697,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ***
 
 
-#### [GitHubUserName](https://github.com/Shinh18) - Muskan Shinh
+#### [Shinh18](https://github.com/Shinh18) - Muskan Shinh
 
 ##### Issues
 
