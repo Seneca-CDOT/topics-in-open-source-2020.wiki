@@ -895,13 +895,13 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Pull Requests
 
-* 
+* https://github.com/IanWalston/qasong/pull/216
 
 ##### Blog Posts
 
 * https://zjjiang2.blogspot.com/2020/12/release-04.html
 * https://zjjiang2.blogspot.com/2020/12/release-04-qasong-import-youtube.html
-* 
+* https://zjjiang2.blogspot.com/2020/12/release-04-completed.html
 
 ***
 
