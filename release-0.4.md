@@ -877,7 +877,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 ##### Pull Requests
 
-1. Coming Soon!
+1. https://github.com/codestromer/ContestReminder/pull/17
 
 ##### Blog Posts
 
