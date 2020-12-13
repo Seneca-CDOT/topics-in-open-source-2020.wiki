@@ -625,14 +625,18 @@ https://github.com/PrivateGER/GreenLight/pull/21
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1480
+2. https://github.com/Seneca-CDOT/telescope/issues/1496
+3. https://github.com/Seneca-CDOT/telescope/issues/1495
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/1529
+2. https://github.com/Seneca-CDOT/telescope/pull/1528
 
 ##### Blog Posts
 
 1. https://joelazwaros.blogspot.com/2020/12/release-04-progress-i-ii-telescope.html
+2. https://joelazwaros.blogspot.com/2020/12/release-04-migration-progress.html
 
 ***
 #### [Wei-J-Huang](https://github.com/Wei-J-Huang) - Wei Huang
