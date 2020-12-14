@@ -774,21 +774,18 @@ https://github.com/PrivateGER/GreenLight/pull/21
 2. https://github.com/dragonfruitnetwork/dragon6-api/issues/188
 3. https://github.com/dragonfruitnetwork/dragon6-api/issues/189
 4. https://github.com/dragonfruitnetwork/dragon6-api/issues/190
-5.
 
 ##### Pull Requests
 
 1. https://github.com/dragonfruitnetwork/dragon6-api/pull/192
 2. https://github.com/dragonfruitnetwork/dragon6-api/pull/195
 3. https://github.com/dragonfruitnetwork/dragon6-api/pull/196
-4.
-5.
 
 ##### Blog Posts
 
 1. https://www.abuzayed.ca/my-blog/osd600/2020/12/11/release-0-4-planning/
 2. https://www.abuzayed.ca/my-blog/osd600/2020/12/12/release-0-4-progress/
-3. 
+3. https://www.abuzayed.ca/my-blog/osd600/2020/12/14/release-0-4-post/
 ***
 
 #### [isabellaliu77](https://github.com/isabellaliu77) - Isabella(Xiaolu) Liu
