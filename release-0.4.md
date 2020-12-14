@@ -637,6 +637,7 @@ https://github.com/PrivateGER/GreenLight/pull/21
 
 1. https://joelazwaros.blogspot.com/2020/12/release-04-progress-i-ii-telescope.html
 2. https://joelazwaros.blogspot.com/2020/12/release-04-migration-progress.html
+3. https://joelazwaros.blogspot.com/2020/12/release-04-end-of-osd600.html
 
 ***
 #### [Wei-J-Huang](https://github.com/Wei-J-Huang) - Wei Huang
