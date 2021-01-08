@@ -152,3 +152,4 @@ When you have completed all the requirements above, please add your details to t
 | [Royce Ayroso-Ong](https://github.com/rjayroso) | https://roycedev.medium.com/publishing-to-pypi-4c23ac015226 | https://test.pypi.org/project/haystack-rjayroso/ |
 | [Abu Zayed Kazi](https://github.com/abuZayed15/check-link) | https://www.abuzayed.ca/my-blog/osd600/2020/12/08/lab-9-publishing/ |https://www.nuget.org/packages/AZ.CheckLinkCLI2/1.0.0|
 | [Abdul Abdi](https://github.com/AbdulMAbdi/deadOrNot) | https://abdulosd.blogspot.com/2020/12/packaging.html |https://pypi.org/project/DeadOrNot/|
+| [Yuan-Hsi Lee](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori/packaging-and-releasing-c-console-application-1fnd | https://www.nuget.org/packages/OSD600.GoodLinkOrBadLink/ |
