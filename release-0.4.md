@@ -965,3 +965,21 @@ https://github.com/PrivateGER/GreenLight/pull/21
 3. https://roycedev.medium.com/maslow-fulfilled-last-update-8f543d948342
 
 ***
+
+#### [yuanLeeMidori](https://github.com/yuanLeeMidori) - Yuan-Hsi Lee
+
+##### Issues
+
+* https://github.com/infokiller/web-search-navigator/issues/91
+
+##### Pull Requests
+
+1. https://github.com/infokiller/web-search-navigator/pull/221
+
+##### Blog Posts
+
+1. https://dev.to/yuanleemidori/release-0-4-planning-4cj
+2. https://dev.to/yuanleemidori/fix-the-previous-mistake-49me
+3. https://dev.to/yuanleemidori/review-and-write-something-better-39ac
+
+***
