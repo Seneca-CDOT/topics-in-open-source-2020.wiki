@@ -983,3 +983,14 @@ https://github.com/PrivateGER/GreenLight/pull/21
 3. https://dev.to/yuanleemidori/review-and-write-something-better-39ac
 
 ***
+##### [Metropass](https://github.com/Metropass) - Mohammed Ahmed (Mo)
+
+
+#### Issues (OpenWPM issue)
+1. https://github.com/mozilla/OpenWPM/issues/619
+
+#### Pull Requests (for my second one)
+1. https://github.com/EvgenyKashin/stylegan2-distillation/pull/8
+
+#### Blog Post
+1. https://moho472.medium.com/release-0-4-my-experiences-2d72ba6ccf5c
