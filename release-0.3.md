@@ -895,3 +895,15 @@ Add your information and links below:
 1. https://os-discovery.blogspot.com/2020/12/time-is-a-valuable-thing.html
 
 ***
+#### [Metropass](https://github.com/Metropass) - Mohammed Ahmed (Mo)
+
+##### Issues
+1. https://github.com/Seneca-CDOT/telescope/issues/1107
+1. https://github.com/Seneca-CDOT/telescope/issues/1009
+
+##### Pull Requests
+1. https://github.com/Seneca-CDOT/telescope/pull/1124
+1. https://github.com/Seneca-CDOT/telescope/pull/1132
+
+##### Blog Post
+https://moho472.medium.com/release-0-3-my-experience-with-docker-2f811c1d413
